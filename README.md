@@ -1,8 +1,8 @@
 # acism-verification
 
-Artifact for "Trustless, Partition-Tolerant Verification of Semantic
-Reproduction for Nondeterministic Compound AI Workflows on the 3D
-Continuum" (ACISM 2026 submission).
+Artifact for "Threshold Choice, Not Sample Size, Bounds Trustless
+Verification of Nondeterministic Compound AI Workflows" (ACISM 2026
+submission).
 
 ## Layout
 
