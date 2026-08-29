@@ -73,6 +73,29 @@ def test_report_reproduces_the_paper_per_execution_column(report):
             c["D4_relative_adaptive"]["total"]) == (11, 15)
 
 
+def test_the_k_sweep_at_full_k_is_the_column_the_paper_reports(report):
+    """The sweep and the headline column must be the same computation.
+
+    Every trial stored exactly five re-executions, so the k=5 slice of the
+    sweep takes all of them and has to agree with the report's own conditions
+    block. If it ever drifts, one of the two is reading different samples.
+    """
+    assert report["k_values"] == [3, 4, 5]
+    top = report["k_sweep"]["k=5"]
+    for condition, full in report["conditions"].items():
+        assert (top[condition]["correct"], top[condition]["total"]) == \
+            (full["correct"], full["total"]), condition
+
+
+def test_the_sweep_covers_every_condition_at_every_k(report):
+    """A condition missing at some k would silently shrink a denominator."""
+    conds = set(report["conditions"])
+    for k in report["k_values"]:
+        assert set(report["k_sweep"][f"k={k}"]) == conds
+        assert all(v["total"] == report["conditions"][c]["total"]
+                   for c, v in report["k_sweep"][f"k={k}"].items())
+
+
 def test_d4_stored_verdicts_agree_with_the_recomputation(report):
     """D4 ran with the rule live, so stored and recomputed verdicts must match.
 
