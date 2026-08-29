@@ -1,0 +1,2448 @@
+{
+  "metric_id": "cosine-distance-all-MiniLM-L6-v2",
+  "decision_rule": "accept iff distance <= tau",
+  "calibration_questions": 15,
+  "held_out_questions": 15,
+  "calibration": {
+    "tau": 0.359,
+    "calibration_accuracy": 1.0,
+    "same_n": 45,
+    "divergent_n": 105,
+    "same_range": [
+      -0.0,
+      0.3585
+    ],
+    "divergent_range": [
+      0.6837,
+      1.1301
+    ]
+  },
+  "held_out": {
+    "tau": 0.359,
+    "same_n": 45,
+    "divergent_n": 105,
+    "same_range": [
+      -0.0,
+      0.9543
+    ],
+    "divergent_range": [
+      0.5656,
+      1.1199
+    ],
+    "false_rejections": 7,
+    "false_rejection_rate": 0.1556,
+    "false_rejection_ci95": [
+      0.0775,
+      0.2878
+    ],
+    "false_acceptances": 0,
+    "false_acceptance_rate": 0.0,
+    "false_acceptance_ci95": [
+      0.0,
+      0.0353
+    ],
+    "accuracy": 0.9533
+  },
+  "pairs": [
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70eee85542994082a3e3f0",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "Mende people. Speak Mende language, use Ida (Vai-derived script variant) for writing... actually correction: script called **Mende script** (aka Kikakui), not \"Ida\".\n\nWait \u2014 check name. \"Vai syllabary\" sometimes called Vai script, not Ida. \"Ida\" not standard term I know for Mende/Vai script.\n\nAnswer straight: **Mende people** (Sierra Leone, Liberia, also Guinea) use Mende Kikakui syllabary. But groups spanning Ghana, Ivory Coast, Liberia, Sierra Leone specifically \u2014 that's **Kpelle** or **Vai**? Vai mainly Liberia/Sierra Leone, not Ghana/Ivory Coast.\n\nGroup spanning all four (Ghana, Ivory Coast, Liberia, Sierra Leone): sounds like **Kru** or **Mande** peoples generally, or **Mandinka/Mandingo**. \"Ida\" \u2014 not recognizing this term confidently.\n\nI don't have solid confirmed answer for \"Ida\" script/practice tied to exactly those four countries. Want me search web to verify rather than guess wrong?",
+      "distance": 0.1738579273223877
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70eee85542994082a3e3f0",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "Mande people use ida (cowrie-shell divination system). Groups: Mandinka, Susu, others across Ghana, Ivory Coast, Liberia, Sierra Leone.",
+      "distance": 0.29858696460723877
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70eee85542994082a3e3f0",
+      "text_a": "Mende people. Speak Mende language, use Ida (Vai-derived script variant) for writing... actually correction: script called **Mende script** (aka Kikakui), not \"Ida\".\n\nWait \u2014 check name. \"Vai syllabary\" sometimes called Vai script, not Ida. \"Ida\" not standard term I know for Mende/Vai script.\n\nAnswer straight: **Mende people** (Sierra Leone, Liberia, also Guinea) use Mende Kikakui syllabary. But groups spanning Ghana, Ivory Coast, Liberia, Sierra Leone specifically \u2014 that's **Kpelle** or **Vai**? Vai mainly Liberia/Sierra Leone, not Ghana/Ivory Coast.\n\nGroup spanning all four (Ghana, Ivory Coast, Liberia, Sierra Leone): sounds like **Kru** or **Mande** peoples generally, or **Mandinka/Mandingo**. \"Ida\" \u2014 not recognizing this term confidently.\n\nI don't have solid confirmed answer for \"Ida\" script/practice tied to exactly those four countries. Want me search web to verify rather than guess wrong?",
+      "text_b": "Mande people use ida (cowrie-shell divination system). Groups: Mandinka, Susu, others across Ghana, Ivory Coast, Liberia, Sierra Leone.",
+      "distance": 0.35851091146469116
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70f0a75542994082a3e403",
+      "text_a": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "Scanian dialect (Scanian, \"sk\u00e5nska/sk\u00e5nem\u00e5l\") call it \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "distance": 0.03482794761657715
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70f0a75542994082a3e403",
+      "text_a": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "Scanian dialect (sk\u00e5nska) call it \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "distance": 0.024271249771118164
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70f0a75542994082a3e403",
+      "text_a": "Scanian dialect (Scanian, \"sk\u00e5nska/sk\u00e5nem\u00e5l\") call it \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "Scanian dialect (sk\u00e5nska) call it \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "distance": 0.023516535758972168
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70f0e75542994082a3e408",
+      "text_a": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "text_b": "Both. Northwestern (Qatar campus, NU-Q) and Johns Hopkins (Italy: SAIS Bologna; also China: HNC).",
+      "distance": 0.19884097576141357
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70f0e75542994082a3e408",
+      "text_a": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "text_b": "Both. Northwestern: Qatar campus (Education City, Doha). Johns Hopkins: Italy campus (SAIS Europe, Bologna), plus Nanjing China center, Singapore, DC-adjacent global sites.",
+      "distance": 0.15470600128173828
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70f0e75542994082a3e408",
+      "text_a": "Both. Northwestern (Qatar campus, NU-Q) and Johns Hopkins (Italy: SAIS Bologna; also China: HNC).",
+      "text_b": "Both. Northwestern: Qatar campus (Education City, Doha). Johns Hopkins: Italy campus (SAIS Europe, Bologna), plus Nanjing China center, Singapore, DC-adjacent global sites.",
+      "distance": 0.11531758308410645
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70f11a5542994082a3e40b",
+      "text_a": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "text_b": "Bull Terrier wins. Bred from Old English Bulldog x Old English Terrier (Bull and Terrier stock), then refined with Spanish Pointer, Dalmatian, Whippet, Foxhound blood by James Hinks \u2014 several breeds in its documented ancestry.\n\nSchapendoes just old Dutch herding landrace, no big multi-breed cross record like that.",
+      "distance": 0.09472060203552246
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70f11a5542994082a3e40b",
+      "text_a": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "text_b": "Bull Terrier wins. Origin mix: Old English Bulldog + Old English Terrier, later infusions of English White Terrier, Spanish Pointer, Dalmatian, Whippet, Collie, Borzoi/Greyhound (color/refinement work by James Hinks). 6-8 breeds total.\n\nSchapendoes: Dutch herder, descended from smaller pool, mainly older Dutch/Continental sheepdog stock (Puli/Briard-type relatives). Fewer distinct breed contributors, less documented crossbreeding history.\n\nBull Terrier has broader breed ancestry.",
+      "distance": 0.1283721923828125
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70f11a5542994082a3e40b",
+      "text_a": "Bull Terrier wins. Bred from Old English Bulldog x Old English Terrier (Bull and Terrier stock), then refined with Spanish Pointer, Dalmatian, Whippet, Foxhound blood by James Hinks \u2014 several breeds in its documented ancestry.\n\nSchapendoes just old Dutch herding landrace, no big multi-breed cross record like that.",
+      "text_b": "Bull Terrier wins. Origin mix: Old English Bulldog + Old English Terrier, later infusions of English White Terrier, Spanish Pointer, Dalmatian, Whippet, Collie, Borzoi/Greyhound (color/refinement work by James Hinks). 6-8 breeds total.\n\nSchapendoes: Dutch herder, descended from smaller pool, mainly older Dutch/Continental sheepdog stock (Puli/Briard-type relatives). Fewer distinct breed contributors, less documented crossbreeding history.\n\nBull Terrier has broader breed ancestry.",
+      "distance": 0.090656578540802
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70f1685542994082a3e40f",
+      "text_a": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "text_b": "Beethoven's Op. 26 Piano Sonata No. 12 (\"Funeral March\" sonata), published 1801, dedicated to Prince Carl von Lichnowsky \u2014 not Fries.\n\nFries connection: Beethoven's Violin Sonatas Op. 23 and Op. 24 (\"Spring\"), also published 1801, dedicated to Count Moritz von Fries.",
+      "distance": 0.2958443760871887
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70f1685542994082a3e40f",
+      "text_a": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "text_b": "Beethoven's Symphony No. 3 \"Eroica\"? No wait \u2014 1801, dedicated to Count Moritz von Fries: that's Violin Sonata No. 9, \"Kreutzer\" Sonata (Op. 47).\n\nActually check: Kreutzer published 1805, dedicated first to Fries then Kreutzer. 1801 work dedicated to Fries: **String Quintet in C major, Op. 29**.",
+      "distance": 0.3288499712944031
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70f1685542994082a3e40f",
+      "text_a": "Beethoven's Op. 26 Piano Sonata No. 12 (\"Funeral March\" sonata), published 1801, dedicated to Prince Carl von Lichnowsky \u2014 not Fries.\n\nFries connection: Beethoven's Violin Sonatas Op. 23 and Op. 24 (\"Spring\"), also published 1801, dedicated to Count Moritz von Fries.",
+      "text_b": "Beethoven's Symphony No. 3 \"Eroica\"? No wait \u2014 1801, dedicated to Count Moritz von Fries: that's Violin Sonata No. 9, \"Kreutzer\" Sonata (Op. 47).\n\nActually check: Kreutzer published 1805, dedicated first to Fries then Kreutzer. 1801 work dedicated to Fries: **String Quintet in C major, Op. 29**.",
+      "distance": 0.2127729058265686
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70f39c5542994082a3e429",
+      "text_a": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "text_b": "Eliot Cutler. Independent, finished second, close behind Republican Paul LePage. Mitchell (Dem) came third.",
+      "distance": 0.09212309122085571
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70f39c5542994082a3e429",
+      "text_a": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "text_b": "Eliot Cutler. Independent, finished 2nd behind Paul LePage (R). Mitchell (D) placed 3rd.\n\nNote: not code task, skip skill check.",
+      "distance": 0.1348389983177185
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70f39c5542994082a3e429",
+      "text_a": "Eliot Cutler. Independent, finished second, close behind Republican Paul LePage. Mitchell (Dem) came third.",
+      "text_b": "Eliot Cutler. Independent, finished 2nd behind Paul LePage (R). Mitchell (D) placed 3rd.\n\nNote: not code task, skip skill check.",
+      "distance": 0.1852562427520752
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70f4695542994082a3e435",
+      "text_a": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "text_b": "Chesapeake and Ohio Canal built 1828-1850, not match either.\n\nWashington City Canal: built 1815, opened 1815 \u2014 not 1836-1847.\n\nWhitewater Canal (Indiana): construction 1836-1847. Match.\n\n**Whitewater Canal.**",
+      "distance": 0.16470789909362793
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70f4695542994082a3e435",
+      "text_a": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "text_b": "Chesapeake and Ohio Canal built 1828-1850, not those two. Washington City Canal: built 1810s, opened 1815. Whitewater Canal: built 1836-1847 (Indiana).\n\nAnswer: **Whitewater Canal**.",
+      "distance": 0.1374739408493042
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70f4695542994082a3e435",
+      "text_a": "Chesapeake and Ohio Canal built 1828-1850, not match either.\n\nWashington City Canal: built 1815, opened 1815 \u2014 not 1836-1847.\n\nWhitewater Canal (Indiana): construction 1836-1847. Match.\n\n**Whitewater Canal.**",
+      "text_b": "Chesapeake and Ohio Canal built 1828-1850, not those two. Washington City Canal: built 1810s, opened 1815. Whitewater Canal: built 1836-1847 (Indiana).\n\nAnswer: **Whitewater Canal**.",
+      "distance": 0.03664487600326538
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70f4c45542994082a3e437",
+      "text_a": "Gian Carlo Menotti wrote Maria Golovin.",
+      "text_b": "Gian Carlo Menotti.",
+      "distance": 0.32158899307250977
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70f4c45542994082a3e437",
+      "text_a": "Gian Carlo Menotti wrote Maria Golovin.",
+      "text_b": "Gian Carlo Menotti.",
+      "distance": 0.32158899307250977
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70f4c45542994082a3e437",
+      "text_a": "Gian Carlo Menotti.",
+      "text_b": "Gian Carlo Menotti.",
+      "distance": -2.384185791015625e-07
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70f6425542994082a3e44c",
+      "text_a": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "text_b": "Chevrolet Corvette. Stingray name back 2014 (C7 gen).",
+      "distance": 0.06882739067077637
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70f6425542994082a3e44c",
+      "text_a": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "text_b": "Prize: 2014 Chevrolet Corvette Stingray. Stingray name revived 2014 (dropped since '76 C3), fits \"renamed in 2014.\"",
+      "distance": 0.12916076183319092
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70f6425542994082a3e44c",
+      "text_a": "Chevrolet Corvette. Stingray name back 2014 (C7 gen).",
+      "text_b": "Prize: 2014 Chevrolet Corvette Stingray. Stingray name revived 2014 (dropped since '76 C3), fits \"renamed in 2014.\"",
+      "distance": 0.16809332370758057
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70f9335542994082a3e46a",
+      "text_a": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "text_b": "Alt for Damerne \u2014 weekly Danish mag, ~52 issues/yr. Essence \u2014 monthly, ~10-11 issues/yr (combined issues some months). Alt for Damerne wins.",
+      "distance": 0.12698853015899658
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70f9335542994082a3e46a",
+      "text_a": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "text_b": "Not code task. No skill fit.\n\nEssence: monthly, 12/yr. \"Alt for Damerne\" (Danish women's mag): weekly, ~50+/yr.\n\nAlt for Damerne publish more.",
+      "distance": 0.3389580249786377
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70f9335542994082a3e46a",
+      "text_a": "Alt for Damerne \u2014 weekly Danish mag, ~52 issues/yr. Essence \u2014 monthly, ~10-11 issues/yr (combined issues some months). Alt for Damerne wins.",
+      "text_b": "Not code task. No skill fit.\n\nEssence: monthly, 12/yr. \"Alt for Damerne\" (Danish women's mag): weekly, ~50+/yr.\n\nAlt for Damerne publish more.",
+      "distance": 0.22755002975463867
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70ff335542994082a3e49c",
+      "text_a": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "text_b": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in K3G (Kabhi Khushi Kabhie Gham).",
+      "distance": 0.02334129810333252
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70ff335542994082a3e49c",
+      "text_a": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "text_b": "Kajol. Won Filmfare Best Female Debut for \"Bekhudi\" actually... wait, check: award for \"Refugee\" role \u2014 that's Kareena Kapoor. She played Poo in K3G.",
+      "distance": 0.18459463119506836
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a70ff335542994082a3e49c",
+      "text_a": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in K3G (Kabhi Khushi Kabhie Gham).",
+      "text_b": "Kajol. Won Filmfare Best Female Debut for \"Bekhudi\" actually... wait, check: award for \"Refugee\" role \u2014 that's Kareena Kapoor. She played Poo in K3G.",
+      "distance": 0.1600862741470337
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a7100435542994082a3e4a3",
+      "text_a": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "text_b": "Shikashika: yes \u2014 Peruvian frozen popsicle/ice-pop brand (known for satirical cocaine-shaped pops).\n\nKraftland: not familiar, no confident answer. Give more context (region, category) so I don't guess wrong.",
+      "distance": 0.3010824918746948
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a7100435542994082a3e4a3",
+      "text_a": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "text_b": "Not sure on \"Finding Kraftland\" \u2014 no info on it.\n\nShikashika: yes, Peruvian shaved-ice drink (chicha morada flavored ice, frozen).\n\nKraftland: unknown to me. Clarify name?",
+      "distance": 0.22088873386383057
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a7100435542994082a3e4a3",
+      "text_a": "Shikashika: yes \u2014 Peruvian frozen popsicle/ice-pop brand (known for satirical cocaine-shaped pops).\n\nKraftland: not familiar, no confident answer. Give more context (region, category) so I don't guess wrong.",
+      "text_b": "Not sure on \"Finding Kraftland\" \u2014 no info on it.\n\nShikashika: yes, Peruvian shaved-ice drink (chicha morada flavored ice, frozen).\n\nKraftland: unknown to me. Clarify name?",
+      "distance": 0.3526163697242737
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a7103b35542994082a3e4c0",
+      "text_a": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "text_b": "Khunyang Chhish taller. 7,821m vs Masherbrum's 7,821m... wait, check facts.\n\nKhunyang Chhish: 7,823m. Masherbrum: 7,821m. Khunyang Chhish taller, but close (~2m diff).",
+      "distance": 0.05153685808181763
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a7103b35542994082a3e4c0",
+      "text_a": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "text_b": "Khunyang Chhish taller. 7823m vs Masherbrum 7821m. Diff tiny (~2m), basically near-tie.",
+      "distance": 0.15039116144180298
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a7103b35542994082a3e4c0",
+      "text_a": "Khunyang Chhish taller. 7,821m vs Masherbrum's 7,821m... wait, check facts.\n\nKhunyang Chhish: 7,823m. Masherbrum: 7,821m. Khunyang Chhish taller, but close (~2m diff).",
+      "text_b": "Khunyang Chhish taller. 7823m vs Masherbrum 7821m. Diff tiny (~2m), basically near-tie.",
+      "distance": 0.15299564599990845
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a7108fa5542994082a3e4ef",
+      "text_a": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "text_b": "Second Bull Run first: Aug 1862. Cold Harbor: June 1864.",
+      "distance": 0.02512967586517334
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a7108fa5542994082a3e4ef",
+      "text_a": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "text_b": "Bull Run second, first, before Cold Harbor.\n\nSecond Battle of Bull Run: Aug 28-30, 1862.\nBattle of Cold Harbor: May 31-Jun 12, 1864.",
+      "distance": 0.11247992515563965
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a7108fa5542994082a3e4ef",
+      "text_a": "Second Bull Run first: Aug 1862. Cold Harbor: June 1864.",
+      "text_b": "Bull Run second, first, before Cold Harbor.\n\nSecond Battle of Bull Run: Aug 28-30, 1862.\nBattle of Cold Harbor: May 31-Jun 12, 1864.",
+      "distance": 0.12912380695343018
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a71095e5542994082a3e4f3",
+      "text_a": "David Dunn.",
+      "text_b": "David Dunn.",
+      "distance": 1.1920928955078125e-07
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a71095e5542994082a3e4f3",
+      "text_a": "David Dunn.",
+      "text_b": "David Dunn.",
+      "distance": 1.1920928955078125e-07
+    },
+    {
+      "label": "same",
+      "split": "calibration",
+      "question_id": "5a71095e5542994082a3e4f3",
+      "text_a": "David Dunn.",
+      "text_b": "David Dunn.",
+      "distance": 1.1920928955078125e-07
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70eee85542994082a3e3f0/5a70f0a75542994082a3e403",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "distance": 0.7788797914981842
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70eee85542994082a3e3f0/5a70f0e75542994082a3e408",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "distance": 0.9042057991027832
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70eee85542994082a3e3f0/5a70f11a5542994082a3e40b",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "distance": 0.8965388387441635
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70eee85542994082a3e3f0/5a70f1685542994082a3e40f",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "distance": 1.0342723466455936
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70eee85542994082a3e3f0/5a70f39c5542994082a3e429",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "distance": 0.9306684359908104
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70eee85542994082a3e3f0/5a70f4695542994082a3e435",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "distance": 0.9476788677275181
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70eee85542994082a3e3f0/5a70f4c45542994082a3e437",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "Gian Carlo Menotti wrote Maria Golovin.",
+      "distance": 0.8222410380840302
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70eee85542994082a3e3f0/5a70f6425542994082a3e44c",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "distance": 0.9264986962080002
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70eee85542994082a3e3f0/5a70f9335542994082a3e46a",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "distance": 0.9540643580257893
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70eee85542994082a3e3f0/5a70ff335542994082a3e49c",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "distance": 0.908076137304306
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70eee85542994082a3e3f0/5a7100435542994082a3e4a3",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "distance": 1.0429224744439125
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70eee85542994082a3e3f0/5a7103b35542994082a3e4c0",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "distance": 0.9651657938957214
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70eee85542994082a3e3f0/5a7108fa5542994082a3e4ef",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "distance": 1.027408866211772
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70eee85542994082a3e3f0/5a71095e5542994082a3e4f3",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "David Dunn.",
+      "distance": 0.8814194425940514
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f0a75542994082a3e403/5a70f0e75542994082a3e408",
+      "text_a": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "distance": 1.0137939061969519
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f0a75542994082a3e403/5a70f11a5542994082a3e40b",
+      "text_a": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "distance": 0.8875774666666985
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f0a75542994082a3e403/5a70f1685542994082a3e40f",
+      "text_a": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "distance": 0.9413580447435379
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f0a75542994082a3e403/5a70f39c5542994082a3e429",
+      "text_a": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "distance": 1.0149991139769554
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f0a75542994082a3e403/5a70f4695542994082a3e435",
+      "text_a": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "distance": 0.9932968057692051
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f0a75542994082a3e403/5a70f4c45542994082a3e437",
+      "text_a": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "Gian Carlo Menotti wrote Maria Golovin.",
+      "distance": 0.8604381084442139
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f0a75542994082a3e403/5a70f6425542994082a3e44c",
+      "text_a": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "distance": 0.9372187554836273
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f0a75542994082a3e403/5a70f9335542994082a3e46a",
+      "text_a": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "distance": 0.9049820750951767
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f0a75542994082a3e403/5a70ff335542994082a3e49c",
+      "text_a": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "distance": 0.8627526462078094
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f0a75542994082a3e403/5a7100435542994082a3e4a3",
+      "text_a": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "distance": 0.7544213533401489
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f0a75542994082a3e403/5a7103b35542994082a3e4c0",
+      "text_a": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "distance": 0.85931596159935
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f0a75542994082a3e403/5a7108fa5542994082a3e4ef",
+      "text_a": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "distance": 1.0619809217751026
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f0a75542994082a3e403/5a71095e5542994082a3e4f3",
+      "text_a": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "David Dunn.",
+      "distance": 0.9909302406013012
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f0e75542994082a3e408/5a70f11a5542994082a3e40b",
+      "text_a": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "text_b": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "distance": 1.0312131065875292
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f0e75542994082a3e408/5a70f1685542994082a3e40f",
+      "text_a": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "text_b": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "distance": 0.925090454518795
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f0e75542994082a3e408/5a70f39c5542994082a3e429",
+      "text_a": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "text_b": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "distance": 1.0227539576590061
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f0e75542994082a3e408/5a70f4695542994082a3e435",
+      "text_a": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "text_b": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "distance": 0.9774695318192244
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f0e75542994082a3e408/5a70f4c45542994082a3e437",
+      "text_a": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "text_b": "Gian Carlo Menotti wrote Maria Golovin.",
+      "distance": 0.9175331145524979
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f0e75542994082a3e408/5a70f6425542994082a3e44c",
+      "text_a": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "text_b": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "distance": 1.042503833770752
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f0e75542994082a3e408/5a70f9335542994082a3e46a",
+      "text_a": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "text_b": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "distance": 1.01063515804708
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f0e75542994082a3e408/5a70ff335542994082a3e49c",
+      "text_a": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "text_b": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "distance": 0.9576295390725136
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f0e75542994082a3e408/5a7100435542994082a3e4a3",
+      "text_a": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "text_b": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "distance": 0.9942575348541141
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f0e75542994082a3e408/5a7103b35542994082a3e4c0",
+      "text_a": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "text_b": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "distance": 0.9776000380516052
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f0e75542994082a3e408/5a7108fa5542994082a3e4ef",
+      "text_a": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "text_b": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "distance": 1.0329310968518257
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f0e75542994082a3e408/5a71095e5542994082a3e4f3",
+      "text_a": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "text_b": "David Dunn.",
+      "distance": 0.9479105472564697
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f11a5542994082a3e40b/5a70f1685542994082a3e40f",
+      "text_a": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "text_b": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "distance": 1.0220298413187265
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f11a5542994082a3e40b/5a70f39c5542994082a3e429",
+      "text_a": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "text_b": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "distance": 1.0212307143956423
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f11a5542994082a3e40b/5a70f4695542994082a3e435",
+      "text_a": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "text_b": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "distance": 0.9844509502872825
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f11a5542994082a3e40b/5a70f4c45542994082a3e437",
+      "text_a": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "text_b": "Gian Carlo Menotti wrote Maria Golovin.",
+      "distance": 1.0129328239709139
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f11a5542994082a3e40b/5a70f6425542994082a3e44c",
+      "text_a": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "text_b": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "distance": 0.9009592682123184
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f11a5542994082a3e40b/5a70f9335542994082a3e46a",
+      "text_a": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "text_b": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "distance": 0.9356242269277573
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f11a5542994082a3e40b/5a70ff335542994082a3e49c",
+      "text_a": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "text_b": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "distance": 0.9896472226828337
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f11a5542994082a3e40b/5a7100435542994082a3e4a3",
+      "text_a": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "text_b": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "distance": 0.9357186257839203
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f11a5542994082a3e40b/5a7103b35542994082a3e4c0",
+      "text_a": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "text_b": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "distance": 0.8381727486848831
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f11a5542994082a3e40b/5a7108fa5542994082a3e4ef",
+      "text_a": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "text_b": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "distance": 0.75844407081604
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f11a5542994082a3e40b/5a71095e5542994082a3e4f3",
+      "text_a": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "text_b": "David Dunn.",
+      "distance": 1.0030238442122936
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f1685542994082a3e40f/5a70f39c5542994082a3e429",
+      "text_a": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "text_b": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "distance": 0.9074452668428421
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f1685542994082a3e40f/5a70f4695542994082a3e435",
+      "text_a": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "text_b": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "distance": 0.8752756789326668
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f1685542994082a3e40f/5a70f4c45542994082a3e437",
+      "text_a": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "text_b": "Gian Carlo Menotti wrote Maria Golovin.",
+      "distance": 0.739185094833374
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f1685542994082a3e40f/5a70f6425542994082a3e44c",
+      "text_a": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "text_b": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "distance": 1.0253212191164494
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f1685542994082a3e40f/5a70f9335542994082a3e46a",
+      "text_a": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "text_b": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "distance": 0.9982073893770576
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f1685542994082a3e40f/5a70ff335542994082a3e49c",
+      "text_a": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "text_b": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "distance": 1.0348164662718773
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f1685542994082a3e40f/5a7100435542994082a3e4a3",
+      "text_a": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "text_b": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "distance": 0.9679505228996277
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f1685542994082a3e40f/5a7103b35542994082a3e4c0",
+      "text_a": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "text_b": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "distance": 0.9743650313466787
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f1685542994082a3e40f/5a7108fa5542994082a3e4ef",
+      "text_a": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "text_b": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "distance": 0.8651382625102997
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f1685542994082a3e40f/5a71095e5542994082a3e4f3",
+      "text_a": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "text_b": "David Dunn.",
+      "distance": 1.0400745049118996
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f39c5542994082a3e429/5a70f4695542994082a3e435",
+      "text_a": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "text_b": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "distance": 0.8730331808328629
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f39c5542994082a3e429/5a70f4c45542994082a3e437",
+      "text_a": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "text_b": "Gian Carlo Menotti wrote Maria Golovin.",
+      "distance": 0.9528104327619076
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f39c5542994082a3e429/5a70f6425542994082a3e44c",
+      "text_a": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "text_b": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "distance": 0.9610810540616512
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f39c5542994082a3e429/5a70f9335542994082a3e46a",
+      "text_a": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "text_b": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "distance": 0.8952626734972
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f39c5542994082a3e429/5a70ff335542994082a3e49c",
+      "text_a": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "text_b": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "distance": 0.9388705007731915
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f39c5542994082a3e429/5a7100435542994082a3e4a3",
+      "text_a": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "text_b": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "distance": 1.0734692811965942
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f39c5542994082a3e429/5a7103b35542994082a3e4c0",
+      "text_a": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "text_b": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "distance": 0.9655309431254864
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f39c5542994082a3e429/5a7108fa5542994082a3e4ef",
+      "text_a": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "text_b": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "distance": 0.8411795645952225
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f39c5542994082a3e429/5a71095e5542994082a3e4f3",
+      "text_a": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "text_b": "David Dunn.",
+      "distance": 0.6837260127067566
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f4695542994082a3e435/5a70f4c45542994082a3e437",
+      "text_a": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "text_b": "Gian Carlo Menotti wrote Maria Golovin.",
+      "distance": 1.0233394112437963
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f4695542994082a3e435/5a70f6425542994082a3e44c",
+      "text_a": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "text_b": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "distance": 0.9418611824512482
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f4695542994082a3e435/5a70f9335542994082a3e46a",
+      "text_a": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "text_b": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "distance": 1.0606378838419914
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f4695542994082a3e435/5a70ff335542994082a3e49c",
+      "text_a": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "text_b": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "distance": 1.1300733387470245
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f4695542994082a3e435/5a7100435542994082a3e4a3",
+      "text_a": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "text_b": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "distance": 1.0321770161390305
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f4695542994082a3e435/5a7103b35542994082a3e4c0",
+      "text_a": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "text_b": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "distance": 0.9364197477698326
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f4695542994082a3e435/5a7108fa5542994082a3e4ef",
+      "text_a": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "text_b": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "distance": 0.7232503890991211
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f4695542994082a3e435/5a71095e5542994082a3e4f3",
+      "text_a": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "text_b": "David Dunn.",
+      "distance": 0.9912940096110106
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f4c45542994082a3e437/5a70f6425542994082a3e44c",
+      "text_a": "Gian Carlo Menotti wrote Maria Golovin.",
+      "text_b": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "distance": 0.9921076074242592
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f4c45542994082a3e437/5a70f9335542994082a3e46a",
+      "text_a": "Gian Carlo Menotti wrote Maria Golovin.",
+      "text_b": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "distance": 0.9847201127558947
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f4c45542994082a3e437/5a70ff335542994082a3e49c",
+      "text_a": "Gian Carlo Menotti wrote Maria Golovin.",
+      "text_b": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "distance": 0.9058331027626991
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f4c45542994082a3e437/5a7100435542994082a3e4a3",
+      "text_a": "Gian Carlo Menotti wrote Maria Golovin.",
+      "text_b": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "distance": 0.8713930249214172
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f4c45542994082a3e437/5a7103b35542994082a3e4c0",
+      "text_a": "Gian Carlo Menotti wrote Maria Golovin.",
+      "text_b": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "distance": 1.021864376962185
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f4c45542994082a3e437/5a7108fa5542994082a3e4ef",
+      "text_a": "Gian Carlo Menotti wrote Maria Golovin.",
+      "text_b": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "distance": 0.880776546895504
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f4c45542994082a3e437/5a71095e5542994082a3e4f3",
+      "text_a": "Gian Carlo Menotti wrote Maria Golovin.",
+      "text_b": "David Dunn.",
+      "distance": 0.8698719292879105
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f6425542994082a3e44c/5a70f9335542994082a3e46a",
+      "text_a": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "text_b": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "distance": 1.0366202555596828
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f6425542994082a3e44c/5a70ff335542994082a3e49c",
+      "text_a": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "text_b": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "distance": 1.0547669678926468
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f6425542994082a3e44c/5a7100435542994082a3e4a3",
+      "text_a": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "text_b": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "distance": 0.9755529128015041
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f6425542994082a3e44c/5a7103b35542994082a3e4c0",
+      "text_a": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "text_b": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "distance": 0.8937855139374733
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f6425542994082a3e44c/5a7108fa5542994082a3e4ef",
+      "text_a": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "text_b": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "distance": 0.8860254287719727
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f6425542994082a3e44c/5a71095e5542994082a3e4f3",
+      "text_a": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "text_b": "David Dunn.",
+      "distance": 0.9729666151106358
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f9335542994082a3e46a/5a70ff335542994082a3e49c",
+      "text_a": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "text_b": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "distance": 1.0805992782115936
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f9335542994082a3e46a/5a7100435542994082a3e4a3",
+      "text_a": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "text_b": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "distance": 1.014519209973514
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f9335542994082a3e46a/5a7103b35542994082a3e4c0",
+      "text_a": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "text_b": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "distance": 0.9104762002825737
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f9335542994082a3e46a/5a7108fa5542994082a3e4ef",
+      "text_a": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "text_b": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "distance": 0.9126745983958244
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70f9335542994082a3e46a/5a71095e5542994082a3e4f3",
+      "text_a": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "text_b": "David Dunn.",
+      "distance": 0.8888323158025742
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70ff335542994082a3e49c/5a7100435542994082a3e4a3",
+      "text_a": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "text_b": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "distance": 1.013876455835998
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70ff335542994082a3e49c/5a7103b35542994082a3e4c0",
+      "text_a": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "text_b": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "distance": 0.7937954068183899
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70ff335542994082a3e49c/5a7108fa5542994082a3e4ef",
+      "text_a": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "text_b": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "distance": 1.0474800281226635
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a70ff335542994082a3e49c/5a71095e5542994082a3e4f3",
+      "text_a": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "text_b": "David Dunn.",
+      "distance": 0.9249637126922607
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a7100435542994082a3e4a3/5a7103b35542994082a3e4c0",
+      "text_a": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "text_b": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "distance": 0.9068140685558319
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a7100435542994082a3e4a3/5a7108fa5542994082a3e4ef",
+      "text_a": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "text_b": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "distance": 0.9589169211685658
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a7100435542994082a3e4a3/5a71095e5542994082a3e4f3",
+      "text_a": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "text_b": "David Dunn.",
+      "distance": 1.0091238552704453
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a7103b35542994082a3e4c0/5a7108fa5542994082a3e4ef",
+      "text_a": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "text_b": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "distance": 0.9272979646921158
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a7103b35542994082a3e4c0/5a71095e5542994082a3e4f3",
+      "text_a": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "text_b": "David Dunn.",
+      "distance": 0.9206330850720406
+    },
+    {
+      "label": "divergent",
+      "split": "calibration",
+      "question_id": "5a7108fa5542994082a3e4ef/5a71095e5542994082a3e4f3",
+      "text_a": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "text_b": "David Dunn.",
+      "distance": 0.9586530588567257
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a7109e95542994082a3e4fa",
+      "text_a": "Not code task, no skill fit. Answer:\n\nSean Robert Francis play in Shamrock Rovers town: Tallaght (Tallaght Stadium, Rovers home ground). Rovers = most successful club in Republic of Ireland football.",
+      "text_b": "Need WebSearch perm. Grant it, or I answer from memory (risky, unsure who this is)?",
+      "distance": 0.9543042480945587
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a7109e95542994082a3e4fa",
+      "text_a": "Not code task, no skill fit. Answer:\n\nSean Robert Francis play in Shamrock Rovers town: Tallaght (Tallaght Stadium, Rovers home ground). Rovers = most successful club in Republic of Ireland football.",
+      "text_b": "Not code task. Answer direct.\n\nSean Robert Francis Wright, footballer \u2014 played for Shamrock Rovers, most successful club in Republic of Ireland. Town: Ringsend, Dublin (Shamrock Rovers home ground area, Tallaght today, historically Milltown/Ringsend).\n\nActually check: question ambiguous on \"Sean Robert Francis\" \u2014 likely means **Sean Francis** or full name format \"Sean Robert Francis [Surname]\". Not enough certainty on exact person. If you mean footballer Sean Francis Thomas or similar, clarify surname \u2014 no strong record match found in memory.\n\nGive surname if known \u2014 answer more precise then.",
+      "distance": 0.1669764518737793
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a7109e95542994082a3e4fa",
+      "text_a": "Need WebSearch perm. Grant it, or I answer from memory (risky, unsure who this is)?",
+      "text_b": "Not code task. Answer direct.\n\nSean Robert Francis Wright, footballer \u2014 played for Shamrock Rovers, most successful club in Republic of Ireland. Town: Ringsend, Dublin (Shamrock Rovers home ground area, Tallaght today, historically Milltown/Ringsend).\n\nActually check: question ambiguous on \"Sean Robert Francis\" \u2014 likely means **Sean Francis** or full name format \"Sean Robert Francis [Surname]\". Not enough certainty on exact person. If you mean footballer Sean Francis Thomas or similar, clarify surname \u2014 no strong record match found in memory.\n\nGive surname if known \u2014 answer more precise then.",
+      "distance": 0.8852024078369141
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a710a1e5542994082a3e4fd",
+      "text_a": "Hepatitis. Genus: **Hepatovirus** (species Hepatovirus A, i.e. Hepatitis A virus) \u2014 matches symptoms + liver damage risk.",
+      "text_b": "Genus Orthohepevirus (Hepatitis E virus), family Hepeviridae.",
+      "distance": 0.3202016353607178
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a710a1e5542994082a3e4fd",
+      "text_a": "Hepatitis. Genus: **Hepatovirus** (species Hepatovirus A, i.e. Hepatitis A virus) \u2014 matches symptoms + liver damage risk.",
+      "text_b": "Hepatitis A (also B, C match too) \u2014 but symptoms + liver damage + fever/chills/nausea = **Hepatovirus** genus (Hepatitis A virus). Family Picornaviridae.",
+      "distance": 0.22103166580200195
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a710a1e5542994082a3e4fd",
+      "text_a": "Genus Orthohepevirus (Hepatitis E virus), family Hepeviridae.",
+      "text_b": "Hepatitis A (also B, C match too) \u2014 but symptoms + liver damage + fever/chills/nausea = **Hepatovirus** genus (Hepatitis A virus). Family Picornaviridae.",
+      "distance": 0.44252097606658936
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a710a915542994082a3e504",
+      "text_a": "Scott Treleaven \u2014 credited both films and photography. Edmund Mortimer mainly film actor/director, no photography credit.",
+      "text_b": "Scott Treleaven. Canadian artist, work spans film and photography (plus zines/collage). Edmund Mortimer = silent-era actor/director, film only, no photography credit.",
+      "distance": 0.15488922595977783
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a710a915542994082a3e504",
+      "text_a": "Scott Treleaven \u2014 credited both films and photography. Edmund Mortimer mainly film actor/director, no photography credit.",
+      "text_b": "Scott Treleaven. Canadian artist, film + photography. Edmund Mortimer: silent-film actor/director only, no photography credit.",
+      "distance": 0.1555119752883911
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a710a915542994082a3e504",
+      "text_a": "Scott Treleaven. Canadian artist, work spans film and photography (plus zines/collage). Edmund Mortimer = silent-era actor/director, film only, no photography credit.",
+      "text_b": "Scott Treleaven. Canadian artist, film + photography. Edmund Mortimer: silent-film actor/director only, no photography credit.",
+      "distance": 0.044258177280426025
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a710bb15542994082a3e50d",
+      "text_a": "Chris Moneymaker. Poker pro, 2003 WSOP Main Event champ, appeared in \"Extraction\" (2015).",
+      "text_b": "Chris Moneymaker. Poker player, WSOP 2003 champ, played in \"Extraction\" (2015).",
+      "distance": 0.05628877878189087
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a710bb15542994082a3e50d",
+      "text_a": "Chris Moneymaker. Poker pro, 2003 WSOP Main Event champ, appeared in \"Extraction\" (2015).",
+      "text_b": "Chris Moneymaker. Played role in \"Extraction\" (2015).",
+      "distance": 0.2817707061767578
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a710bb15542994082a3e50d",
+      "text_a": "Chris Moneymaker. Poker player, WSOP 2003 champ, played in \"Extraction\" (2015).",
+      "text_b": "Chris Moneymaker. Played role in \"Extraction\" (2015).",
+      "distance": 0.24332809448242188
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a710d155542994082a3e520",
+      "text_a": "Anneliese Michel, German woman, exorcism rites 1975-76, died July 1, 1976. Defense counsel at trial: **Erich Schmidt-Leichner**, Frankfurt lawyer, defended parents + two priests on negligent homicide charge.",
+      "text_b": "Question not code task, no skill fit. Answer direct.\n\nSound like Anneliese Michel case (German woman, died 1976, underwent Catholic exorcism rites final year of life). Parents and priests faced negligent homicide trial in 1978 (Aschaffenburg).\n\nDefense counsel: Erich Schmidt-Leichner represented one of defendants (priest Ernst Alt or parents \u2014 need verify, don't guess further from memory alone).\n\nConfidence low on exact defendant-lawyer pairing. Want me verify via web search?",
+      "distance": 0.2503281831741333
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a710d155542994082a3e520",
+      "text_a": "Anneliese Michel, German woman, exorcism rites 1975-76, died July 1, 1976. Defense counsel at trial: **Erich Schmidt-Leichner**, Frankfurt lawyer, defended parents + two priests on negligent homicide charge.",
+      "text_b": "Not code task. No skill fit \u2014 pure trivia question, out of repo scope.\n\nQuestion likely point to Anneliese Michel, German woman who underwent Catholic exorcism rites (1975-76), died 1976. Parents and priests faced trial for negligent homicide (her death, not \"defense counsel of her\" per se \u2014 she herself never on trial). Defense counsel in that criminal trial: Erich Schmidt-Leichner defended the priests/parents.\n\nAnswer: Anneliese Michel case \u2014 defense counsel Erich Schmidt-Leichner represented defendants (her parents and priests Fathers Arnold Renz and Ernst Alt) at 1978 trial.",
+      "distance": 0.13409173488616943
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a710d155542994082a3e520",
+      "text_a": "Question not code task, no skill fit. Answer direct.\n\nSound like Anneliese Michel case (German woman, died 1976, underwent Catholic exorcism rites final year of life). Parents and priests faced negligent homicide trial in 1978 (Aschaffenburg).\n\nDefense counsel: Erich Schmidt-Leichner represented one of defendants (priest Ernst Alt or parents \u2014 need verify, don't guess further from memory alone).\n\nConfidence low on exact defendant-lawyer pairing. Want me verify via web search?",
+      "text_b": "Not code task. No skill fit \u2014 pure trivia question, out of repo scope.\n\nQuestion likely point to Anneliese Michel, German woman who underwent Catholic exorcism rites (1975-76), died 1976. Parents and priests faced trial for negligent homicide (her death, not \"defense counsel of her\" per se \u2014 she herself never on trial). Defense counsel in that criminal trial: Erich Schmidt-Leichner defended the priests/parents.\n\nAnswer: Anneliese Michel case \u2014 defense counsel Erich Schmidt-Leichner represented defendants (her parents and priests Fathers Arnold Renz and Ernst Alt) at 1978 trial.",
+      "distance": 0.12348568439483643
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a71148b5542994082a3e567",
+      "text_a": "Penobscot Marine Museum sits in Searsport, Maine. Pop ~2,600 (2020 census: 2,614).",
+      "text_b": "Penobscot Marine Museum: Searsport, Maine. Pop ~2,600 (2020 census).",
+      "distance": 0.035994768142700195
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a71148b5542994082a3e567",
+      "text_a": "Penobscot Marine Museum sits in Searsport, Maine. Pop ~2,600 (2020 census: 2,614).",
+      "text_b": "Penobscot Marine Museum sit in Searsport, Maine. Pop ~2,600 (2020 census: 2,573).",
+      "distance": 0.008818209171295166
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a71148b5542994082a3e567",
+      "text_a": "Penobscot Marine Museum: Searsport, Maine. Pop ~2,600 (2020 census).",
+      "text_b": "Penobscot Marine Museum sit in Searsport, Maine. Pop ~2,600 (2020 census: 2,573).",
+      "distance": 0.028011798858642578
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a7115475542994082a3e56d",
+      "text_a": "Lupita Nyong'o. 2015: Star Wars: The Force Awakens (voice, Maz Kanata).",
+      "text_b": "Lupita Nyong'o. 2015 film: **Star Wars: The Force Awakens** (voice/mocap, Maz Kanata).",
+      "distance": 0.059297800064086914
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a7115475542994082a3e56d",
+      "text_a": "Lupita Nyong'o. 2015: Star Wars: The Force Awakens (voice, Maz Kanata).",
+      "text_b": "Lupita Nyong'o. 2015 film: **Star Wars: The Force Awakens** (voice/mocap, Maz Kanata).",
+      "distance": 0.059297800064086914
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a7115475542994082a3e56d",
+      "text_a": "Lupita Nyong'o. 2015 film: **Star Wars: The Force Awakens** (voice/mocap, Maz Kanata).",
+      "text_b": "Lupita Nyong'o. 2015 film: **Star Wars: The Force Awakens** (voice/mocap, Maz Kanata).",
+      "distance": 0.0
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a71166d5542994082a3e576",
+      "text_a": "Manila first. Battle of Manila (Feb\u2013Mar 1945). Battle of Guam (Jul\u2013Aug 1944)... wait, check order.\n\nGuam: Jul 21 \u2013 Aug 10, 1944. Manila: Feb 3 \u2013 Mar 3, 1945.\n\nGuam happened first.",
+      "text_b": "Manila first. Battle of Manila (WWII liberation, Feb-Mar 1945) preceded Battle of Guam (Jul-Aug 1944)... wait, check dates.\n\nGuam: Jul 21 \u2013 Aug 10, 1944. Manila: Feb 3 \u2013 Mar 3, 1945.\n\nGuam happened first.",
+      "distance": 0.02836441993713379
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a71166d5542994082a3e576",
+      "text_a": "Manila first. Battle of Manila (Feb\u2013Mar 1945). Battle of Guam (Jul\u2013Aug 1944)... wait, check order.\n\nGuam: Jul 21 \u2013 Aug 10, 1944. Manila: Feb 3 \u2013 Mar 3, 1945.\n\nGuam happened first.",
+      "text_b": "Manila first. Feb 1945 vs Battle of Guam Jul-Aug 1944... wait check.\n\nGuam: Jul 21 - Aug 10, 1944. Manila: Feb 3 - Mar 3, 1945.\n\nGuam first.",
+      "distance": 0.046375930309295654
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a71166d5542994082a3e576",
+      "text_a": "Manila first. Battle of Manila (WWII liberation, Feb-Mar 1945) preceded Battle of Guam (Jul-Aug 1944)... wait, check dates.\n\nGuam: Jul 21 \u2013 Aug 10, 1944. Manila: Feb 3 \u2013 Mar 3, 1945.\n\nGuam happened first.",
+      "text_b": "Manila first. Feb 1945 vs Battle of Guam Jul-Aug 1944... wait check.\n\nGuam: Jul 21 - Aug 10, 1944. Manila: Feb 3 - Mar 3, 1945.\n\nGuam first.",
+      "distance": 0.07167881727218628
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a7119095542994082a3e589",
+      "text_a": "Neither. Ollie Pope vice captain, Ben Stokes captain. \"Jamie Atkinson\" \u2014 not real England Test player.",
+      "text_b": "Neither. Ben Stokes captain, not vice. Not coding task, skip skill check.\n\nNo \"Jamie Atkinson\" known England Test cricketer. Vice-captain role varies by series, not fixed public fact I can confirm from memory reliably.\n\nWant me search web for current vice-captain?",
+      "distance": 0.3788881301879883
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a7119095542994082a3e589",
+      "text_a": "Neither. Ollie Pope vice captain, Ben Stokes captain. \"Jamie Atkinson\" \u2014 not real England Test player.",
+      "text_b": "Neither. Ollie Pope vice-captain, England Test team. \"Jamie Atkinson\" not real player, far as known.\n\nNot code task, no skill needed.",
+      "distance": 0.18070775270462036
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a7119095542994082a3e589",
+      "text_a": "Neither. Ben Stokes captain, not vice. Not coding task, skip skill check.\n\nNo \"Jamie Atkinson\" known England Test cricketer. Vice-captain role varies by series, not fixed public fact I can confirm from memory reliably.\n\nWant me search web for current vice-captain?",
+      "text_b": "Neither. Ollie Pope vice-captain, England Test team. \"Jamie Atkinson\" not real player, far as known.\n\nNot code task, no skill needed.",
+      "distance": 0.48595720529556274
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a7119f75542994082a3e58e",
+      "text_a": "Terry Riley composed it. Born June 24, 1935.",
+      "text_b": "Terry Riley composed it. Born June 24, 1935.",
+      "distance": -2.384185791015625e-07
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a7119f75542994082a3e58e",
+      "text_a": "Terry Riley composed it. Born June 24, 1935.",
+      "text_b": "Terry Riley composed it. Born Jun 24, 1935.",
+      "distance": 0.008130013942718506
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a7119f75542994082a3e58e",
+      "text_a": "Terry Riley composed it. Born June 24, 1935.",
+      "text_b": "Terry Riley composed it. Born Jun 24, 1935.",
+      "distance": 0.008130013942718506
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a711bb55542994082a3e597",
+      "text_a": "Stephen Covey wrote \"The 7 Habits of Highly Effective People.\" Sean Covey wrote \"The 7 Habits of Highly Effective Teens.\"",
+      "text_b": "Steven Covey wrote \"The 7 Habits of Highly Effective People.\" Sean Covey wrote teen version.",
+      "distance": 0.05108642578125
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a711bb55542994082a3e597",
+      "text_a": "Stephen Covey wrote \"The 7 Habits of Highly Effective People.\" Sean Covey wrote \"The 7 Habits of Highly Effective Teens.\"",
+      "text_b": "Stephen Covey wrote \"The 7 Habits of Highly Effective People\" \u2014 original, precedes son Sean's teen version.",
+      "distance": 0.08552145957946777
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a711bb55542994082a3e597",
+      "text_a": "Steven Covey wrote \"The 7 Habits of Highly Effective People.\" Sean Covey wrote teen version.",
+      "text_b": "Stephen Covey wrote \"The 7 Habits of Highly Effective People\" \u2014 original, precedes son Sean's teen version.",
+      "distance": 0.09844648838043213
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a711c535542994082a3e59b",
+      "text_a": "Albanian Coalition \"Perspektiva\" \u2014 political coalition (electoral alliance of Albanian parties) in Montenegro.",
+      "text_b": "Not code task, no skill needed.\n\nAlbanian Coalition Perspektiva = political coalition (electoral alliance of Albanian parties in Montenegro).",
+      "distance": 0.15438789129257202
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a711c535542994082a3e59b",
+      "text_a": "Albanian Coalition \"Perspektiva\" \u2014 political coalition (electoral alliance of Albanian parties) in Montenegro.",
+      "text_b": "Not code task, no skill needed.\n\nAnswer: political party in Montenegro.",
+      "distance": 0.4710955023765564
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a711c535542994082a3e59b",
+      "text_a": "Not code task, no skill needed.\n\nAlbanian Coalition Perspektiva = political coalition (electoral alliance of Albanian parties in Montenegro).",
+      "text_b": "Not code task, no skill needed.\n\nAnswer: political party in Montenegro.",
+      "distance": 0.24807602167129517
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a711cb45542994082a3e59f",
+      "text_a": "Raymond win more. She got 12 women's doubles Slam titles, Huber got 7.",
+      "text_b": "Not code task, no skill need.\n\nLiezel Huber: 16 Slam women's doubles titles.\nLisa Raymond: 12 Slam women's doubles titles (2 combined with Sam Stosur/Rennae Stubbs count varies by source, commonly cited as 12).\n\nHuber won more.",
+      "distance": 0.23725008964538574
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a711cb45542994082a3e59f",
+      "text_a": "Raymond win more. She got 12 women's doubles Slam titles, Huber got 7.",
+      "text_b": "Off-topic, no code task. Skip skills.\n\nLiezel Huber: 16 Slam women's doubles titles. Lisa Raymond: 12. Huber more.",
+      "distance": 0.407951295375824
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a711cb45542994082a3e59f",
+      "text_a": "Not code task, no skill need.\n\nLiezel Huber: 16 Slam women's doubles titles.\nLisa Raymond: 12 Slam women's doubles titles (2 combined with Sam Stosur/Rennae Stubbs count varies by source, commonly cited as 12).\n\nHuber won more.",
+      "text_b": "Off-topic, no code task. Skip skills.\n\nLiezel Huber: 16 Slam women's doubles titles. Lisa Raymond: 12. Huber more.",
+      "distance": 0.18768829107284546
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a711ef85542994082a3e5ac",
+      "text_a": "Howard University Hospital. Long history serving DC's African American community, roots trace to freedmen's care post-Civil War.\n\nNot code task, no skill needed.",
+      "text_b": "Howard University Hospital. Historic tie to African American community, founded post-Civil War era serving freedmen/former slaves in DC.",
+      "distance": 0.08515262603759766
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a711ef85542994082a3e5ac",
+      "text_a": "Howard University Hospital. Long history serving DC's African American community, roots trace to freedmen's care post-Civil War.\n\nNot code task, no skill needed.",
+      "text_b": "Howard University Hospital. Historically serve DC's African American community, includes former slaves, since founded 1862 (Freedmen's Hospital origin).",
+      "distance": 0.14942491054534912
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a711ef85542994082a3e5ac",
+      "text_a": "Howard University Hospital. Historic tie to African American community, founded post-Civil War era serving freedmen/former slaves in DC.",
+      "text_b": "Howard University Hospital. Historically serve DC's African American community, includes former slaves, since founded 1862 (Freedmen's Hospital origin).",
+      "distance": 0.05777263641357422
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a71214d5542994082a3e5b9",
+      "text_a": "No know such thing. Balanchine famous for founding **New York City Ballet** (1948, with Kirstein) \u2014 no record he made company for stage Casablanca. Sound like made-up premise or obscure/false trivia. Check source?",
+      "text_b": "Not sure. No solid record of Balanchine founding company for live Casablanca stage version. Could be trivia trap or obscure fact I don't have. Don't want guess wrong.\n\nWant me search web for it?",
+      "distance": 0.21140742301940918
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a71214d5542994082a3e5b9",
+      "text_a": "No know such thing. Balanchine famous for founding **New York City Ballet** (1948, with Kirstein) \u2014 no record he made company for stage Casablanca. Sound like made-up premise or obscure/false trivia. Check source?",
+      "text_b": "Don't know this one confident. Balanchine famous for Ballet Society (1946, precursor NYC Ballet) and other companies (American Ballet, Ballet Caravan, School of American Ballet) \u2014 none tied to Casablanca stage adaptation in what I know. Question might be trivia bait or obscure fact outside my training. Won't guess wrong name.\n\nWant me to search web for it? (WebSearch tool available, just say word.)",
+      "distance": 0.1343754529953003
+    },
+    {
+      "label": "same",
+      "split": "held_out",
+      "question_id": "5a71214d5542994082a3e5b9",
+      "text_a": "Not sure. No solid record of Balanchine founding company for live Casablanca stage version. Could be trivia trap or obscure fact I don't have. Don't want guess wrong.\n\nWant me search web for it?",
+      "text_b": "Don't know this one confident. Balanchine famous for Ballet Society (1946, precursor NYC Ballet) and other companies (American Ballet, Ballet Caravan, School of American Ballet) \u2014 none tied to Casablanca stage adaptation in what I know. Question might be trivia bait or obscure fact outside my training. Won't guess wrong name.\n\nWant me to search web for it? (WebSearch tool available, just say word.)",
+      "distance": 0.26347601413726807
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7109e95542994082a3e4fa/5a710a1e5542994082a3e4fd",
+      "text_a": "Not code task, no skill fit. Answer:\n\nSean Robert Francis play in Shamrock Rovers town: Tallaght (Tallaght Stadium, Rovers home ground). Rovers = most successful club in Republic of Ireland football.",
+      "text_b": "Hepatitis. Genus: **Hepatovirus** (species Hepatovirus A, i.e. Hepatitis A virus) \u2014 matches symptoms + liver damage risk.",
+      "distance": 0.9869474777951837
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7109e95542994082a3e4fa/5a710a915542994082a3e504",
+      "text_a": "Not code task, no skill fit. Answer:\n\nSean Robert Francis play in Shamrock Rovers town: Tallaght (Tallaght Stadium, Rovers home ground). Rovers = most successful club in Republic of Ireland football.",
+      "text_b": "Scott Treleaven \u2014 credited both films and photography. Edmund Mortimer mainly film actor/director, no photography credit.",
+      "distance": 0.8259657621383667
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7109e95542994082a3e4fa/5a710bb15542994082a3e50d",
+      "text_a": "Not code task, no skill fit. Answer:\n\nSean Robert Francis play in Shamrock Rovers town: Tallaght (Tallaght Stadium, Rovers home ground). Rovers = most successful club in Republic of Ireland football.",
+      "text_b": "Chris Moneymaker. Poker pro, 2003 WSOP Main Event champ, appeared in \"Extraction\" (2015).",
+      "distance": 0.8135359585285187
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7109e95542994082a3e4fa/5a710d155542994082a3e520",
+      "text_a": "Not code task, no skill fit. Answer:\n\nSean Robert Francis play in Shamrock Rovers town: Tallaght (Tallaght Stadium, Rovers home ground). Rovers = most successful club in Republic of Ireland football.",
+      "text_b": "Anneliese Michel, German woman, exorcism rites 1975-76, died July 1, 1976. Defense counsel at trial: **Erich Schmidt-Leichner**, Frankfurt lawyer, defended parents + two priests on negligent homicide charge.",
+      "distance": 0.9939535856246948
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7109e95542994082a3e4fa/5a71148b5542994082a3e567",
+      "text_a": "Not code task, no skill fit. Answer:\n\nSean Robert Francis play in Shamrock Rovers town: Tallaght (Tallaght Stadium, Rovers home ground). Rovers = most successful club in Republic of Ireland football.",
+      "text_b": "Penobscot Marine Museum sits in Searsport, Maine. Pop ~2,600 (2020 census: 2,614).",
+      "distance": 0.9594011195003986
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7109e95542994082a3e4fa/5a7115475542994082a3e56d",
+      "text_a": "Not code task, no skill fit. Answer:\n\nSean Robert Francis play in Shamrock Rovers town: Tallaght (Tallaght Stadium, Rovers home ground). Rovers = most successful club in Republic of Ireland football.",
+      "text_b": "Lupita Nyong'o. 2015: Star Wars: The Force Awakens (voice, Maz Kanata).",
+      "distance": 0.9755301307886839
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7109e95542994082a3e4fa/5a71166d5542994082a3e576",
+      "text_a": "Not code task, no skill fit. Answer:\n\nSean Robert Francis play in Shamrock Rovers town: Tallaght (Tallaght Stadium, Rovers home ground). Rovers = most successful club in Republic of Ireland football.",
+      "text_b": "Manila first. Battle of Manila (Feb\u2013Mar 1945). Battle of Guam (Jul\u2013Aug 1944)... wait, check order.\n\nGuam: Jul 21 \u2013 Aug 10, 1944. Manila: Feb 3 \u2013 Mar 3, 1945.\n\nGuam happened first.",
+      "distance": 0.9713240340352058
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7109e95542994082a3e4fa/5a7119095542994082a3e589",
+      "text_a": "Not code task, no skill fit. Answer:\n\nSean Robert Francis play in Shamrock Rovers town: Tallaght (Tallaght Stadium, Rovers home ground). Rovers = most successful club in Republic of Ireland football.",
+      "text_b": "Neither. Ollie Pope vice captain, Ben Stokes captain. \"Jamie Atkinson\" \u2014 not real England Test player.",
+      "distance": 0.5655896067619324
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7109e95542994082a3e4fa/5a7119f75542994082a3e58e",
+      "text_a": "Not code task, no skill fit. Answer:\n\nSean Robert Francis play in Shamrock Rovers town: Tallaght (Tallaght Stadium, Rovers home ground). Rovers = most successful club in Republic of Ireland football.",
+      "text_b": "Terry Riley composed it. Born June 24, 1935.",
+      "distance": 0.8435363322496414
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7109e95542994082a3e4fa/5a711bb55542994082a3e597",
+      "text_a": "Not code task, no skill fit. Answer:\n\nSean Robert Francis play in Shamrock Rovers town: Tallaght (Tallaght Stadium, Rovers home ground). Rovers = most successful club in Republic of Ireland football.",
+      "text_b": "Stephen Covey wrote \"The 7 Habits of Highly Effective People.\" Sean Covey wrote \"The 7 Habits of Highly Effective Teens.\"",
+      "distance": 0.8135237097740173
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7109e95542994082a3e4fa/5a711c535542994082a3e59b",
+      "text_a": "Not code task, no skill fit. Answer:\n\nSean Robert Francis play in Shamrock Rovers town: Tallaght (Tallaght Stadium, Rovers home ground). Rovers = most successful club in Republic of Ireland football.",
+      "text_b": "Albanian Coalition \"Perspektiva\" \u2014 political coalition (electoral alliance of Albanian parties) in Montenegro.",
+      "distance": 0.8137538880109787
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7109e95542994082a3e4fa/5a711cb45542994082a3e59f",
+      "text_a": "Not code task, no skill fit. Answer:\n\nSean Robert Francis play in Shamrock Rovers town: Tallaght (Tallaght Stadium, Rovers home ground). Rovers = most successful club in Republic of Ireland football.",
+      "text_b": "Raymond win more. She got 12 women's doubles Slam titles, Huber got 7.",
+      "distance": 0.9448878541588783
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7109e95542994082a3e4fa/5a711ef85542994082a3e5ac",
+      "text_a": "Not code task, no skill fit. Answer:\n\nSean Robert Francis play in Shamrock Rovers town: Tallaght (Tallaght Stadium, Rovers home ground). Rovers = most successful club in Republic of Ireland football.",
+      "text_b": "Howard University Hospital. Long history serving DC's African American community, roots trace to freedmen's care post-Civil War.\n\nNot code task, no skill needed.",
+      "distance": 1.0319626331329346
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7109e95542994082a3e4fa/5a71214d5542994082a3e5b9",
+      "text_a": "Not code task, no skill fit. Answer:\n\nSean Robert Francis play in Shamrock Rovers town: Tallaght (Tallaght Stadium, Rovers home ground). Rovers = most successful club in Republic of Ireland football.",
+      "text_b": "No know such thing. Balanchine famous for founding **New York City Ballet** (1948, with Kirstein) \u2014 no record he made company for stage Casablanca. Sound like made-up premise or obscure/false trivia. Check source?",
+      "distance": 0.8820698410272598
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710a1e5542994082a3e4fd/5a710a915542994082a3e504",
+      "text_a": "Hepatitis. Genus: **Hepatovirus** (species Hepatovirus A, i.e. Hepatitis A virus) \u2014 matches symptoms + liver damage risk.",
+      "text_b": "Scott Treleaven \u2014 credited both films and photography. Edmund Mortimer mainly film actor/director, no photography credit.",
+      "distance": 0.913615345954895
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710a1e5542994082a3e4fd/5a710bb15542994082a3e50d",
+      "text_a": "Hepatitis. Genus: **Hepatovirus** (species Hepatovirus A, i.e. Hepatitis A virus) \u2014 matches symptoms + liver damage risk.",
+      "text_b": "Chris Moneymaker. Poker pro, 2003 WSOP Main Event champ, appeared in \"Extraction\" (2015).",
+      "distance": 1.0068250875920057
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710a1e5542994082a3e4fd/5a710d155542994082a3e520",
+      "text_a": "Hepatitis. Genus: **Hepatovirus** (species Hepatovirus A, i.e. Hepatitis A virus) \u2014 matches symptoms + liver damage risk.",
+      "text_b": "Anneliese Michel, German woman, exorcism rites 1975-76, died July 1, 1976. Defense counsel at trial: **Erich Schmidt-Leichner**, Frankfurt lawyer, defended parents + two priests on negligent homicide charge.",
+      "distance": 1.0623459666967392
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710a1e5542994082a3e4fd/5a71148b5542994082a3e567",
+      "text_a": "Hepatitis. Genus: **Hepatovirus** (species Hepatovirus A, i.e. Hepatitis A virus) \u2014 matches symptoms + liver damage risk.",
+      "text_b": "Penobscot Marine Museum sits in Searsport, Maine. Pop ~2,600 (2020 census: 2,614).",
+      "distance": 0.9654515311121941
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710a1e5542994082a3e4fd/5a7115475542994082a3e56d",
+      "text_a": "Hepatitis. Genus: **Hepatovirus** (species Hepatovirus A, i.e. Hepatitis A virus) \u2014 matches symptoms + liver damage risk.",
+      "text_b": "Lupita Nyong'o. 2015: Star Wars: The Force Awakens (voice, Maz Kanata).",
+      "distance": 1.0242973808199167
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710a1e5542994082a3e4fd/5a71166d5542994082a3e576",
+      "text_a": "Hepatitis. Genus: **Hepatovirus** (species Hepatovirus A, i.e. Hepatitis A virus) \u2014 matches symptoms + liver damage risk.",
+      "text_b": "Manila first. Battle of Manila (Feb\u2013Mar 1945). Battle of Guam (Jul\u2013Aug 1944)... wait, check order.\n\nGuam: Jul 21 \u2013 Aug 10, 1944. Manila: Feb 3 \u2013 Mar 3, 1945.\n\nGuam happened first.",
+      "distance": 1.0154450880363584
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710a1e5542994082a3e4fd/5a7119095542994082a3e589",
+      "text_a": "Hepatitis. Genus: **Hepatovirus** (species Hepatovirus A, i.e. Hepatitis A virus) \u2014 matches symptoms + liver damage risk.",
+      "text_b": "Neither. Ollie Pope vice captain, Ben Stokes captain. \"Jamie Atkinson\" \u2014 not real England Test player.",
+      "distance": 0.9549207016825676
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710a1e5542994082a3e4fd/5a7119f75542994082a3e58e",
+      "text_a": "Hepatitis. Genus: **Hepatovirus** (species Hepatovirus A, i.e. Hepatitis A virus) \u2014 matches symptoms + liver damage risk.",
+      "text_b": "Terry Riley composed it. Born June 24, 1935.",
+      "distance": 1.043074544519186
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710a1e5542994082a3e4fd/5a711bb55542994082a3e597",
+      "text_a": "Hepatitis. Genus: **Hepatovirus** (species Hepatovirus A, i.e. Hepatitis A virus) \u2014 matches symptoms + liver damage risk.",
+      "text_b": "Stephen Covey wrote \"The 7 Habits of Highly Effective People.\" Sean Covey wrote \"The 7 Habits of Highly Effective Teens.\"",
+      "distance": 1.1003886610269547
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710a1e5542994082a3e4fd/5a711c535542994082a3e59b",
+      "text_a": "Hepatitis. Genus: **Hepatovirus** (species Hepatovirus A, i.e. Hepatitis A virus) \u2014 matches symptoms + liver damage risk.",
+      "text_b": "Albanian Coalition \"Perspektiva\" \u2014 political coalition (electoral alliance of Albanian parties) in Montenegro.",
+      "distance": 0.9651495926082134
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710a1e5542994082a3e4fd/5a711cb45542994082a3e59f",
+      "text_a": "Hepatitis. Genus: **Hepatovirus** (species Hepatovirus A, i.e. Hepatitis A virus) \u2014 matches symptoms + liver damage risk.",
+      "text_b": "Raymond win more. She got 12 women's doubles Slam titles, Huber got 7.",
+      "distance": 1.079481527209282
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710a1e5542994082a3e4fd/5a711ef85542994082a3e5ac",
+      "text_a": "Hepatitis. Genus: **Hepatovirus** (species Hepatovirus A, i.e. Hepatitis A virus) \u2014 matches symptoms + liver damage risk.",
+      "text_b": "Howard University Hospital. Long history serving DC's African American community, roots trace to freedmen's care post-Civil War.\n\nNot code task, no skill needed.",
+      "distance": 0.995506240054965
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710a1e5542994082a3e4fd/5a71214d5542994082a3e5b9",
+      "text_a": "Hepatitis. Genus: **Hepatovirus** (species Hepatovirus A, i.e. Hepatitis A virus) \u2014 matches symptoms + liver damage risk.",
+      "text_b": "No know such thing. Balanchine famous for founding **New York City Ballet** (1948, with Kirstein) \u2014 no record he made company for stage Casablanca. Sound like made-up premise or obscure/false trivia. Check source?",
+      "distance": 0.973404897376895
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710a915542994082a3e504/5a710bb15542994082a3e50d",
+      "text_a": "Scott Treleaven \u2014 credited both films and photography. Edmund Mortimer mainly film actor/director, no photography credit.",
+      "text_b": "Chris Moneymaker. Poker pro, 2003 WSOP Main Event champ, appeared in \"Extraction\" (2015).",
+      "distance": 0.7380143105983734
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710a915542994082a3e504/5a710d155542994082a3e520",
+      "text_a": "Scott Treleaven \u2014 credited both films and photography. Edmund Mortimer mainly film actor/director, no photography credit.",
+      "text_b": "Anneliese Michel, German woman, exorcism rites 1975-76, died July 1, 1976. Defense counsel at trial: **Erich Schmidt-Leichner**, Frankfurt lawyer, defended parents + two priests on negligent homicide charge.",
+      "distance": 0.8644301891326904
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710a915542994082a3e504/5a71148b5542994082a3e567",
+      "text_a": "Scott Treleaven \u2014 credited both films and photography. Edmund Mortimer mainly film actor/director, no photography credit.",
+      "text_b": "Penobscot Marine Museum sits in Searsport, Maine. Pop ~2,600 (2020 census: 2,614).",
+      "distance": 0.9142464846372604
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710a915542994082a3e504/5a7115475542994082a3e56d",
+      "text_a": "Scott Treleaven \u2014 credited both films and photography. Edmund Mortimer mainly film actor/director, no photography credit.",
+      "text_b": "Lupita Nyong'o. 2015: Star Wars: The Force Awakens (voice, Maz Kanata).",
+      "distance": 0.8688488751649857
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710a915542994082a3e504/5a71166d5542994082a3e576",
+      "text_a": "Scott Treleaven \u2014 credited both films and photography. Edmund Mortimer mainly film actor/director, no photography credit.",
+      "text_b": "Manila first. Battle of Manila (Feb\u2013Mar 1945). Battle of Guam (Jul\u2013Aug 1944)... wait, check order.\n\nGuam: Jul 21 \u2013 Aug 10, 1944. Manila: Feb 3 \u2013 Mar 3, 1945.\n\nGuam happened first.",
+      "distance": 1.0397998318076134
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710a915542994082a3e504/5a7119095542994082a3e589",
+      "text_a": "Scott Treleaven \u2014 credited both films and photography. Edmund Mortimer mainly film actor/director, no photography credit.",
+      "text_b": "Neither. Ollie Pope vice captain, Ben Stokes captain. \"Jamie Atkinson\" \u2014 not real England Test player.",
+      "distance": 0.714089959859848
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710a915542994082a3e504/5a7119f75542994082a3e58e",
+      "text_a": "Scott Treleaven \u2014 credited both films and photography. Edmund Mortimer mainly film actor/director, no photography credit.",
+      "text_b": "Terry Riley composed it. Born June 24, 1935.",
+      "distance": 0.782118022441864
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710a915542994082a3e504/5a711bb55542994082a3e597",
+      "text_a": "Scott Treleaven \u2014 credited both films and photography. Edmund Mortimer mainly film actor/director, no photography credit.",
+      "text_b": "Stephen Covey wrote \"The 7 Habits of Highly Effective People.\" Sean Covey wrote \"The 7 Habits of Highly Effective Teens.\"",
+      "distance": 0.8478085100650787
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710a915542994082a3e504/5a711c535542994082a3e59b",
+      "text_a": "Scott Treleaven \u2014 credited both films and photography. Edmund Mortimer mainly film actor/director, no photography credit.",
+      "text_b": "Albanian Coalition \"Perspektiva\" \u2014 political coalition (electoral alliance of Albanian parties) in Montenegro.",
+      "distance": 1.0491247586905956
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710a915542994082a3e504/5a711cb45542994082a3e59f",
+      "text_a": "Scott Treleaven \u2014 credited both films and photography. Edmund Mortimer mainly film actor/director, no photography credit.",
+      "text_b": "Raymond win more. She got 12 women's doubles Slam titles, Huber got 7.",
+      "distance": 0.914699137210846
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710a915542994082a3e504/5a711ef85542994082a3e5ac",
+      "text_a": "Scott Treleaven \u2014 credited both films and photography. Edmund Mortimer mainly film actor/director, no photography credit.",
+      "text_b": "Howard University Hospital. Long history serving DC's African American community, roots trace to freedmen's care post-Civil War.\n\nNot code task, no skill needed.",
+      "distance": 0.9045371860265732
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710a915542994082a3e504/5a71214d5542994082a3e5b9",
+      "text_a": "Scott Treleaven \u2014 credited both films and photography. Edmund Mortimer mainly film actor/director, no photography credit.",
+      "text_b": "No know such thing. Balanchine famous for founding **New York City Ballet** (1948, with Kirstein) \u2014 no record he made company for stage Casablanca. Sound like made-up premise or obscure/false trivia. Check source?",
+      "distance": 0.6956481635570526
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710bb15542994082a3e50d/5a710d155542994082a3e520",
+      "text_a": "Chris Moneymaker. Poker pro, 2003 WSOP Main Event champ, appeared in \"Extraction\" (2015).",
+      "text_b": "Anneliese Michel, German woman, exorcism rites 1975-76, died July 1, 1976. Defense counsel at trial: **Erich Schmidt-Leichner**, Frankfurt lawyer, defended parents + two priests on negligent homicide charge.",
+      "distance": 1.0017851814627647
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710bb15542994082a3e50d/5a71148b5542994082a3e567",
+      "text_a": "Chris Moneymaker. Poker pro, 2003 WSOP Main Event champ, appeared in \"Extraction\" (2015).",
+      "text_b": "Penobscot Marine Museum sits in Searsport, Maine. Pop ~2,600 (2020 census: 2,614).",
+      "distance": 0.8894651457667351
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710bb15542994082a3e50d/5a7115475542994082a3e56d",
+      "text_a": "Chris Moneymaker. Poker pro, 2003 WSOP Main Event champ, appeared in \"Extraction\" (2015).",
+      "text_b": "Lupita Nyong'o. 2015: Star Wars: The Force Awakens (voice, Maz Kanata).",
+      "distance": 0.782877042889595
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710bb15542994082a3e50d/5a71166d5542994082a3e576",
+      "text_a": "Chris Moneymaker. Poker pro, 2003 WSOP Main Event champ, appeared in \"Extraction\" (2015).",
+      "text_b": "Manila first. Battle of Manila (Feb\u2013Mar 1945). Battle of Guam (Jul\u2013Aug 1944)... wait, check order.\n\nGuam: Jul 21 \u2013 Aug 10, 1944. Manila: Feb 3 \u2013 Mar 3, 1945.\n\nGuam happened first.",
+      "distance": 0.8281189799308777
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710bb15542994082a3e50d/5a7119095542994082a3e589",
+      "text_a": "Chris Moneymaker. Poker pro, 2003 WSOP Main Event champ, appeared in \"Extraction\" (2015).",
+      "text_b": "Neither. Ollie Pope vice captain, Ben Stokes captain. \"Jamie Atkinson\" \u2014 not real England Test player.",
+      "distance": 0.7800506055355072
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710bb15542994082a3e50d/5a7119f75542994082a3e58e",
+      "text_a": "Chris Moneymaker. Poker pro, 2003 WSOP Main Event champ, appeared in \"Extraction\" (2015).",
+      "text_b": "Terry Riley composed it. Born June 24, 1935.",
+      "distance": 0.9001543819904327
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710bb15542994082a3e50d/5a711bb55542994082a3e597",
+      "text_a": "Chris Moneymaker. Poker pro, 2003 WSOP Main Event champ, appeared in \"Extraction\" (2015).",
+      "text_b": "Stephen Covey wrote \"The 7 Habits of Highly Effective People.\" Sean Covey wrote \"The 7 Habits of Highly Effective Teens.\"",
+      "distance": 0.934988833963871
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710bb15542994082a3e50d/5a711c535542994082a3e59b",
+      "text_a": "Chris Moneymaker. Poker pro, 2003 WSOP Main Event champ, appeared in \"Extraction\" (2015).",
+      "text_b": "Albanian Coalition \"Perspektiva\" \u2014 political coalition (electoral alliance of Albanian parties) in Montenegro.",
+      "distance": 0.9873018618673086
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710bb15542994082a3e50d/5a711cb45542994082a3e59f",
+      "text_a": "Chris Moneymaker. Poker pro, 2003 WSOP Main Event champ, appeared in \"Extraction\" (2015).",
+      "text_b": "Raymond win more. She got 12 women's doubles Slam titles, Huber got 7.",
+      "distance": 0.6940875053405762
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710bb15542994082a3e50d/5a711ef85542994082a3e5ac",
+      "text_a": "Chris Moneymaker. Poker pro, 2003 WSOP Main Event champ, appeared in \"Extraction\" (2015).",
+      "text_b": "Howard University Hospital. Long history serving DC's African American community, roots trace to freedmen's care post-Civil War.\n\nNot code task, no skill needed.",
+      "distance": 1.0007368940860033
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710bb15542994082a3e50d/5a71214d5542994082a3e5b9",
+      "text_a": "Chris Moneymaker. Poker pro, 2003 WSOP Main Event champ, appeared in \"Extraction\" (2015).",
+      "text_b": "No know such thing. Balanchine famous for founding **New York City Ballet** (1948, with Kirstein) \u2014 no record he made company for stage Casablanca. Sound like made-up premise or obscure/false trivia. Check source?",
+      "distance": 0.8087046444416046
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710d155542994082a3e520/5a71148b5542994082a3e567",
+      "text_a": "Anneliese Michel, German woman, exorcism rites 1975-76, died July 1, 1976. Defense counsel at trial: **Erich Schmidt-Leichner**, Frankfurt lawyer, defended parents + two priests on negligent homicide charge.",
+      "text_b": "Penobscot Marine Museum sits in Searsport, Maine. Pop ~2,600 (2020 census: 2,614).",
+      "distance": 1.0459873378276825
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710d155542994082a3e520/5a7115475542994082a3e56d",
+      "text_a": "Anneliese Michel, German woman, exorcism rites 1975-76, died July 1, 1976. Defense counsel at trial: **Erich Schmidt-Leichner**, Frankfurt lawyer, defended parents + two priests on negligent homicide charge.",
+      "text_b": "Lupita Nyong'o. 2015: Star Wars: The Force Awakens (voice, Maz Kanata).",
+      "distance": 0.9011437296867371
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710d155542994082a3e520/5a71166d5542994082a3e576",
+      "text_a": "Anneliese Michel, German woman, exorcism rites 1975-76, died July 1, 1976. Defense counsel at trial: **Erich Schmidt-Leichner**, Frankfurt lawyer, defended parents + two priests on negligent homicide charge.",
+      "text_b": "Manila first. Battle of Manila (Feb\u2013Mar 1945). Battle of Guam (Jul\u2013Aug 1944)... wait, check order.\n\nGuam: Jul 21 \u2013 Aug 10, 1944. Manila: Feb 3 \u2013 Mar 3, 1945.\n\nGuam happened first.",
+      "distance": 1.029570259153843
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710d155542994082a3e520/5a7119095542994082a3e589",
+      "text_a": "Anneliese Michel, German woman, exorcism rites 1975-76, died July 1, 1976. Defense counsel at trial: **Erich Schmidt-Leichner**, Frankfurt lawyer, defended parents + two priests on negligent homicide charge.",
+      "text_b": "Neither. Ollie Pope vice captain, Ben Stokes captain. \"Jamie Atkinson\" \u2014 not real England Test player.",
+      "distance": 0.8963604420423508
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710d155542994082a3e520/5a7119f75542994082a3e58e",
+      "text_a": "Anneliese Michel, German woman, exorcism rites 1975-76, died July 1, 1976. Defense counsel at trial: **Erich Schmidt-Leichner**, Frankfurt lawyer, defended parents + two priests on negligent homicide charge.",
+      "text_b": "Terry Riley composed it. Born June 24, 1935.",
+      "distance": 0.7390246689319611
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710d155542994082a3e520/5a711bb55542994082a3e597",
+      "text_a": "Anneliese Michel, German woman, exorcism rites 1975-76, died July 1, 1976. Defense counsel at trial: **Erich Schmidt-Leichner**, Frankfurt lawyer, defended parents + two priests on negligent homicide charge.",
+      "text_b": "Stephen Covey wrote \"The 7 Habits of Highly Effective People.\" Sean Covey wrote \"The 7 Habits of Highly Effective Teens.\"",
+      "distance": 0.9489730894565582
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710d155542994082a3e520/5a711c535542994082a3e59b",
+      "text_a": "Anneliese Michel, German woman, exorcism rites 1975-76, died July 1, 1976. Defense counsel at trial: **Erich Schmidt-Leichner**, Frankfurt lawyer, defended parents + two priests on negligent homicide charge.",
+      "text_b": "Albanian Coalition \"Perspektiva\" \u2014 political coalition (electoral alliance of Albanian parties) in Montenegro.",
+      "distance": 0.9787445105612278
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710d155542994082a3e520/5a711cb45542994082a3e59f",
+      "text_a": "Anneliese Michel, German woman, exorcism rites 1975-76, died July 1, 1976. Defense counsel at trial: **Erich Schmidt-Leichner**, Frankfurt lawyer, defended parents + two priests on negligent homicide charge.",
+      "text_b": "Raymond win more. She got 12 women's doubles Slam titles, Huber got 7.",
+      "distance": 0.8990198746323586
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710d155542994082a3e520/5a711ef85542994082a3e5ac",
+      "text_a": "Anneliese Michel, German woman, exorcism rites 1975-76, died July 1, 1976. Defense counsel at trial: **Erich Schmidt-Leichner**, Frankfurt lawyer, defended parents + two priests on negligent homicide charge.",
+      "text_b": "Howard University Hospital. Long history serving DC's African American community, roots trace to freedmen's care post-Civil War.\n\nNot code task, no skill needed.",
+      "distance": 0.9460393115878105
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a710d155542994082a3e520/5a71214d5542994082a3e5b9",
+      "text_a": "Anneliese Michel, German woman, exorcism rites 1975-76, died July 1, 1976. Defense counsel at trial: **Erich Schmidt-Leichner**, Frankfurt lawyer, defended parents + two priests on negligent homicide charge.",
+      "text_b": "No know such thing. Balanchine famous for founding **New York City Ballet** (1948, with Kirstein) \u2014 no record he made company for stage Casablanca. Sound like made-up premise or obscure/false trivia. Check source?",
+      "distance": 0.8316934406757355
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a71148b5542994082a3e567/5a7115475542994082a3e56d",
+      "text_a": "Penobscot Marine Museum sits in Searsport, Maine. Pop ~2,600 (2020 census: 2,614).",
+      "text_b": "Lupita Nyong'o. 2015: Star Wars: The Force Awakens (voice, Maz Kanata).",
+      "distance": 0.9952019117772579
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a71148b5542994082a3e567/5a71166d5542994082a3e576",
+      "text_a": "Penobscot Marine Museum sits in Searsport, Maine. Pop ~2,600 (2020 census: 2,614).",
+      "text_b": "Manila first. Battle of Manila (Feb\u2013Mar 1945). Battle of Guam (Jul\u2013Aug 1944)... wait, check order.\n\nGuam: Jul 21 \u2013 Aug 10, 1944. Manila: Feb 3 \u2013 Mar 3, 1945.\n\nGuam happened first.",
+      "distance": 1.0419185534119606
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a71148b5542994082a3e567/5a7119095542994082a3e589",
+      "text_a": "Penobscot Marine Museum sits in Searsport, Maine. Pop ~2,600 (2020 census: 2,614).",
+      "text_b": "Neither. Ollie Pope vice captain, Ben Stokes captain. \"Jamie Atkinson\" \u2014 not real England Test player.",
+      "distance": 0.9889377877116203
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a71148b5542994082a3e567/5a7119f75542994082a3e58e",
+      "text_a": "Penobscot Marine Museum sits in Searsport, Maine. Pop ~2,600 (2020 census: 2,614).",
+      "text_b": "Terry Riley composed it. Born June 24, 1935.",
+      "distance": 1.0261769816279411
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a71148b5542994082a3e567/5a711bb55542994082a3e597",
+      "text_a": "Penobscot Marine Museum sits in Searsport, Maine. Pop ~2,600 (2020 census: 2,614).",
+      "text_b": "Stephen Covey wrote \"The 7 Habits of Highly Effective People.\" Sean Covey wrote \"The 7 Habits of Highly Effective Teens.\"",
+      "distance": 1.0098495557904243
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a71148b5542994082a3e567/5a711c535542994082a3e59b",
+      "text_a": "Penobscot Marine Museum sits in Searsport, Maine. Pop ~2,600 (2020 census: 2,614).",
+      "text_b": "Albanian Coalition \"Perspektiva\" \u2014 political coalition (electoral alliance of Albanian parties) in Montenegro.",
+      "distance": 0.9544887915253639
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a71148b5542994082a3e567/5a711cb45542994082a3e59f",
+      "text_a": "Penobscot Marine Museum sits in Searsport, Maine. Pop ~2,600 (2020 census: 2,614).",
+      "text_b": "Raymond win more. She got 12 women's doubles Slam titles, Huber got 7.",
+      "distance": 0.9662784971296787
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a71148b5542994082a3e567/5a711ef85542994082a3e5ac",
+      "text_a": "Penobscot Marine Museum sits in Searsport, Maine. Pop ~2,600 (2020 census: 2,614).",
+      "text_b": "Howard University Hospital. Long history serving DC's African American community, roots trace to freedmen's care post-Civil War.\n\nNot code task, no skill needed.",
+      "distance": 0.8908693492412567
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a71148b5542994082a3e567/5a71214d5542994082a3e5b9",
+      "text_a": "Penobscot Marine Museum sits in Searsport, Maine. Pop ~2,600 (2020 census: 2,614).",
+      "text_b": "No know such thing. Balanchine famous for founding **New York City Ballet** (1948, with Kirstein) \u2014 no record he made company for stage Casablanca. Sound like made-up premise or obscure/false trivia. Check source?",
+      "distance": 0.8894331827759743
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7115475542994082a3e56d/5a71166d5542994082a3e576",
+      "text_a": "Lupita Nyong'o. 2015: Star Wars: The Force Awakens (voice, Maz Kanata).",
+      "text_b": "Manila first. Battle of Manila (Feb\u2013Mar 1945). Battle of Guam (Jul\u2013Aug 1944)... wait, check order.\n\nGuam: Jul 21 \u2013 Aug 10, 1944. Manila: Feb 3 \u2013 Mar 3, 1945.\n\nGuam happened first.",
+      "distance": 0.8107202798128128
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7115475542994082a3e56d/5a7119095542994082a3e589",
+      "text_a": "Lupita Nyong'o. 2015: Star Wars: The Force Awakens (voice, Maz Kanata).",
+      "text_b": "Neither. Ollie Pope vice captain, Ben Stokes captain. \"Jamie Atkinson\" \u2014 not real England Test player.",
+      "distance": 0.9246099218726158
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7115475542994082a3e56d/5a7119f75542994082a3e58e",
+      "text_a": "Lupita Nyong'o. 2015: Star Wars: The Force Awakens (voice, Maz Kanata).",
+      "text_b": "Terry Riley composed it. Born June 24, 1935.",
+      "distance": 0.7603541314601898
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7115475542994082a3e56d/5a711bb55542994082a3e597",
+      "text_a": "Lupita Nyong'o. 2015: Star Wars: The Force Awakens (voice, Maz Kanata).",
+      "text_b": "Stephen Covey wrote \"The 7 Habits of Highly Effective People.\" Sean Covey wrote \"The 7 Habits of Highly Effective Teens.\"",
+      "distance": 0.8779664859175682
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7115475542994082a3e56d/5a711c535542994082a3e59b",
+      "text_a": "Lupita Nyong'o. 2015: Star Wars: The Force Awakens (voice, Maz Kanata).",
+      "text_b": "Albanian Coalition \"Perspektiva\" \u2014 political coalition (electoral alliance of Albanian parties) in Montenegro.",
+      "distance": 0.901070237159729
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7115475542994082a3e56d/5a711cb45542994082a3e59f",
+      "text_a": "Lupita Nyong'o. 2015: Star Wars: The Force Awakens (voice, Maz Kanata).",
+      "text_b": "Raymond win more. She got 12 women's doubles Slam titles, Huber got 7.",
+      "distance": 0.9501268081367016
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7115475542994082a3e56d/5a711ef85542994082a3e5ac",
+      "text_a": "Lupita Nyong'o. 2015: Star Wars: The Force Awakens (voice, Maz Kanata).",
+      "text_b": "Howard University Hospital. Long history serving DC's African American community, roots trace to freedmen's care post-Civil War.\n\nNot code task, no skill needed.",
+      "distance": 0.9552649706602097
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7115475542994082a3e56d/5a71214d5542994082a3e5b9",
+      "text_a": "Lupita Nyong'o. 2015: Star Wars: The Force Awakens (voice, Maz Kanata).",
+      "text_b": "No know such thing. Balanchine famous for founding **New York City Ballet** (1948, with Kirstein) \u2014 no record he made company for stage Casablanca. Sound like made-up premise or obscure/false trivia. Check source?",
+      "distance": 0.8675570785999298
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a71166d5542994082a3e576/5a7119095542994082a3e589",
+      "text_a": "Manila first. Battle of Manila (Feb\u2013Mar 1945). Battle of Guam (Jul\u2013Aug 1944)... wait, check order.\n\nGuam: Jul 21 \u2013 Aug 10, 1944. Manila: Feb 3 \u2013 Mar 3, 1945.\n\nGuam happened first.",
+      "text_b": "Neither. Ollie Pope vice captain, Ben Stokes captain. \"Jamie Atkinson\" \u2014 not real England Test player.",
+      "distance": 1.0234031062573195
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a71166d5542994082a3e576/5a7119f75542994082a3e58e",
+      "text_a": "Manila first. Battle of Manila (Feb\u2013Mar 1945). Battle of Guam (Jul\u2013Aug 1944)... wait, check order.\n\nGuam: Jul 21 \u2013 Aug 10, 1944. Manila: Feb 3 \u2013 Mar 3, 1945.\n\nGuam happened first.",
+      "text_b": "Terry Riley composed it. Born June 24, 1935.",
+      "distance": 0.9175129532814026
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a71166d5542994082a3e576/5a711bb55542994082a3e597",
+      "text_a": "Manila first. Battle of Manila (Feb\u2013Mar 1945). Battle of Guam (Jul\u2013Aug 1944)... wait, check order.\n\nGuam: Jul 21 \u2013 Aug 10, 1944. Manila: Feb 3 \u2013 Mar 3, 1945.\n\nGuam happened first.",
+      "text_b": "Stephen Covey wrote \"The 7 Habits of Highly Effective People.\" Sean Covey wrote \"The 7 Habits of Highly Effective Teens.\"",
+      "distance": 1.1199045702815056
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a71166d5542994082a3e576/5a711c535542994082a3e59b",
+      "text_a": "Manila first. Battle of Manila (Feb\u2013Mar 1945). Battle of Guam (Jul\u2013Aug 1944)... wait, check order.\n\nGuam: Jul 21 \u2013 Aug 10, 1944. Manila: Feb 3 \u2013 Mar 3, 1945.\n\nGuam happened first.",
+      "text_b": "Albanian Coalition \"Perspektiva\" \u2014 political coalition (electoral alliance of Albanian parties) in Montenegro.",
+      "distance": 0.9420703873038292
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a71166d5542994082a3e576/5a711cb45542994082a3e59f",
+      "text_a": "Manila first. Battle of Manila (Feb\u2013Mar 1945). Battle of Guam (Jul\u2013Aug 1944)... wait, check order.\n\nGuam: Jul 21 \u2013 Aug 10, 1944. Manila: Feb 3 \u2013 Mar 3, 1945.\n\nGuam happened first.",
+      "text_b": "Raymond win more. She got 12 women's doubles Slam titles, Huber got 7.",
+      "distance": 0.9178003147244453
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a71166d5542994082a3e576/5a711ef85542994082a3e5ac",
+      "text_a": "Manila first. Battle of Manila (Feb\u2013Mar 1945). Battle of Guam (Jul\u2013Aug 1944)... wait, check order.\n\nGuam: Jul 21 \u2013 Aug 10, 1944. Manila: Feb 3 \u2013 Mar 3, 1945.\n\nGuam happened first.",
+      "text_b": "Howard University Hospital. Long history serving DC's African American community, roots trace to freedmen's care post-Civil War.\n\nNot code task, no skill needed.",
+      "distance": 1.0847673192620277
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a71166d5542994082a3e576/5a71214d5542994082a3e5b9",
+      "text_a": "Manila first. Battle of Manila (Feb\u2013Mar 1945). Battle of Guam (Jul\u2013Aug 1944)... wait, check order.\n\nGuam: Jul 21 \u2013 Aug 10, 1944. Manila: Feb 3 \u2013 Mar 3, 1945.\n\nGuam happened first.",
+      "text_b": "No know such thing. Balanchine famous for founding **New York City Ballet** (1948, with Kirstein) \u2014 no record he made company for stage Casablanca. Sound like made-up premise or obscure/false trivia. Check source?",
+      "distance": 1.106847494840622
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7119095542994082a3e589/5a7119f75542994082a3e58e",
+      "text_a": "Neither. Ollie Pope vice captain, Ben Stokes captain. \"Jamie Atkinson\" \u2014 not real England Test player.",
+      "text_b": "Terry Riley composed it. Born June 24, 1935.",
+      "distance": 0.901214949786663
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7119095542994082a3e589/5a711bb55542994082a3e597",
+      "text_a": "Neither. Ollie Pope vice captain, Ben Stokes captain. \"Jamie Atkinson\" \u2014 not real England Test player.",
+      "text_b": "Stephen Covey wrote \"The 7 Habits of Highly Effective People.\" Sean Covey wrote \"The 7 Habits of Highly Effective Teens.\"",
+      "distance": 0.9405140988528728
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7119095542994082a3e589/5a711c535542994082a3e59b",
+      "text_a": "Neither. Ollie Pope vice captain, Ben Stokes captain. \"Jamie Atkinson\" \u2014 not real England Test player.",
+      "text_b": "Albanian Coalition \"Perspektiva\" \u2014 political coalition (electoral alliance of Albanian parties) in Montenegro.",
+      "distance": 0.9220925718545914
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7119095542994082a3e589/5a711cb45542994082a3e59f",
+      "text_a": "Neither. Ollie Pope vice captain, Ben Stokes captain. \"Jamie Atkinson\" \u2014 not real England Test player.",
+      "text_b": "Raymond win more. She got 12 women's doubles Slam titles, Huber got 7.",
+      "distance": 0.855104610323906
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7119095542994082a3e589/5a711ef85542994082a3e5ac",
+      "text_a": "Neither. Ollie Pope vice captain, Ben Stokes captain. \"Jamie Atkinson\" \u2014 not real England Test player.",
+      "text_b": "Howard University Hospital. Long history serving DC's African American community, roots trace to freedmen's care post-Civil War.\n\nNot code task, no skill needed.",
+      "distance": 0.9681500121951103
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7119095542994082a3e589/5a71214d5542994082a3e5b9",
+      "text_a": "Neither. Ollie Pope vice captain, Ben Stokes captain. \"Jamie Atkinson\" \u2014 not real England Test player.",
+      "text_b": "No know such thing. Balanchine famous for founding **New York City Ballet** (1948, with Kirstein) \u2014 no record he made company for stage Casablanca. Sound like made-up premise or obscure/false trivia. Check source?",
+      "distance": 0.7818890959024429
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7119f75542994082a3e58e/5a711bb55542994082a3e597",
+      "text_a": "Terry Riley composed it. Born June 24, 1935.",
+      "text_b": "Stephen Covey wrote \"The 7 Habits of Highly Effective People.\" Sean Covey wrote \"The 7 Habits of Highly Effective Teens.\"",
+      "distance": 0.7434432208538055
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7119f75542994082a3e58e/5a711c535542994082a3e59b",
+      "text_a": "Terry Riley composed it. Born June 24, 1935.",
+      "text_b": "Albanian Coalition \"Perspektiva\" \u2014 political coalition (electoral alliance of Albanian parties) in Montenegro.",
+      "distance": 0.938386581838131
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7119f75542994082a3e58e/5a711cb45542994082a3e59f",
+      "text_a": "Terry Riley composed it. Born June 24, 1935.",
+      "text_b": "Raymond win more. She got 12 women's doubles Slam titles, Huber got 7.",
+      "distance": 0.9699276797473431
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7119f75542994082a3e58e/5a711ef85542994082a3e5ac",
+      "text_a": "Terry Riley composed it. Born June 24, 1935.",
+      "text_b": "Howard University Hospital. Long history serving DC's African American community, roots trace to freedmen's care post-Civil War.\n\nNot code task, no skill needed.",
+      "distance": 0.9354560375213623
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a7119f75542994082a3e58e/5a71214d5542994082a3e5b9",
+      "text_a": "Terry Riley composed it. Born June 24, 1935.",
+      "text_b": "No know such thing. Balanchine famous for founding **New York City Ballet** (1948, with Kirstein) \u2014 no record he made company for stage Casablanca. Sound like made-up premise or obscure/false trivia. Check source?",
+      "distance": 0.7783037722110748
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a711bb55542994082a3e597/5a711c535542994082a3e59b",
+      "text_a": "Stephen Covey wrote \"The 7 Habits of Highly Effective People.\" Sean Covey wrote \"The 7 Habits of Highly Effective Teens.\"",
+      "text_b": "Albanian Coalition \"Perspektiva\" \u2014 political coalition (electoral alliance of Albanian parties) in Montenegro.",
+      "distance": 1.004298116080463
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a711bb55542994082a3e597/5a711cb45542994082a3e59f",
+      "text_a": "Stephen Covey wrote \"The 7 Habits of Highly Effective People.\" Sean Covey wrote \"The 7 Habits of Highly Effective Teens.\"",
+      "text_b": "Raymond win more. She got 12 women's doubles Slam titles, Huber got 7.",
+      "distance": 0.8692432045936584
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a711bb55542994082a3e597/5a711ef85542994082a3e5ac",
+      "text_a": "Stephen Covey wrote \"The 7 Habits of Highly Effective People.\" Sean Covey wrote \"The 7 Habits of Highly Effective Teens.\"",
+      "text_b": "Howard University Hospital. Long history serving DC's African American community, roots trace to freedmen's care post-Civil War.\n\nNot code task, no skill needed.",
+      "distance": 1.0313278548419476
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a711bb55542994082a3e597/5a71214d5542994082a3e5b9",
+      "text_a": "Stephen Covey wrote \"The 7 Habits of Highly Effective People.\" Sean Covey wrote \"The 7 Habits of Highly Effective Teens.\"",
+      "text_b": "No know such thing. Balanchine famous for founding **New York City Ballet** (1948, with Kirstein) \u2014 no record he made company for stage Casablanca. Sound like made-up premise or obscure/false trivia. Check source?",
+      "distance": 0.8864949345588684
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a711c535542994082a3e59b/5a711cb45542994082a3e59f",
+      "text_a": "Albanian Coalition \"Perspektiva\" \u2014 political coalition (electoral alliance of Albanian parties) in Montenegro.",
+      "text_b": "Raymond win more. She got 12 women's doubles Slam titles, Huber got 7.",
+      "distance": 1.044346734881401
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a711c535542994082a3e59b/5a711ef85542994082a3e5ac",
+      "text_a": "Albanian Coalition \"Perspektiva\" \u2014 political coalition (electoral alliance of Albanian parties) in Montenegro.",
+      "text_b": "Howard University Hospital. Long history serving DC's African American community, roots trace to freedmen's care post-Civil War.\n\nNot code task, no skill needed.",
+      "distance": 1.110827550292015
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a711c535542994082a3e59b/5a71214d5542994082a3e5b9",
+      "text_a": "Albanian Coalition \"Perspektiva\" \u2014 political coalition (electoral alliance of Albanian parties) in Montenegro.",
+      "text_b": "No know such thing. Balanchine famous for founding **New York City Ballet** (1948, with Kirstein) \u2014 no record he made company for stage Casablanca. Sound like made-up premise or obscure/false trivia. Check source?",
+      "distance": 1.0019166842103004
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a711cb45542994082a3e59f/5a711ef85542994082a3e5ac",
+      "text_a": "Raymond win more. She got 12 women's doubles Slam titles, Huber got 7.",
+      "text_b": "Howard University Hospital. Long history serving DC's African American community, roots trace to freedmen's care post-Civil War.\n\nNot code task, no skill needed.",
+      "distance": 1.0878439918160439
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a711cb45542994082a3e59f/5a71214d5542994082a3e5b9",
+      "text_a": "Raymond win more. She got 12 women's doubles Slam titles, Huber got 7.",
+      "text_b": "No know such thing. Balanchine famous for founding **New York City Ballet** (1948, with Kirstein) \u2014 no record he made company for stage Casablanca. Sound like made-up premise or obscure/false trivia. Check source?",
+      "distance": 0.9538470841944218
+    },
+    {
+      "label": "divergent",
+      "split": "held_out",
+      "question_id": "5a711ef85542994082a3e5ac/5a71214d5542994082a3e5b9",
+      "text_a": "Howard University Hospital. Long history serving DC's African American community, roots trace to freedmen's care post-Civil War.\n\nNot code task, no skill needed.",
+      "text_b": "No know such thing. Balanchine famous for founding **New York City Ballet** (1948, with Kirstein) \u2014 no record he made company for stage Casablanca. Sound like made-up premise or obscure/false trivia. Check source?",
+      "distance": 1.0024793725460768
+    }
+  ]
+}

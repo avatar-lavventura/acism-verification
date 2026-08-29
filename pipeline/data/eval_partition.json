@@ -1,0 +1,26 @@
+{
+  "simulated_partition_seconds": 5,
+  "queue_size": 3,
+  "results": [
+    {
+      "local_seq": 72,
+      "queue_to_anchor_delay_s": 31.319683074951172,
+      "tx_status": "0x1",
+      "anchor_call_delay_s": 13.671078282000963
+    },
+    {
+      "local_seq": 73,
+      "queue_to_anchor_delay_s": 50.366360902786255,
+      "tx_status": "0x1",
+      "anchor_call_delay_s": 24.376059978007106
+    },
+    {
+      "local_seq": 74,
+      "queue_to_anchor_delay_s": 54.88130164146423,
+      "tx_status": "0x1",
+      "anchor_call_delay_s": 11.831218494015047
+    }
+  ],
+  "all_reconciled": true,
+  "monotonic_sequence_preserved": true
+}

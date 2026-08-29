@@ -1,0 +1,220 @@
+{
+  "fidelity": {
+    "tau": 0.608,
+    "n_clusters": 15,
+    "same_n": 45,
+    "divergent_n": 105,
+    "false_rejection": {
+      "pair_level": {
+        "successes": 1,
+        "total": 45,
+        "rate": 0.0222,
+        "ci95_wilson": [
+          0.0039,
+          0.1157
+        ]
+      },
+      "question_level": {
+        "successes": 1,
+        "total": 15,
+        "rate": 0.0667,
+        "ci95_wilson": [
+          0.0119,
+          0.2982
+        ]
+      },
+      "icc_anova": {
+        "msb": 0.022222,
+        "msw": 0.022222,
+        "icc": 0.0,
+        "design_effect": 1.0
+      }
+    },
+    "false_acceptance": {
+      "pair_level": {
+        "successes": 1,
+        "total": 105,
+        "rate": 0.0095,
+        "ci95_wilson": [
+          0.0017,
+          0.052
+        ]
+      },
+      "question_level": {
+        "successes": 2,
+        "total": 15,
+        "rate": 0.1333,
+        "ci95_wilson": [
+          0.0374,
+          0.3788
+        ]
+      }
+    }
+  },
+  "adversarial": {
+    "D1_cross_question": {
+      "n_questions": 14,
+      "k=1": {
+        "correct": 14,
+        "total": 14,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.7847,
+          1.0
+        ]
+      },
+      "k=3": {
+        "correct": 14,
+        "total": 14,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.7847,
+          1.0
+        ]
+      },
+      "k=5": {
+        "correct": 14,
+        "total": 14,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.7847,
+          1.0
+        ]
+      }
+    },
+    "D2_same_input_fabrication": {
+      "n_questions": 29,
+      "k=1": {
+        "correct": 3,
+        "total": 29,
+        "rate": 0.1034,
+        "ci95_wilson": [
+          0.0358,
+          0.2639
+        ]
+      },
+      "k=3": {
+        "correct": 3,
+        "total": 29,
+        "rate": 0.1034,
+        "ci95_wilson": [
+          0.0358,
+          0.2639
+        ]
+      },
+      "k=5": {
+        "correct": 2,
+        "total": 29,
+        "rate": 0.069,
+        "ci95_wilson": [
+          0.0191,
+          0.2196
+        ]
+      }
+    },
+    "D3_adaptive": {
+      "n_questions": 15,
+      "k=1": {
+        "correct": 3,
+        "total": 15,
+        "rate": 0.2,
+        "ci95_wilson": [
+          0.0705,
+          0.4519
+        ]
+      },
+      "k=3": {
+        "correct": 2,
+        "total": 15,
+        "rate": 0.1333,
+        "ci95_wilson": [
+          0.0374,
+          0.3788
+        ]
+      },
+      "k=5": {
+        "correct": 2,
+        "total": 15,
+        "rate": 0.1333,
+        "ci95_wilson": [
+          0.0374,
+          0.3788
+        ]
+      }
+    },
+    "D4_relative_adaptive": {
+      "n_questions": 15,
+      "k=1": {
+        "correct": 0,
+        "total": 15,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.2039
+        ]
+      },
+      "k=3": {
+        "correct": 0,
+        "total": 15,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.2039
+        ]
+      },
+      "k=5": {
+        "correct": 0,
+        "total": 15,
+        "rate": 0.0,
+        "ci95_wilson": [
+          0.0,
+          0.2039
+        ]
+      }
+    },
+    "honest": {
+      "n_questions": 15,
+      "k=1": {
+        "correct": 15,
+        "total": 15,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.7961,
+          1.0
+        ]
+      },
+      "k=3": {
+        "correct": 15,
+        "total": 15,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.7961,
+          1.0
+        ]
+      },
+      "k=5": {
+        "correct": 15,
+        "total": 15,
+        "rate": 1.0,
+        "ci95_wilson": [
+          0.7961,
+          1.0
+        ]
+      }
+    }
+  },
+  "deterministic": {
+    "W_withholding_input": {
+      "trials": 5,
+      "note": "deterministic branch, no interval"
+    },
+    "W_withholding_output": {
+      "trials": 5,
+      "note": "deterministic branch, no interval"
+    },
+    "W_withholding_policy": {
+      "trials": 5,
+      "note": "deterministic branch, no interval"
+    }
+  }
+}

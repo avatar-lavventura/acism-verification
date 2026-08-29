@@ -1,0 +1,73 @@
+{
+  "simulated_partition_seconds": 5,
+  "cases": [
+    {
+      "case": "P1_delayed_queue",
+      "results": [
+        {
+          "anchored": true,
+          "local_seq": 86,
+          "tx_status": "0x1",
+          "queue_to_anchor_delay_s": 35.86
+        },
+        {
+          "anchored": true,
+          "local_seq": 87,
+          "tx_status": "0x1",
+          "queue_to_anchor_delay_s": 36.41
+        },
+        {
+          "anchored": true,
+          "local_seq": 88,
+          "tx_status": "0x1",
+          "queue_to_anchor_delay_s": 36.96
+        }
+      ],
+      "all_reconciled": true,
+      "monotonic_sequence_preserved": true,
+      "expected": "all anchor, order preserved"
+    },
+    {
+      "case": "P2_same_execution_conflict",
+      "first": {
+        "anchored": true,
+        "local_seq": 89,
+        "tx_status": "0x1",
+        "queue_to_anchor_delay_s": 18.84
+      },
+      "second": {
+        "anchored": false,
+        "local_seq": 90,
+        "refused_with": "ExecutionAlreadyCommitted"
+      },
+      "equivocation_refused": true,
+      "refused_with": "ExecutionAlreadyCommitted",
+      "expected": "second claim refused on execId"
+    },
+    {
+      "case": "P3_reordered_submission",
+      "result": {
+        "anchored": false,
+        "local_seq": 90,
+        "refused_with": "ChainNotExtended"
+      },
+      "reorder_refused": true,
+      "refused_with": "ChainNotExtended",
+      "expected": "refused on ChainNotExtended despite a larger sequence number"
+    },
+    {
+      "case": "P4_selective_disclosure",
+      "revealed_branch": {
+        "anchored": true,
+        "local_seq": 90,
+        "tx_status": "0x1",
+        "queue_to_anchor_delay_s": 18.94
+      },
+      "withheld_branch_output_digest": "0x75bf7793fd8b7c2d3324c27b64401342dd2e02ff2cd8f86a87b814b880b0e202",
+      "shared_predecessor": "0x0fa91dbda5d77795b6bc1418e331ab3f5f9fb434c113155a74fb9a31db3f2c5d",
+      "chain_self_consistent_after": true,
+      "detected_on_chain": false,
+      "expected": "undetected on chain; evidence exists only off chain, held by a party with both branches"
+    }
+  ]
+}

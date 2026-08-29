@@ -1,0 +1,105 @@
+"""Generates the paper's data-driven figures from already-saved experiment
+JSON (pipeline/data/), as vector PDFs into ../figures/. No new experiment
+runs, no Claude API calls, pure local plotting from existing results.
+"""
+
+import json
+import os
+
+import matplotlib
+matplotlib.use("pdf")
+import matplotlib.pyplot as plt
+
+plt.rcParams.update({
+    "font.family": "serif",
+    "font.size": 9,
+    "axes.linewidth": 0.6,
+    "axes.grid": True,
+    "grid.linewidth": 0.4,
+    "grid.alpha": 0.4,
+})
+
+DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
+FIG_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "figures")
+os.makedirs(FIG_DIR, exist_ok=True)
+
+
+def fig_similarity_histogram():
+    """Held-out distances only: the calibration half chose tau, so plotting it
+    here would show the threshold fitting its own data rather than the
+    performance Section 6.3 reports."""
+    with open(os.path.join(DATA_DIR, "eval_semantic_roc_split.json")) as f:
+        d = json.load(f)
+    held_out = [p for p in d["pairs"] if p["split"] == "held_out"]
+    same = [p["distance"] for p in held_out if p["label"] == "same"]
+    divergent = [p["distance"] for p in held_out if p["label"] == "divergent"]
+    tau = d["calibration"]["tau"]
+
+    fig, ax = plt.subplots(figsize=(4.3, 2.6))
+    bins = [i / 40 for i in range(0, 49)]
+    ax.hist(divergent, bins=bins, color="0.75", edgecolor="0.3", linewidth=0.5,
+            label=f"cross-question (n={len(divergent)})")
+    ax.hist(same, bins=bins, color="0.25", edgecolor="0.05", linewidth=0.5,
+            label=f"within-question (n={len(same)})")
+    ax.axvline(tau, color="black", linestyle="--", linewidth=1.0)
+    ax.text(tau + 0.02, ax.get_ylim()[1] * 0.9, r"$\tau$=" + f"{tau:.3f}", fontsize=8)
+    ax.set_xlabel(r"embedding cosine distance ($1-\sigma$), accept if $\leq \tau$")
+    ax.set_ylabel("pair count")
+    ax.legend(fontsize=7, loc="upper left")
+    fig.tight_layout()
+    fig.savefig(os.path.join(FIG_DIR, "similarity_histogram.pdf"))
+    plt.close(fig)
+
+
+def fig_overhead_bars():
+    stages = ["LLM", "Retriever", "Tool"]
+    files = ["eval_overhead_llm.json", "eval_overhead_retriever.json", "eval_overhead_tool.json"]
+    no_verif, optimistic, eager = [], [], []
+    for fn in files:
+        with open(os.path.join(DATA_DIR, fn)) as f:
+            d = json.load(f)
+        entries = list(d.values())
+        no_verif.append(sum(e["no_verification"]["elapsed_s"] for e in entries) / len(entries))
+        optimistic.append(sum(e["optimistic_protocol"]["elapsed_s"] for e in entries) / len(entries))
+        eager_vals = [e["eager_verification"]["elapsed_s"] for e in entries if "eager_verification" in e]
+        eager.append(sum(eager_vals) / len(eager_vals) if eager_vals else 0)
+
+    x = range(len(stages))
+    width = 0.26
+    fig, ax = plt.subplots(figsize=(4.3, 2.6))
+    ax.bar([i - width for i in x], no_verif, width, color="0.8", edgecolor="0.2", linewidth=0.5, label="no\\_verification")
+    ax.bar(list(x), optimistic, width, color="0.5", edgecolor="0.1", linewidth=0.5, label="optimistic\\_protocol")
+    ax.bar([i + width for i in x], eager, width, color="0.2", edgecolor="0.0", linewidth=0.5, label="eager\\_verification")
+    ax.set_xticks(list(x))
+    ax.set_xticklabels(stages)
+    ax.set_ylabel("mean wall-clock time (s)")
+    ax.legend(fontsize=7)
+    fig.tight_layout()
+    fig.savefig(os.path.join(FIG_DIR, "overhead_bars.pdf"))
+    plt.close(fig)
+
+
+def fig_scalability_line():
+    with open(os.path.join(DATA_DIR, "eval_scalability.json")) as f:
+        d = json.load(f)
+    lengths = sorted(int(k) for k in d.keys())
+    optimistic = [d[str(l)]["optimistic_total_s"] for l in lengths]
+    no_verif = [d[str(l)]["no_verification_total_s"] for l in lengths]
+
+    fig, ax = plt.subplots(figsize=(4.3, 2.6))
+    ax.plot(lengths, optimistic, marker="o", color="0.2", linewidth=1.2, label="optimistic\\_protocol")
+    ax.plot(lengths, no_verif, marker="s", color="0.6", linewidth=1.2, label="no\\_verification")
+    ax.set_xlabel("chain length (stages)")
+    ax.set_ylabel("total wall-clock time (s)")
+    ax.set_xticks(lengths)
+    ax.legend(fontsize=7)
+    fig.tight_layout()
+    fig.savefig(os.path.join(FIG_DIR, "scalability_line.pdf"))
+    plt.close(fig)
+
+
+if __name__ == "__main__":
+    fig_similarity_histogram()
+    fig_overhead_bars()
+    fig_scalability_line()
+    print("Wrote figures to", FIG_DIR)

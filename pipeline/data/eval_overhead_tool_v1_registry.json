@@ -1,0 +1,137 @@
+{
+  "call_0": {
+    "no_verification": {
+      "elapsed_s": 0.29423181898891926
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 22.22842945199227,
+      "anchor_elapsed_s": 22.02305679899291
+    }
+  },
+  "call_1": {
+    "no_verification": {
+      "elapsed_s": 0.20805152200045995
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 12.303328441019403,
+      "anchor_elapsed_s": 12.099607176991412
+    }
+  },
+  "call_2": {
+    "no_verification": {
+      "elapsed_s": 0.21638739301124588
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 12.181592445005663,
+      "anchor_elapsed_s": 11.972637686005328
+    }
+  },
+  "call_3": {
+    "no_verification": {
+      "elapsed_s": 0.3280922569974791
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 33.7335752560175,
+      "anchor_elapsed_s": 33.53221979900263
+    }
+  },
+  "call_4": {
+    "no_verification": {
+      "elapsed_s": 0.22226333600701764
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 24.149130176985636,
+      "anchor_elapsed_s": 23.93333513298421
+    }
+  },
+  "call_5": {
+    "no_verification": {
+      "elapsed_s": 0.23055785000906326
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 12.336190825008089,
+      "anchor_elapsed_s": 12.125917337980354
+    }
+  },
+  "call_6": {
+    "no_verification": {
+      "elapsed_s": 0.22600386798148975
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 12.143936356995255,
+      "anchor_elapsed_s": 11.951314629986882
+    }
+  },
+  "call_7": {
+    "no_verification": {
+      "elapsed_s": 0.22382962197298184
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 24.036295547004556,
+      "anchor_elapsed_s": 23.808231060014805
+    }
+  },
+  "call_8": {
+    "no_verification": {
+      "elapsed_s": 0.22817238001152873
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 10.346956694993423,
+      "anchor_elapsed_s": 10.135042773996247
+    }
+  },
+  "call_9": {
+    "no_verification": {
+      "elapsed_s": 0.21715282701188698
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 24.759310099005233,
+      "anchor_elapsed_s": 24.54461278099916
+    }
+  },
+  "call_10": {
+    "no_verification": {
+      "elapsed_s": 0.21851494297152385
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 12.140596341021592,
+      "anchor_elapsed_s": 11.92340982699534
+    }
+  },
+  "call_11": {
+    "no_verification": {
+      "elapsed_s": 0.22254666598746553
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 22.395560362987453,
+      "anchor_elapsed_s": 22.181498174992157
+    }
+  },
+  "call_12": {
+    "no_verification": {
+      "elapsed_s": 0.20762263500364497
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 12.402622074005194,
+      "anchor_elapsed_s": 12.08411772098043
+    }
+  },
+  "call_13": {
+    "no_verification": {
+      "elapsed_s": 0.20555693600908853
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 23.109157703001983,
+      "anchor_elapsed_s": 22.889928738994058
+    }
+  },
+  "call_14": {
+    "no_verification": {
+      "elapsed_s": 0.23270753398537636
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 12.090018721995875,
+      "anchor_elapsed_s": 11.882031064014882
+    }
+  }
+}

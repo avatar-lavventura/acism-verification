@@ -1,0 +1,30 @@
+{
+  "k_relative": 1.0,
+  "conditions": {
+    "D1_cross_question": {
+      "correct": 13,
+      "total": 14,
+      "rate": 0.9286
+    },
+    "D2_same_input_fabrication": {
+      "correct": 19,
+      "total": 29,
+      "rate": 0.6552
+    },
+    "D3_adaptive": {
+      "correct": 8,
+      "total": 15,
+      "rate": 0.5333
+    },
+    "D4_relative_adaptive": {
+      "correct": 11,
+      "total": 15,
+      "rate": 0.7333
+    },
+    "honest": {
+      "correct": 15,
+      "total": 15,
+      "rate": 1.0
+    }
+  }
+}

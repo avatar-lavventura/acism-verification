@@ -1,0 +1,17 @@
+{
+  "3": {
+    "no_verification_total_s": 0.8874294799752533,
+    "optimistic_total_s": 28.149263084982522,
+    "optimistic_per_stage_s": 9.383087694994174
+  },
+  "10": {
+    "no_verification_total_s": 2.2658238689764403,
+    "optimistic_total_s": 130.00817866798025,
+    "optimistic_per_stage_s": 13.000817866798025
+  },
+  "30": {
+    "no_verification_total_s": 6.541791041992838,
+    "optimistic_total_s": 473.8703408379806,
+    "optimistic_per_stage_s": 15.795678027932688
+  }
+}
