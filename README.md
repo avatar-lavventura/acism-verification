@@ -32,6 +32,7 @@ cd pipeline
 python -m pytest tests/
 python analysis/relative_rule.py       # recomputes the per-execution column
 python analysis/clustered_intervals.py # recomputes every interval in Sec. 6
+python analysis/matched_operating_point.py  # both rules at one false-rejection rate
 ```
 
 `pipeline/data/` holds the raw evaluation runs (`eval_*.json`) the paper's
