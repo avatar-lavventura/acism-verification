@@ -1,0 +1,23 @@
+{
+  "D2_same_input_fabrication": {
+    "both_correct": 0,
+    "only_per_exec_correct": 19,
+    "only_committed_correct": 2,
+    "both_wrong": 8,
+    "mcnemar_exact_p": 0.000221
+  },
+  "D3_adaptive": {
+    "both_correct": 1,
+    "only_per_exec_correct": 7,
+    "only_committed_correct": 1,
+    "both_wrong": 6,
+    "mcnemar_exact_p": 0.070312
+  },
+  "D4_relative_adaptive": {
+    "both_correct": 0,
+    "only_per_exec_correct": 11,
+    "only_committed_correct": 0,
+    "both_wrong": 4,
+    "mcnemar_exact_p": 0.000977
+  }
+}
