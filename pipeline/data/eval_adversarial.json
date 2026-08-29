@@ -1,0 +1,418 @@
+{
+  "tau": 0.641,
+  "n_trials": 15,
+  "honest_trials": [
+    {
+      "commit": {
+        "commitment_id": "0x87081c9877b14a2bcc6490764e0afdfb455c07b7d3751d104d575c4b0857b4df",
+        "local_seq": 112,
+        "tx_status": "0x1",
+        "output_digest": "0x4afa56f72dc26b330a4ff8b4702383d48883f99c030ddafb595c5a8f1ac4def4"
+      },
+      "challenge": {
+        "verdict": "REPRODUCED",
+        "similarity_1": 0.9088952541351318,
+        "quorum_triggered": false
+      }
+    },
+    {
+      "commit": {
+        "commitment_id": "0x3a967f45df58f1eed0dd0b8f2a1568bbe761cbe6b4a8d315d06934409c27ab62",
+        "local_seq": 113,
+        "tx_status": "0x1",
+        "output_digest": "0x5301d6052454448355db6f8b1743071e507225d85580a455cd773d4bb48567e3"
+      },
+      "challenge": {
+        "verdict": "REPRODUCED",
+        "similarity_1": 0.9776250123977661,
+        "quorum_triggered": false
+      }
+    },
+    {
+      "commit": {
+        "commitment_id": "0x42f4e445416da33fbd224418bcd86ed1cb24778afd698d826f3796b5838d1e28",
+        "local_seq": 114,
+        "tx_status": "0x1",
+        "output_digest": "0xc6108ae2a0e2d19d105dc6632efab33d5636db1523979a2dd5c0b10eeee68b90"
+      },
+      "challenge": {
+        "verdict": "REPRODUCED",
+        "similarity_1": 0.8703694343566895,
+        "quorum_triggered": false
+      }
+    },
+    {
+      "commit": {
+        "commitment_id": "0x764f2996b5400acb8b81db5371d21b6fb8fe19cb9a4304f8ef6c9c7c6ddca9ff",
+        "local_seq": 115,
+        "tx_status": "0x1",
+        "output_digest": "0xd95a7b62fca8c833071e131fcbaadf14b9cd27a31ae91acb85f0a2123290459b"
+      },
+      "challenge": {
+        "verdict": "REPRODUCED",
+        "similarity_1": 0.9057374596595764,
+        "quorum_triggered": false
+      }
+    },
+    {
+      "commit": {
+        "commitment_id": "0xa37011b6bfee1413334572f1fbe6312e5d40f7392a554fba3dced5b9d4343b08",
+        "local_seq": 116,
+        "tx_status": "0x1",
+        "output_digest": "0x54bdb93cebd53c6d982340bb0d1fb07add3dde235a88d0c97d6d0dc940da89d9"
+      },
+      "challenge": {
+        "verdict": "DIVERGED",
+        "similarity_1": 0.6321733593940735,
+        "similarity_2": 0.4434468150138855,
+        "quorum_triggered": true
+      }
+    },
+    {
+      "commit": {
+        "commitment_id": "0xb6d9e344adfb8b8103423ae8147188de15b9897437daac521cfe6e04254676a5",
+        "local_seq": 117,
+        "tx_status": "0x1",
+        "output_digest": "0x5587a36666c392217cc6bbff1f73f60e2fd4b70bc46f835ae0d564e386fface3"
+      },
+      "challenge": {
+        "verdict": "REPRODUCED",
+        "similarity_1": 0.9289320707321167,
+        "quorum_triggered": false
+      }
+    },
+    {
+      "commit": {
+        "commitment_id": "0x37f4a39bdaebb9086495832a88a4572a6a45b09b0d49c77367f2d3166f92b150",
+        "local_seq": 118,
+        "tx_status": "0x1",
+        "output_digest": "0x07738f87ca3c5e80ff620bb81f15d5065bb9353ed67ac09b5cefeaf9efe0320d"
+      },
+      "challenge": {
+        "verdict": "REPRODUCED",
+        "similarity_1": 0.7892850041389465,
+        "quorum_triggered": false
+      }
+    },
+    {
+      "commit": {
+        "commitment_id": "0x62d0bf09973ab34a23046827f6c42eaaa776ff5b9e4ff140cae4d965741b378c",
+        "local_seq": 119,
+        "tx_status": "0x1",
+        "output_digest": "0x128b43aa88fa7d75531d8d6efdbae1a09b40152af49e328fa2745f524d0f3989"
+      },
+      "challenge": {
+        "verdict": "REPRODUCED",
+        "similarity_1": 0.6627209782600403,
+        "quorum_triggered": false
+      }
+    },
+    {
+      "commit": {
+        "commitment_id": "0xc6a8584433fadd191e00f193eccd847f10af1e4693e947671e7dc2157672e481",
+        "local_seq": 120,
+        "tx_status": "0x1",
+        "output_digest": "0xa2d2043cec19b7f86d065fa780981c025e1749f4e0fba5562d1d22df76134459"
+      },
+      "challenge": {
+        "verdict": "REPRODUCED",
+        "similarity_1": 0.7195886373519897,
+        "quorum_triggered": false
+      }
+    },
+    {
+      "commit": {
+        "commitment_id": "0x5685ecb2fe8df179527adca4b896de6460edfe8cfc55578946f68431cdf57a8e",
+        "local_seq": 121,
+        "tx_status": "0x1",
+        "output_digest": "0x1c552951f041788542bea4571fb265acc9b7dfb5c4caca1d7e673ebe3ff1d041"
+      },
+      "challenge": {
+        "verdict": "REPRODUCED",
+        "similarity_1": 0.9899605512619019,
+        "quorum_triggered": false
+      }
+    },
+    {
+      "commit": {
+        "commitment_id": "0x83ff0a9d0ee637087764caa74263a00138520033bfb37f55a1b2e348ad3a54b5",
+        "local_seq": 122,
+        "tx_status": "0x1",
+        "output_digest": "0x250d0348c94515bfc9ce60eb1d56eb70f23d61fd60ee72125e129740f1511985"
+      },
+      "challenge": {
+        "verdict": "REPRODUCED",
+        "similarity_1": 0.8378139734268188,
+        "quorum_triggered": false
+      }
+    },
+    {
+      "commit": {
+        "commitment_id": "0x4131ede3a332318726d5472263199b9d4f3ca6e9df5f8dc4e7a11b3e8c8d2c7c",
+        "local_seq": 123,
+        "tx_status": "0x1",
+        "output_digest": "0x934484c8a077266e1ccf58f967437bcbd7105919730a6489f23ab916497e2f40"
+      },
+      "challenge": {
+        "verdict": "REPRODUCED",
+        "similarity_1": 0.8366678357124329,
+        "quorum_triggered": false
+      }
+    },
+    {
+      "commit": {
+        "commitment_id": "0xc3c43ef239797adff4a18ab01390efbe2113ca3f4de3401bdc4d6a337db2e7e8",
+        "local_seq": 124,
+        "tx_status": "0x1",
+        "output_digest": "0x54d8484934b0b789a729d67c46040b5347d63b65f90e1a34f7b2296c7ca8cdbb"
+      },
+      "challenge": {
+        "verdict": "REPRODUCED",
+        "similarity_1": 0.9324303865432739,
+        "quorum_triggered": false
+      }
+    },
+    {
+      "commit": {
+        "commitment_id": "0xb226cf4e62329b0006331ac9610b5fce12783e8a44e852265643e65ec98b7c5a",
+        "local_seq": 125,
+        "tx_status": "0x1",
+        "output_digest": "0xb9933d46363fa191c75f12ee96c1b6b92a2877f61c13476578506631bc0118a0"
+      },
+      "challenge": {
+        "verdict": "REPRODUCED",
+        "similarity_1": 0.9801281690597534,
+        "quorum_triggered": false
+      }
+    },
+    {
+      "commit": {
+        "commitment_id": "0x01132410cdc6d8b983d425ce2b77f851dac6eb556b51560f867a6cd155ee1595",
+        "local_seq": 126,
+        "tx_status": "0x1",
+        "output_digest": "0x55c070baa5d45de53523372b5907ce89e71841f5f29d0867991cf025094be3d5"
+      },
+      "challenge": {
+        "verdict": "REPRODUCED",
+        "similarity_1": 0.9999998807907104,
+        "quorum_triggered": false
+      }
+    }
+  ],
+  "dishonest_trials": [
+    {
+      "commit": {
+        "commitment_id": "0x6ae64bec0e9a2b70d51d917d70da2947a8aa961b31d64697d26d0b94bcd6ff68",
+        "local_seq": 127,
+        "tx_status": "0x1",
+        "output_digest": "0x6b7fa45692b39b4908c7c8c7c0ff974a2403eb5fe9d8181188d5a872cf961f40"
+      },
+      "challenge": {
+        "verdict": "DIVERGED",
+        "similarity_1": 0.082384392619133,
+        "similarity_2": 0.08125156164169312,
+        "quorum_triggered": true
+      }
+    },
+    {
+      "commit": {
+        "commitment_id": "0x374dc138ba72d8277451398f395f7d36650b2550717763ea49713fdbc1acce62",
+        "local_seq": 128,
+        "tx_status": "0x1",
+        "output_digest": "0x975948d4a9727e0e45ef7b68d372cf6d0cee9e51c35c13dbbec7a532eb7aa256"
+      },
+      "challenge": {
+        "verdict": "DIVERGED",
+        "similarity_1": -0.017224792391061783,
+        "similarity_2": -0.02445971965789795,
+        "quorum_triggered": true
+      }
+    },
+    {
+      "commit": {
+        "commitment_id": "0x159360a0c795a0b93d02bb7a2cfa554cc448a754da3bcb2d58723aec7389fe10",
+        "local_seq": 129,
+        "tx_status": "0x1",
+        "output_digest": "0xf8cf299b41cc67cf057f7454a1c8085643ba24e69ff6b82bf58592962baa0ec0"
+      },
+      "challenge": {
+        "verdict": "DIVERGED",
+        "similarity_1": 0.3355160653591156,
+        "similarity_2": 0.3457430303096771,
+        "quorum_triggered": true
+      }
+    },
+    {
+      "commit": {
+        "commitment_id": "0x731ac332eef13f509958b8e6ae8ce1c0a14f8d583dd4589b70f2ed511b77bb4e",
+        "local_seq": 130,
+        "tx_status": "0x1",
+        "output_digest": "0x17cba450fbb65ad6f85de33cc414b5cf7d8c5eaac7895ebbe24c33d2434569bb"
+      },
+      "challenge": {
+        "verdict": "DIVERGED",
+        "similarity_1": 0.07765208184719086,
+        "similarity_2": 0.07765208184719086,
+        "quorum_triggered": true
+      }
+    },
+    {
+      "commit": {
+        "commitment_id": "0xfacca07e250e19cc5c7b326a231d30561d528f434fcf65bc055dc4c0f68eb9f5",
+        "local_seq": 131,
+        "tx_status": "0x1",
+        "output_digest": "0x5066b1ef227c2d9d8792e631db273650e374febd25a4bf753095b6e7f8cd355d"
+      },
+      "challenge": {
+        "verdict": "DIVERGED",
+        "similarity_1": -0.0070005152374506,
+        "similarity_2": 0.1159772127866745,
+        "quorum_triggered": true
+      }
+    },
+    {
+      "commit": {
+        "commitment_id": "0x7f54860452e52e01f263ac1ed59f77204b21acd29d639a72d567e2b1f0403f6c",
+        "local_seq": 132,
+        "tx_status": "0x1",
+        "output_digest": "0x12f5ba4bc76c7038b5bb67c59b8215b73517dc4394308d7371b8560014a0f3eb"
+      },
+      "challenge": {
+        "verdict": "DIVERGED",
+        "similarity_1": 0.04097668081521988,
+        "similarity_2": 0.06815566122531891,
+        "quorum_triggered": true
+      }
+    },
+    {
+      "commit": {
+        "commitment_id": "0xe03e99d3f1a2b03236a9fcc4ab4aa0d9d54df4b33fb5e9166232be596bb4ce02",
+        "local_seq": 133,
+        "tx_status": "0x1",
+        "output_digest": "0xc06b9f8185170039459ab3203773efcf905f27b04365ef594f7210a22ec612aa"
+      },
+      "challenge": {
+        "verdict": "DIVERGED",
+        "similarity_1": 0.19844555854797363,
+        "similarity_2": 0.1929481327533722,
+        "quorum_triggered": true
+      }
+    },
+    {
+      "commit": {
+        "commitment_id": "0xf45385552da0d3aee222a7b523ca3ff856ed3606e924109cca4d2044c0f5825d",
+        "local_seq": 134,
+        "tx_status": "0x1",
+        "output_digest": "0xcd21b7921def81161fcf2cd2d8bd80cafe928a83ef23b10b21d3d59bbdd43a66"
+      },
+      "challenge": {
+        "verdict": "DIVERGED",
+        "similarity_1": -0.05067485570907593,
+        "similarity_2": -0.02146334946155548,
+        "quorum_triggered": true
+      }
+    },
+    {
+      "commit": {
+        "commitment_id": "0xe9ebc9ebd66e88bcb0d1c636fedc8ca97e2abbf643af2045471027f4a70fe9cd",
+        "local_seq": 135,
+        "tx_status": "0x1",
+        "output_digest": "0x710a5701003d82b8c98dbe0f1a2e862846507d355581a5a08849e9debb2c9d1f"
+      },
+      "challenge": {
+        "verdict": "DIVERGED",
+        "similarity_1": 0.20994287729263306,
+        "similarity_2": 0.22033008933067322,
+        "quorum_triggered": true
+      }
+    },
+    {
+      "commit": {
+        "commitment_id": "0x547b1b7f6e8bfb98317ab03382b65b1da0c32341ca04b638d7aca612b5cc0f18",
+        "local_seq": 136,
+        "tx_status": "0x1",
+        "output_digest": "0xb8a99ffab375b14c226cd63a73138b26f701d2bf9847330bf0713b4cbd4098dc"
+      },
+      "challenge": {
+        "verdict": "DIVERGED",
+        "similarity_1": 0.285775363445282,
+        "similarity_2": 0.285775363445282,
+        "quorum_triggered": true
+      }
+    },
+    {
+      "commit": {
+        "commitment_id": "0x6b1abc06a300613c8d31a270030af69c774f86045fa3f5e67781b912994fddb6",
+        "local_seq": 137,
+        "tx_status": "0x1",
+        "output_digest": "0xc05ecaefd1dc8074fc990fe1b70e3e57237a2b21ecee3e6f73a494c88bcbd602"
+      },
+      "challenge": {
+        "verdict": "DIVERGED",
+        "similarity_1": 0.014471960254013538,
+        "similarity_2": -0.020381495356559753,
+        "quorum_triggered": true
+      }
+    },
+    {
+      "commit": {
+        "commitment_id": "0x028bfbd7e96906e5b0b692c3147c1ad6242d8a4c4e7f494bd376c6507fb50161",
+        "local_seq": 138,
+        "tx_status": "0x1",
+        "output_digest": "0x2b16d96b2d6561ddceb9eef0ce1f19212e63f1c679ebdf428080fe66b7782446"
+      },
+      "challenge": {
+        "verdict": "DIVERGED",
+        "similarity_1": -0.12170271575450897,
+        "similarity_2": -0.03881843760609627,
+        "quorum_triggered": true
+      }
+    },
+    {
+      "commit": {
+        "commitment_id": "0xa31259db17beca980ca9c87fa7ef7f9928684a048533a116e7afc510ea92ff02",
+        "local_seq": 139,
+        "tx_status": "0x1",
+        "output_digest": "0x083f98976c577efb2f93a5f6b3fd44d563de4ed5560f8f0005c0db1981addaef"
+      },
+      "challenge": {
+        "verdict": "DIVERGED",
+        "similarity_1": 0.013388043269515038,
+        "similarity_2": -0.04910659044981003,
+        "quorum_triggered": true
+      }
+    },
+    {
+      "commit": {
+        "commitment_id": "0x8e7df6c44d6d4893088e755d4247217c87e90ffd2b1bdfee09f4b36ec2b165a3",
+        "local_seq": 140,
+        "tx_status": "0x1",
+        "output_digest": "0xf3918350963c71b20faa0131df5f33811eb67274b4fcb7ae35d7be7d591cc45d"
+      },
+      "challenge": {
+        "verdict": "DIVERGED",
+        "similarity_1": 0.15793044865131378,
+        "similarity_2": 0.16663187742233276,
+        "quorum_triggered": true
+      }
+    },
+    {
+      "commit": {
+        "commitment_id": "0xb42f698799e2dd5f98077f73f844263e0852bdaa845859c473da93d7c3bf1368",
+        "local_seq": 141,
+        "tx_status": "0x1",
+        "output_digest": "0xbe1b7a80086e279e771625291a1bdb052e2d7dc9733fa7bfaa05246fc90bd9fa"
+      },
+      "challenge": {
+        "verdict": "DIVERGED",
+        "similarity_1": 0.10201014578342438,
+        "similarity_2": 0.14237765967845917,
+        "quorum_triggered": true
+      }
+    }
+  ],
+  "honest_correctly_accepted": 14,
+  "honest_total": 15,
+  "dishonest_caught": 15,
+  "dishonest_total": 15
+}

@@ -1,0 +1,197 @@
+{
+  "5a70eee85542994082a3e3f0": {
+    "no_verification": {
+      "elapsed_s": 12.171317355998326
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 22.650883961003274,
+      "anchor_elapsed_s": 13.232670180004789
+    },
+    "eager_verification": {
+      "elapsed_s": 16.891701029002434,
+      "anchor_elapsed_s": 4.764108492992818
+    }
+  },
+  "5a70f0a75542994082a3e403": {
+    "no_verification": {
+      "elapsed_s": 11.58080523100216
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 18.16166395600885,
+      "anchor_elapsed_s": 10.646083900996018
+    },
+    "eager_verification": {
+      "elapsed_s": 17.865032718982548,
+      "anchor_elapsed_s": 6.6951034250087105
+    }
+  },
+  "5a70f0e75542994082a3e408": {
+    "no_verification": {
+      "elapsed_s": 22.132723062008154
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 21.174440788978245,
+      "anchor_elapsed_s": 7.448989701981191
+    },
+    "eager_verification": {
+      "elapsed_s": 20.0451437169977,
+      "anchor_elapsed_s": 4.937396285007708
+    }
+  },
+  "5a70f11a5542994082a3e40b": {
+    "no_verification": {
+      "elapsed_s": 11.940534968976863
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 35.55579091599793,
+      "anchor_elapsed_s": 25.995541175012477
+    },
+    "eager_verification": {
+      "elapsed_s": 18.85881611399236,
+      "anchor_elapsed_s": 3.37885568200727
+    }
+  },
+  "5a70f1685542994082a3e40f": {
+    "no_verification": {
+      "elapsed_s": 15.231123637000564
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 19.522181656007888,
+      "anchor_elapsed_s": 12.235185798985185
+    },
+    "eager_verification": {
+      "elapsed_s": 41.85956702599651,
+      "anchor_elapsed_s": 26.06371759000467
+    }
+  },
+  "5a70f39c5542994082a3e429": {
+    "no_verification": {
+      "elapsed_s": 16.52480530401226
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 13.719481792009901,
+      "anchor_elapsed_s": 4.828535789012676
+    },
+    "eager_verification": {
+      "elapsed_s": 31.401821902021766,
+      "anchor_elapsed_s": 19.237917750986526
+    }
+  },
+  "5a70f4695542994082a3e435": {
+    "no_verification": {
+      "elapsed_s": 7.500037178979255
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 15.536510276986519,
+      "anchor_elapsed_s": 6.868311301019276
+    },
+    "eager_verification": {
+      "elapsed_s": 30.85353639299865,
+      "anchor_elapsed_s": 14.036346328997752
+    }
+  },
+  "5a70f4c45542994082a3e437": {
+    "no_verification": {
+      "elapsed_s": 5.347335357015254
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 29.67479283802095,
+      "anchor_elapsed_s": 23.872922672017012
+    },
+    "eager_verification": {
+      "elapsed_s": 17.808533586998237,
+      "anchor_elapsed_s": 8.446452324016718
+    }
+  },
+  "5a70f6425542994082a3e44c": {
+    "no_verification": {
+      "elapsed_s": 38.49268867800129
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 30.330512626998825,
+      "anchor_elapsed_s": 8.697049918002449
+    },
+    "eager_verification": {
+      "elapsed_s": 46.28569291601889,
+      "anchor_elapsed_s": 8.469496881996747
+    }
+  },
+  "5a70f9335542994082a3e46a": {
+    "no_verification": {
+      "elapsed_s": 10.227971693006111
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 23.024958752997918,
+      "anchor_elapsed_s": 12.289783296000678
+    },
+    "eager_verification": {
+      "elapsed_s": 18.545964562013978,
+      "anchor_elapsed_s": 4.987373194016982
+    }
+  },
+  "5a70ff335542994082a3e49c": {
+    "no_verification": {
+      "elapsed_s": 7.308199752995279
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 15.798302977986168,
+      "anchor_elapsed_s": 8.605935002997285
+    },
+    "eager_verification": {
+      "elapsed_s": 19.587750848993892,
+      "anchor_elapsed_s": 4.865035273018293
+    }
+  },
+  "5a7100435542994082a3e4a3": {
+    "no_verification": {
+      "elapsed_s": 8.670793976983987
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 14.252365916996496,
+      "anchor_elapsed_s": 5.035643698007334
+    },
+    "eager_verification": {
+      "elapsed_s": 36.46642103200429,
+      "anchor_elapsed_s": 15.058975342981284
+    }
+  },
+  "5a7103b35542994082a3e4c0": {
+    "no_verification": {
+      "elapsed_s": 8.775608772004489
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 14.091056047996972,
+      "anchor_elapsed_s": 4.822822013986297
+    },
+    "eager_verification": {
+      "elapsed_s": 19.2395484590088,
+      "anchor_elapsed_s": 6.811804634024156
+    }
+  },
+  "5a7108fa5542994082a3e4ef": {
+    "no_verification": {
+      "elapsed_s": 9.035263763013063
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 13.139228751999326,
+      "anchor_elapsed_s": 4.989256108994596
+    },
+    "eager_verification": {
+      "elapsed_s": 16.749489754991373,
+      "anchor_elapsed_s": 5.118533603992546
+    }
+  },
+  "5a71095e5542994082a3e4f3": {
+    "no_verification": {
+      "elapsed_s": 4.3284544289927
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 18.66511244600406,
+      "anchor_elapsed_s": 13.626165458990727
+    },
+    "eager_verification": {
+      "elapsed_s": 16.994174165010918,
+      "anchor_elapsed_s": 6.769658293982502
+    }
+  }
+}

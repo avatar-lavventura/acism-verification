@@ -1,0 +1,1222 @@
+{
+  "pairs": [
+    {
+      "label": "same",
+      "question_id": "5a70eee85542994082a3e3f0",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "Mende people. Speak Mende language, use Ida (Vai-derived script variant) for writing... actually correction: script called **Mende script** (aka Kikakui), not \"Ida\".\n\nWait \u2014 check name. \"Vai syllabary\" sometimes called Vai script, not Ida. \"Ida\" not standard term I know for Mende/Vai script.\n\nAnswer straight: **Mende people** (Sierra Leone, Liberia, also Guinea) use Mende Kikakui syllabary. But groups spanning Ghana, Ivory Coast, Liberia, Sierra Leone specifically \u2014 that's **Kpelle** or **Vai**? Vai mainly Liberia/Sierra Leone, not Ghana/Ivory Coast.\n\nGroup spanning all four (Ghana, Ivory Coast, Liberia, Sierra Leone): sounds like **Kru** or **Mande** peoples generally, or **Mandinka/Mandingo**. \"Ida\" \u2014 not recognizing this term confidently.\n\nI don't have solid confirmed answer for \"Ida\" script/practice tied to exactly those four countries. Want me search web to verify rather than guess wrong?",
+      "similarity": 0.8261420726776123
+    },
+    {
+      "label": "same",
+      "question_id": "5a70eee85542994082a3e3f0",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "Mande people use ida (cowrie-shell divination system). Groups: Mandinka, Susu, others across Ghana, Ivory Coast, Liberia, Sierra Leone.",
+      "similarity": 0.7014130353927612
+    },
+    {
+      "label": "same",
+      "question_id": "5a70eee85542994082a3e3f0",
+      "text_a": "Mende people. Speak Mende language, use Ida (Vai-derived script variant) for writing... actually correction: script called **Mende script** (aka Kikakui), not \"Ida\".\n\nWait \u2014 check name. \"Vai syllabary\" sometimes called Vai script, not Ida. \"Ida\" not standard term I know for Mende/Vai script.\n\nAnswer straight: **Mende people** (Sierra Leone, Liberia, also Guinea) use Mende Kikakui syllabary. But groups spanning Ghana, Ivory Coast, Liberia, Sierra Leone specifically \u2014 that's **Kpelle** or **Vai**? Vai mainly Liberia/Sierra Leone, not Ghana/Ivory Coast.\n\nGroup spanning all four (Ghana, Ivory Coast, Liberia, Sierra Leone): sounds like **Kru** or **Mande** peoples generally, or **Mandinka/Mandingo**. \"Ida\" \u2014 not recognizing this term confidently.\n\nI don't have solid confirmed answer for \"Ida\" script/practice tied to exactly those four countries. Want me search web to verify rather than guess wrong?",
+      "text_b": "Mande people use ida (cowrie-shell divination system). Groups: Mandinka, Susu, others across Ghana, Ivory Coast, Liberia, Sierra Leone.",
+      "similarity": 0.6414890885353088
+    },
+    {
+      "label": "same",
+      "question_id": "5a70f0a75542994082a3e403",
+      "text_a": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "Scanian dialect (Scanian, \"sk\u00e5nska/sk\u00e5nem\u00e5l\") call it \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "similarity": 0.9651720523834229
+    },
+    {
+      "label": "same",
+      "question_id": "5a70f0a75542994082a3e403",
+      "text_a": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "Scanian dialect (sk\u00e5nska) call it \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "similarity": 0.9757287502288818
+    },
+    {
+      "label": "same",
+      "question_id": "5a70f0a75542994082a3e403",
+      "text_a": "Scanian dialect (Scanian, \"sk\u00e5nska/sk\u00e5nem\u00e5l\") call it \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "Scanian dialect (sk\u00e5nska) call it \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "similarity": 0.9764834642410278
+    },
+    {
+      "label": "same",
+      "question_id": "5a70f0e75542994082a3e408",
+      "text_a": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "text_b": "Both. Northwestern (Qatar campus, NU-Q) and Johns Hopkins (Italy: SAIS Bologna; also China: HNC).",
+      "similarity": 0.8011590242385864
+    },
+    {
+      "label": "same",
+      "question_id": "5a70f0e75542994082a3e408",
+      "text_a": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "text_b": "Both. Northwestern: Qatar campus (Education City, Doha). Johns Hopkins: Italy campus (SAIS Europe, Bologna), plus Nanjing China center, Singapore, DC-adjacent global sites.",
+      "similarity": 0.8452939987182617
+    },
+    {
+      "label": "same",
+      "question_id": "5a70f0e75542994082a3e408",
+      "text_a": "Both. Northwestern (Qatar campus, NU-Q) and Johns Hopkins (Italy: SAIS Bologna; also China: HNC).",
+      "text_b": "Both. Northwestern: Qatar campus (Education City, Doha). Johns Hopkins: Italy campus (SAIS Europe, Bologna), plus Nanjing China center, Singapore, DC-adjacent global sites.",
+      "similarity": 0.8846824169158936
+    },
+    {
+      "label": "same",
+      "question_id": "5a70f11a5542994082a3e40b",
+      "text_a": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "text_b": "Bull Terrier wins. Bred from Old English Bulldog x Old English Terrier (Bull and Terrier stock), then refined with Spanish Pointer, Dalmatian, Whippet, Foxhound blood by James Hinks \u2014 several breeds in its documented ancestry.\n\nSchapendoes just old Dutch herding landrace, no big multi-breed cross record like that.",
+      "similarity": 0.9052793979644775
+    },
+    {
+      "label": "same",
+      "question_id": "5a70f11a5542994082a3e40b",
+      "text_a": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "text_b": "Bull Terrier wins. Origin mix: Old English Bulldog + Old English Terrier, later infusions of English White Terrier, Spanish Pointer, Dalmatian, Whippet, Collie, Borzoi/Greyhound (color/refinement work by James Hinks). 6-8 breeds total.\n\nSchapendoes: Dutch herder, descended from smaller pool, mainly older Dutch/Continental sheepdog stock (Puli/Briard-type relatives). Fewer distinct breed contributors, less documented crossbreeding history.\n\nBull Terrier has broader breed ancestry.",
+      "similarity": 0.8716278076171875
+    },
+    {
+      "label": "same",
+      "question_id": "5a70f11a5542994082a3e40b",
+      "text_a": "Bull Terrier wins. Bred from Old English Bulldog x Old English Terrier (Bull and Terrier stock), then refined with Spanish Pointer, Dalmatian, Whippet, Foxhound blood by James Hinks \u2014 several breeds in its documented ancestry.\n\nSchapendoes just old Dutch herding landrace, no big multi-breed cross record like that.",
+      "text_b": "Bull Terrier wins. Origin mix: Old English Bulldog + Old English Terrier, later infusions of English White Terrier, Spanish Pointer, Dalmatian, Whippet, Collie, Borzoi/Greyhound (color/refinement work by James Hinks). 6-8 breeds total.\n\nSchapendoes: Dutch herder, descended from smaller pool, mainly older Dutch/Continental sheepdog stock (Puli/Briard-type relatives). Fewer distinct breed contributors, less documented crossbreeding history.\n\nBull Terrier has broader breed ancestry.",
+      "similarity": 0.909343421459198
+    },
+    {
+      "label": "same",
+      "question_id": "5a70f1685542994082a3e40f",
+      "text_a": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "text_b": "Beethoven's Op. 26 Piano Sonata No. 12 (\"Funeral March\" sonata), published 1801, dedicated to Prince Carl von Lichnowsky \u2014 not Fries.\n\nFries connection: Beethoven's Violin Sonatas Op. 23 and Op. 24 (\"Spring\"), also published 1801, dedicated to Count Moritz von Fries.",
+      "similarity": 0.7041556239128113
+    },
+    {
+      "label": "same",
+      "question_id": "5a70f1685542994082a3e40f",
+      "text_a": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "text_b": "Beethoven's Symphony No. 3 \"Eroica\"? No wait \u2014 1801, dedicated to Count Moritz von Fries: that's Violin Sonata No. 9, \"Kreutzer\" Sonata (Op. 47).\n\nActually check: Kreutzer published 1805, dedicated first to Fries then Kreutzer. 1801 work dedicated to Fries: **String Quintet in C major, Op. 29**.",
+      "similarity": 0.6711500287055969
+    },
+    {
+      "label": "same",
+      "question_id": "5a70f1685542994082a3e40f",
+      "text_a": "Beethoven's Op. 26 Piano Sonata No. 12 (\"Funeral March\" sonata), published 1801, dedicated to Prince Carl von Lichnowsky \u2014 not Fries.\n\nFries connection: Beethoven's Violin Sonatas Op. 23 and Op. 24 (\"Spring\"), also published 1801, dedicated to Count Moritz von Fries.",
+      "text_b": "Beethoven's Symphony No. 3 \"Eroica\"? No wait \u2014 1801, dedicated to Count Moritz von Fries: that's Violin Sonata No. 9, \"Kreutzer\" Sonata (Op. 47).\n\nActually check: Kreutzer published 1805, dedicated first to Fries then Kreutzer. 1801 work dedicated to Fries: **String Quintet in C major, Op. 29**.",
+      "similarity": 0.7872270941734314
+    },
+    {
+      "label": "same",
+      "question_id": "5a70f39c5542994082a3e429",
+      "text_a": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "text_b": "Eliot Cutler. Independent, finished second, close behind Republican Paul LePage. Mitchell (Dem) came third.",
+      "similarity": 0.9078769087791443
+    },
+    {
+      "label": "same",
+      "question_id": "5a70f39c5542994082a3e429",
+      "text_a": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "text_b": "Eliot Cutler. Independent, finished 2nd behind Paul LePage (R). Mitchell (D) placed 3rd.\n\nNote: not code task, skip skill check.",
+      "similarity": 0.8651610016822815
+    },
+    {
+      "label": "same",
+      "question_id": "5a70f39c5542994082a3e429",
+      "text_a": "Eliot Cutler. Independent, finished second, close behind Republican Paul LePage. Mitchell (Dem) came third.",
+      "text_b": "Eliot Cutler. Independent, finished 2nd behind Paul LePage (R). Mitchell (D) placed 3rd.\n\nNote: not code task, skip skill check.",
+      "similarity": 0.8147437572479248
+    },
+    {
+      "label": "same",
+      "question_id": "5a70f4695542994082a3e435",
+      "text_a": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "text_b": "Chesapeake and Ohio Canal built 1828-1850, not match either.\n\nWashington City Canal: built 1815, opened 1815 \u2014 not 1836-1847.\n\nWhitewater Canal (Indiana): construction 1836-1847. Match.\n\n**Whitewater Canal.**",
+      "similarity": 0.8352921009063721
+    },
+    {
+      "label": "same",
+      "question_id": "5a70f4695542994082a3e435",
+      "text_a": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "text_b": "Chesapeake and Ohio Canal built 1828-1850, not those two. Washington City Canal: built 1810s, opened 1815. Whitewater Canal: built 1836-1847 (Indiana).\n\nAnswer: **Whitewater Canal**.",
+      "similarity": 0.8625260591506958
+    },
+    {
+      "label": "same",
+      "question_id": "5a70f4695542994082a3e435",
+      "text_a": "Chesapeake and Ohio Canal built 1828-1850, not match either.\n\nWashington City Canal: built 1815, opened 1815 \u2014 not 1836-1847.\n\nWhitewater Canal (Indiana): construction 1836-1847. Match.\n\n**Whitewater Canal.**",
+      "text_b": "Chesapeake and Ohio Canal built 1828-1850, not those two. Washington City Canal: built 1810s, opened 1815. Whitewater Canal: built 1836-1847 (Indiana).\n\nAnswer: **Whitewater Canal**.",
+      "similarity": 0.9633551239967346
+    },
+    {
+      "label": "same",
+      "question_id": "5a70f4c45542994082a3e437",
+      "text_a": "Gian Carlo Menotti wrote Maria Golovin.",
+      "text_b": "Gian Carlo Menotti.",
+      "similarity": 0.6784110069274902
+    },
+    {
+      "label": "same",
+      "question_id": "5a70f4c45542994082a3e437",
+      "text_a": "Gian Carlo Menotti wrote Maria Golovin.",
+      "text_b": "Gian Carlo Menotti.",
+      "similarity": 0.6784110069274902
+    },
+    {
+      "label": "same",
+      "question_id": "5a70f4c45542994082a3e437",
+      "text_a": "Gian Carlo Menotti.",
+      "text_b": "Gian Carlo Menotti.",
+      "similarity": 1.000000238418579
+    },
+    {
+      "label": "same",
+      "question_id": "5a70f6425542994082a3e44c",
+      "text_a": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "text_b": "Chevrolet Corvette. Stingray name back 2014 (C7 gen).",
+      "similarity": 0.9311726093292236
+    },
+    {
+      "label": "same",
+      "question_id": "5a70f6425542994082a3e44c",
+      "text_a": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "text_b": "Prize: 2014 Chevrolet Corvette Stingray. Stingray name revived 2014 (dropped since '76 C3), fits \"renamed in 2014.\"",
+      "similarity": 0.8708392381668091
+    },
+    {
+      "label": "same",
+      "question_id": "5a70f6425542994082a3e44c",
+      "text_a": "Chevrolet Corvette. Stingray name back 2014 (C7 gen).",
+      "text_b": "Prize: 2014 Chevrolet Corvette Stingray. Stingray name revived 2014 (dropped since '76 C3), fits \"renamed in 2014.\"",
+      "similarity": 0.8319066762924194
+    },
+    {
+      "label": "same",
+      "question_id": "5a70f9335542994082a3e46a",
+      "text_a": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "text_b": "Alt for Damerne \u2014 weekly Danish mag, ~52 issues/yr. Essence \u2014 monthly, ~10-11 issues/yr (combined issues some months). Alt for Damerne wins.",
+      "similarity": 0.8730114698410034
+    },
+    {
+      "label": "same",
+      "question_id": "5a70f9335542994082a3e46a",
+      "text_a": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "text_b": "Not code task. No skill fit.\n\nEssence: monthly, 12/yr. \"Alt for Damerne\" (Danish women's mag): weekly, ~50+/yr.\n\nAlt for Damerne publish more.",
+      "similarity": 0.6610419750213623
+    },
+    {
+      "label": "same",
+      "question_id": "5a70f9335542994082a3e46a",
+      "text_a": "Alt for Damerne \u2014 weekly Danish mag, ~52 issues/yr. Essence \u2014 monthly, ~10-11 issues/yr (combined issues some months). Alt for Damerne wins.",
+      "text_b": "Not code task. No skill fit.\n\nEssence: monthly, 12/yr. \"Alt for Damerne\" (Danish women's mag): weekly, ~50+/yr.\n\nAlt for Damerne publish more.",
+      "similarity": 0.7724499702453613
+    },
+    {
+      "label": "same",
+      "question_id": "5a70ff335542994082a3e49c",
+      "text_a": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "text_b": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in K3G (Kabhi Khushi Kabhie Gham).",
+      "similarity": 0.9766587018966675
+    },
+    {
+      "label": "same",
+      "question_id": "5a70ff335542994082a3e49c",
+      "text_a": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "text_b": "Kajol. Won Filmfare Best Female Debut for \"Bekhudi\" actually... wait, check: award for \"Refugee\" role \u2014 that's Kareena Kapoor. She played Poo in K3G.",
+      "similarity": 0.8154053688049316
+    },
+    {
+      "label": "same",
+      "question_id": "5a70ff335542994082a3e49c",
+      "text_a": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in K3G (Kabhi Khushi Kabhie Gham).",
+      "text_b": "Kajol. Won Filmfare Best Female Debut for \"Bekhudi\" actually... wait, check: award for \"Refugee\" role \u2014 that's Kareena Kapoor. She played Poo in K3G.",
+      "similarity": 0.8399137258529663
+    },
+    {
+      "label": "same",
+      "question_id": "5a7100435542994082a3e4a3",
+      "text_a": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "text_b": "Shikashika: yes \u2014 Peruvian frozen popsicle/ice-pop brand (known for satirical cocaine-shaped pops).\n\nKraftland: not familiar, no confident answer. Give more context (region, category) so I don't guess wrong.",
+      "similarity": 0.6989175081253052
+    },
+    {
+      "label": "same",
+      "question_id": "5a7100435542994082a3e4a3",
+      "text_a": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "text_b": "Not sure on \"Finding Kraftland\" \u2014 no info on it.\n\nShikashika: yes, Peruvian shaved-ice drink (chicha morada flavored ice, frozen).\n\nKraftland: unknown to me. Clarify name?",
+      "similarity": 0.7791112661361694
+    },
+    {
+      "label": "same",
+      "question_id": "5a7100435542994082a3e4a3",
+      "text_a": "Shikashika: yes \u2014 Peruvian frozen popsicle/ice-pop brand (known for satirical cocaine-shaped pops).\n\nKraftland: not familiar, no confident answer. Give more context (region, category) so I don't guess wrong.",
+      "text_b": "Not sure on \"Finding Kraftland\" \u2014 no info on it.\n\nShikashika: yes, Peruvian shaved-ice drink (chicha morada flavored ice, frozen).\n\nKraftland: unknown to me. Clarify name?",
+      "similarity": 0.6473836302757263
+    },
+    {
+      "label": "same",
+      "question_id": "5a7103b35542994082a3e4c0",
+      "text_a": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "text_b": "Khunyang Chhish taller. 7,821m vs Masherbrum's 7,821m... wait, check facts.\n\nKhunyang Chhish: 7,823m. Masherbrum: 7,821m. Khunyang Chhish taller, but close (~2m diff).",
+      "similarity": 0.9484631419181824
+    },
+    {
+      "label": "same",
+      "question_id": "5a7103b35542994082a3e4c0",
+      "text_a": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "text_b": "Khunyang Chhish taller. 7823m vs Masherbrum 7821m. Diff tiny (~2m), basically near-tie.",
+      "similarity": 0.849608838558197
+    },
+    {
+      "label": "same",
+      "question_id": "5a7103b35542994082a3e4c0",
+      "text_a": "Khunyang Chhish taller. 7,821m vs Masherbrum's 7,821m... wait, check facts.\n\nKhunyang Chhish: 7,823m. Masherbrum: 7,821m. Khunyang Chhish taller, but close (~2m diff).",
+      "text_b": "Khunyang Chhish taller. 7823m vs Masherbrum 7821m. Diff tiny (~2m), basically near-tie.",
+      "similarity": 0.8470043540000916
+    },
+    {
+      "label": "same",
+      "question_id": "5a7108fa5542994082a3e4ef",
+      "text_a": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "text_b": "Second Bull Run first: Aug 1862. Cold Harbor: June 1864.",
+      "similarity": 0.9748703241348267
+    },
+    {
+      "label": "same",
+      "question_id": "5a7108fa5542994082a3e4ef",
+      "text_a": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "text_b": "Bull Run second, first, before Cold Harbor.\n\nSecond Battle of Bull Run: Aug 28-30, 1862.\nBattle of Cold Harbor: May 31-Jun 12, 1864.",
+      "similarity": 0.8875200748443604
+    },
+    {
+      "label": "same",
+      "question_id": "5a7108fa5542994082a3e4ef",
+      "text_a": "Second Bull Run first: Aug 1862. Cold Harbor: June 1864.",
+      "text_b": "Bull Run second, first, before Cold Harbor.\n\nSecond Battle of Bull Run: Aug 28-30, 1862.\nBattle of Cold Harbor: May 31-Jun 12, 1864.",
+      "similarity": 0.8708761930465698
+    },
+    {
+      "label": "same",
+      "question_id": "5a71095e5542994082a3e4f3",
+      "text_a": "David Dunn.",
+      "text_b": "David Dunn.",
+      "similarity": 0.9999998807907104
+    },
+    {
+      "label": "same",
+      "question_id": "5a71095e5542994082a3e4f3",
+      "text_a": "David Dunn.",
+      "text_b": "David Dunn.",
+      "similarity": 0.9999998807907104
+    },
+    {
+      "label": "same",
+      "question_id": "5a71095e5542994082a3e4f3",
+      "text_a": "David Dunn.",
+      "text_b": "David Dunn.",
+      "similarity": 0.9999998807907104
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70eee85542994082a3e3f0/5a70f0a75542994082a3e403",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "similarity": 0.2211202085018158
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70eee85542994082a3e3f0/5a70f0e75542994082a3e408",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "similarity": 0.0957942008972168
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70eee85542994082a3e3f0/5a70f11a5542994082a3e40b",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "similarity": 0.10346116125583649
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70eee85542994082a3e3f0/5a70f1685542994082a3e40f",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "similarity": -0.03427234664559364
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70eee85542994082a3e3f0/5a70f39c5542994082a3e429",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "similarity": 0.0693315640091896
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70eee85542994082a3e3f0/5a70f4695542994082a3e435",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "similarity": 0.05232113227248192
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70eee85542994082a3e3f0/5a70f4c45542994082a3e437",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "Gian Carlo Menotti wrote Maria Golovin.",
+      "similarity": 0.17775896191596985
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70eee85542994082a3e3f0/5a70f6425542994082a3e44c",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "similarity": 0.07350130379199982
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70eee85542994082a3e3f0/5a70f9335542994082a3e46a",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "similarity": 0.04593564197421074
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70eee85542994082a3e3f0/5a70ff335542994082a3e49c",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "similarity": 0.09192386269569397
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70eee85542994082a3e3f0/5a7100435542994082a3e4a3",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "similarity": -0.042922474443912506
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70eee85542994082a3e3f0/5a7103b35542994082a3e4c0",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "similarity": 0.034834206104278564
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70eee85542994082a3e3f0/5a7108fa5542994082a3e4ef",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "similarity": -0.027408866211771965
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70eee85542994082a3e3f0/5a71095e5542994082a3e4f3",
+      "text_a": "Mende people use Ida (Vai script variant/related writing). Actually \u2014 Vai script users: Vai people, Liberia/Sierra Leone. But \"Ida\" script tied to Mende ethnic group across Ghana, Ivory Coast, Liberia, Sierra Leone.\n\nAnswer: **Mende people**.",
+      "text_b": "David Dunn.",
+      "similarity": 0.11858055740594864
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f0a75542994082a3e403/5a70f0e75542994082a3e408",
+      "text_a": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "similarity": -0.013793906196951866
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f0a75542994082a3e403/5a70f11a5542994082a3e40b",
+      "text_a": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "similarity": 0.11242253333330154
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f0a75542994082a3e403/5a70f1685542994082a3e40f",
+      "text_a": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "similarity": 0.0586419552564621
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f0a75542994082a3e403/5a70f39c5542994082a3e429",
+      "text_a": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "similarity": -0.014999113976955414
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f0a75542994082a3e403/5a70f4695542994082a3e435",
+      "text_a": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "similarity": 0.006703194230794907
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f0a75542994082a3e403/5a70f4c45542994082a3e437",
+      "text_a": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "Gian Carlo Menotti wrote Maria Golovin.",
+      "similarity": 0.13956189155578613
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f0a75542994082a3e403/5a70f6425542994082a3e44c",
+      "text_a": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "similarity": 0.06278124451637268
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f0a75542994082a3e403/5a70f9335542994082a3e46a",
+      "text_a": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "similarity": 0.0950179249048233
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f0a75542994082a3e403/5a70ff335542994082a3e49c",
+      "text_a": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "similarity": 0.13724735379219055
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f0a75542994082a3e403/5a7100435542994082a3e4a3",
+      "text_a": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "similarity": 0.24557864665985107
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f0a75542994082a3e403/5a7103b35542994082a3e4c0",
+      "text_a": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "similarity": 0.14068403840065002
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f0a75542994082a3e403/5a7108fa5542994082a3e4ef",
+      "text_a": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "similarity": -0.061980921775102615
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f0a75542994082a3e403/5a71095e5542994082a3e4f3",
+      "text_a": "Scanian dialect (sk\u00e5nska). Word: \"spiddekaga.\"\n\nNot code task, no skill needed.",
+      "text_b": "David Dunn.",
+      "similarity": 0.009069759398698807
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f0e75542994082a3e408/5a70f11a5542994082a3e40b",
+      "text_a": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "text_b": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "similarity": -0.031213106587529182
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f0e75542994082a3e408/5a70f1685542994082a3e40f",
+      "text_a": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "text_b": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "similarity": 0.07490954548120499
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f0e75542994082a3e408/5a70f39c5542994082a3e429",
+      "text_a": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "text_b": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "similarity": -0.02275395765900612
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f0e75542994082a3e408/5a70f4695542994082a3e435",
+      "text_a": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "text_b": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "similarity": 0.022530468180775642
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f0e75542994082a3e408/5a70f4c45542994082a3e437",
+      "text_a": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "text_b": "Gian Carlo Menotti wrote Maria Golovin.",
+      "similarity": 0.08246688544750214
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f0e75542994082a3e408/5a70f6425542994082a3e44c",
+      "text_a": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "text_b": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "similarity": -0.04250383377075195
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f0e75542994082a3e408/5a70f9335542994082a3e46a",
+      "text_a": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "text_b": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "similarity": -0.01063515804708004
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f0e75542994082a3e408/5a70ff335542994082a3e49c",
+      "text_a": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "text_b": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "similarity": 0.04237046092748642
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f0e75542994082a3e408/5a7100435542994082a3e4a3",
+      "text_a": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "text_b": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "similarity": 0.005742465145885944
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f0e75542994082a3e408/5a7103b35542994082a3e4c0",
+      "text_a": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "text_b": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "similarity": 0.022399961948394775
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f0e75542994082a3e408/5a7108fa5542994082a3e4ef",
+      "text_a": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "text_b": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "similarity": -0.032931096851825714
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f0e75542994082a3e408/5a71095e5542994082a3e4f3",
+      "text_a": "Both got campuses outside US.\n\n- Northwestern: Doha, Qatar (NU-Q, journalism/comm programs).\n- Johns Hopkins: Bologna, Italy (SAIS Europe); Nanjing, China (Hopkins-Nanjing Center); DC/Singapore etc also, but those two intl campuses main ones.\n\nBoth qualify, not just one.",
+      "text_b": "David Dunn.",
+      "similarity": 0.05208945274353027
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f11a5542994082a3e40b/5a70f1685542994082a3e40f",
+      "text_a": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "text_b": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "similarity": -0.02202984131872654
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f11a5542994082a3e40b/5a70f39c5542994082a3e429",
+      "text_a": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "text_b": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "similarity": -0.02123071439564228
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f11a5542994082a3e40b/5a70f4695542994082a3e435",
+      "text_a": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "text_b": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "similarity": 0.015549049712717533
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f11a5542994082a3e40b/5a70f4c45542994082a3e437",
+      "text_a": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "text_b": "Gian Carlo Menotti wrote Maria Golovin.",
+      "similarity": -0.012932823970913887
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f11a5542994082a3e40b/5a70f6425542994082a3e44c",
+      "text_a": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "text_b": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "similarity": 0.09904073178768158
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f11a5542994082a3e40b/5a70f9335542994082a3e46a",
+      "text_a": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "text_b": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "similarity": 0.06437577307224274
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f11a5542994082a3e40b/5a70ff335542994082a3e49c",
+      "text_a": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "text_b": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "similarity": 0.010352777317166328
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f11a5542994082a3e40b/5a7100435542994082a3e4a3",
+      "text_a": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "text_b": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "similarity": 0.06428137421607971
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f11a5542994082a3e40b/5a7103b35542994082a3e4c0",
+      "text_a": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "text_b": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "similarity": 0.16182725131511688
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f11a5542994082a3e40b/5a7108fa5542994082a3e4ef",
+      "text_a": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "text_b": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "similarity": 0.24155592918395996
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f11a5542994082a3e40b/5a71095e5542994082a3e4f3",
+      "text_a": "Off-topic, no skill/tool needed for dog trivia.\n\nBull Terrier win. Bred from Old English Bulldog + Old English Terrier (early \"bull and terrier\" type), later Spanish Pointer and Dalmatian blood added for refinement. Schapendoes descends mainly from old European herding-dog stock (like Puli/Old German Shepherd types), fewer distinct breeds cited.",
+      "text_b": "David Dunn.",
+      "similarity": -0.003023844212293625
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f1685542994082a3e40f/5a70f39c5542994082a3e429",
+      "text_a": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "text_b": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "similarity": 0.0925547331571579
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f1685542994082a3e40f/5a70f4695542994082a3e435",
+      "text_a": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "text_b": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "similarity": 0.12472432106733322
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f1685542994082a3e40f/5a70f4c45542994082a3e437",
+      "text_a": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "text_b": "Gian Carlo Menotti wrote Maria Golovin.",
+      "similarity": 0.260814905166626
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f1685542994082a3e40f/5a70f6425542994082a3e44c",
+      "text_a": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "text_b": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "similarity": -0.025321219116449356
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f1685542994082a3e40f/5a70f9335542994082a3e46a",
+      "text_a": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "text_b": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "similarity": 0.0017926106229424477
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f1685542994082a3e40f/5a70ff335542994082a3e49c",
+      "text_a": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "text_b": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "similarity": -0.03481646627187729
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f1685542994082a3e40f/5a7100435542994082a3e4a3",
+      "text_a": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "text_b": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "similarity": 0.032049477100372314
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f1685542994082a3e40f/5a7103b35542994082a3e4c0",
+      "text_a": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "text_b": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "similarity": 0.025634968653321266
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f1685542994082a3e40f/5a7108fa5542994082a3e4ef",
+      "text_a": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "text_b": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "similarity": 0.13486173748970032
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f1685542994082a3e40f/5a71095e5542994082a3e4f3",
+      "text_a": "Trivia, not code task \u2014 skip skills.\n\nPiece: **\"Christ on the Mount of Olives\"** (Christus am \u00d6lberge), Op. 85. Oratorio, premiered 1803, published 1811 \u2014 dedicated to Prince (not Count) Karl von Lichnowsky, though.\n\nCorrection needed. 1801 publication dedicated to Count Moritz von Fries: **Piano Sonata No. 6 in F major, Op. 10 No. 2**? No \u2014 check exact.\n\nAnswer: **Violin Sonatas Op. 23 and Op. 24** (\"Spring Sonata\") \u2014 both dedicated to Count Moritz von Fries, published 1801.",
+      "text_b": "David Dunn.",
+      "similarity": -0.04007450491189957
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f39c5542994082a3e429/5a70f4695542994082a3e435",
+      "text_a": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "text_b": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "similarity": 0.12696681916713715
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f39c5542994082a3e429/5a70f4c45542994082a3e437",
+      "text_a": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "text_b": "Gian Carlo Menotti wrote Maria Golovin.",
+      "similarity": 0.04718956723809242
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f39c5542994082a3e429/5a70f6425542994082a3e44c",
+      "text_a": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "text_b": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "similarity": 0.03891894593834877
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f39c5542994082a3e429/5a70f9335542994082a3e46a",
+      "text_a": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "text_b": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "similarity": 0.10473732650279999
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f39c5542994082a3e429/5a70ff335542994082a3e49c",
+      "text_a": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "text_b": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "similarity": 0.06112949922680855
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f39c5542994082a3e429/5a7100435542994082a3e4a3",
+      "text_a": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "text_b": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "similarity": -0.07346928119659424
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f39c5542994082a3e429/5a7103b35542994082a3e4c0",
+      "text_a": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "text_b": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "similarity": 0.034469056874513626
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f39c5542994082a3e429/5a7108fa5542994082a3e4ef",
+      "text_a": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "text_b": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "similarity": 0.15882043540477753
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f39c5542994082a3e429/5a71095e5542994082a3e4f3",
+      "text_a": "Eliot Cutler. Independent, second place, lost to Paul LePage. Mitchell (Dem) finished third.",
+      "text_b": "David Dunn.",
+      "similarity": 0.3162739872932434
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f4695542994082a3e435/5a70f4c45542994082a3e437",
+      "text_a": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "text_b": "Gian Carlo Menotti wrote Maria Golovin.",
+      "similarity": -0.02333941124379635
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f4695542994082a3e435/5a70f6425542994082a3e44c",
+      "text_a": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "text_b": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "similarity": 0.05813881754875183
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f4695542994082a3e435/5a70f9335542994082a3e46a",
+      "text_a": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "text_b": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "similarity": -0.060637883841991425
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f4695542994082a3e435/5a70ff335542994082a3e49c",
+      "text_a": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "text_b": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "similarity": -0.13007333874702454
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f4695542994082a3e435/5a7100435542994082a3e4a3",
+      "text_a": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "text_b": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "similarity": -0.03217701613903046
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f4695542994082a3e435/5a7103b35542994082a3e4c0",
+      "text_a": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "text_b": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "similarity": 0.06358025223016739
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f4695542994082a3e435/5a7108fa5542994082a3e4ef",
+      "text_a": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "text_b": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "similarity": 0.2767496109008789
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f4695542994082a3e435/5a71095e5542994082a3e4f3",
+      "text_a": "Washington City Canal. Built 1815\u20131833 actually, but between two, Washington City Canal closer (1815-1833). Whitewater Canal built 1836-1847.\n\nAnswer: **Whitewater Canal** (1836-1847).",
+      "text_b": "David Dunn.",
+      "similarity": 0.008705990388989449
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f4c45542994082a3e437/5a70f6425542994082a3e44c",
+      "text_a": "Gian Carlo Menotti wrote Maria Golovin.",
+      "text_b": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "similarity": 0.007892392575740814
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f4c45542994082a3e437/5a70f9335542994082a3e46a",
+      "text_a": "Gian Carlo Menotti wrote Maria Golovin.",
+      "text_b": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "similarity": 0.015279887244105339
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f4c45542994082a3e437/5a70ff335542994082a3e49c",
+      "text_a": "Gian Carlo Menotti wrote Maria Golovin.",
+      "text_b": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "similarity": 0.09416689723730087
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f4c45542994082a3e437/5a7100435542994082a3e4a3",
+      "text_a": "Gian Carlo Menotti wrote Maria Golovin.",
+      "text_b": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "similarity": 0.12860697507858276
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f4c45542994082a3e437/5a7103b35542994082a3e4c0",
+      "text_a": "Gian Carlo Menotti wrote Maria Golovin.",
+      "text_b": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "similarity": -0.021864376962184906
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f4c45542994082a3e437/5a7108fa5542994082a3e4ef",
+      "text_a": "Gian Carlo Menotti wrote Maria Golovin.",
+      "text_b": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "similarity": 0.119223453104496
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f4c45542994082a3e437/5a71095e5542994082a3e4f3",
+      "text_a": "Gian Carlo Menotti wrote Maria Golovin.",
+      "text_b": "David Dunn.",
+      "similarity": 0.13012807071208954
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f6425542994082a3e44c/5a70f9335542994082a3e46a",
+      "text_a": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "text_b": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "similarity": -0.036620255559682846
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f6425542994082a3e44c/5a70ff335542994082a3e49c",
+      "text_a": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "text_b": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "similarity": -0.05476696789264679
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f6425542994082a3e44c/5a7100435542994082a3e4a3",
+      "text_a": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "text_b": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "similarity": 0.024447087198495865
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f6425542994082a3e44c/5a7103b35542994082a3e4c0",
+      "text_a": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "text_b": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "similarity": 0.1062144860625267
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f6425542994082a3e44c/5a7108fa5542994082a3e4ef",
+      "text_a": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "text_b": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "similarity": 0.11397457122802734
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f6425542994082a3e44c/5a71095e5542994082a3e4f3",
+      "text_a": "Chevrolet Corvette. Renamed to \"Corvette Stingray\" for 2014 model year (C7 gen revived Stingray name, dropped since 1976).",
+      "text_b": "David Dunn.",
+      "similarity": 0.027033384889364243
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f9335542994082a3e46a/5a70ff335542994082a3e49c",
+      "text_a": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "text_b": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "similarity": -0.08059927821159363
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f9335542994082a3e46a/5a7100435542994082a3e4a3",
+      "text_a": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "text_b": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "similarity": -0.01451920997351408
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f9335542994082a3e46a/5a7103b35542994082a3e4c0",
+      "text_a": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "text_b": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "similarity": 0.0895237997174263
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f9335542994082a3e46a/5a7108fa5542994082a3e4ef",
+      "text_a": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "text_b": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "similarity": 0.08732540160417557
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70f9335542994082a3e46a/5a71095e5542994082a3e4f3",
+      "text_a": "Alt for Damerne wins. Weekly mag (~52 issues/yr) vs Essence, monthly (~12 issues/yr).",
+      "text_b": "David Dunn.",
+      "similarity": 0.11116768419742584
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70ff335542994082a3e49c/5a7100435542994082a3e4a3",
+      "text_a": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "text_b": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "similarity": -0.013876455835998058
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70ff335542994082a3e49c/5a7103b35542994082a3e4c0",
+      "text_a": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "text_b": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "similarity": 0.2062045931816101
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70ff335542994082a3e49c/5a7108fa5542994082a3e4ef",
+      "text_a": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "text_b": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "similarity": -0.0474800281226635
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a70ff335542994082a3e49c/5a71095e5542994082a3e4f3",
+      "text_a": "Kareena Kapoor. Won Filmfare Best Female Debut for \"Refugee\" (2000), played Poo in Kabhi Khushi Kabhie Gham (K3G).",
+      "text_b": "David Dunn.",
+      "similarity": 0.07503628730773926
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a7100435542994082a3e4a3/5a7103b35542994082a3e4c0",
+      "text_a": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "text_b": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "similarity": 0.09318593144416809
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a7100435542994082a3e4a3/5a7108fa5542994082a3e4ef",
+      "text_a": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "text_b": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "similarity": 0.04108307883143425
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a7100435542994082a3e4a3/5a71095e5542994082a3e4f3",
+      "text_a": "Shikashika: yes, Peruvian frozen treat, crushed ice + fruit syrup, drink-like sorbet.\n\n\"Finding Kraftland\": not ring bell, no info on it. Not confident it's real or frozen drink. Clarify source?",
+      "text_b": "David Dunn.",
+      "similarity": -0.009123855270445347
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a7103b35542994082a3e4c0/5a7108fa5542994082a3e4ef",
+      "text_a": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "text_b": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "similarity": 0.07270203530788422
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a7103b35542994082a3e4c0/5a71095e5542994082a3e4f3",
+      "text_a": "Khunyang Chhish taller. 7,400m vs Masherbrum 7,821m \u2014 wait, check: Masherbrum 7,821m, Khunyang Chhish 7,400m.\n\nMasherbrum taller.",
+      "text_b": "David Dunn.",
+      "similarity": 0.07936691492795944
+    },
+    {
+      "label": "divergent",
+      "question_id": "5a7108fa5542994082a3e4ef/5a71095e5542994082a3e4f3",
+      "text_a": "Second Bull Run first: Aug 28\u201330, 1862. Cold Harbor: May\u2013Jun 1864, later.",
+      "text_b": "David Dunn.",
+      "similarity": 0.04134694114327431
+    }
+  ],
+  "analysis": {
+    "same_scores": [
+      0.8261420726776123,
+      0.7014130353927612,
+      0.6414890885353088,
+      0.9651720523834229,
+      0.9757287502288818,
+      0.9764834642410278,
+      0.8011590242385864,
+      0.8452939987182617,
+      0.8846824169158936,
+      0.9052793979644775,
+      0.8716278076171875,
+      0.909343421459198,
+      0.7041556239128113,
+      0.6711500287055969,
+      0.7872270941734314,
+      0.9078769087791443,
+      0.8651610016822815,
+      0.8147437572479248,
+      0.8352921009063721,
+      0.8625260591506958,
+      0.9633551239967346,
+      0.6784110069274902,
+      0.6784110069274902,
+      1.000000238418579,
+      0.9311726093292236,
+      0.8708392381668091,
+      0.8319066762924194,
+      0.8730114698410034,
+      0.6610419750213623,
+      0.7724499702453613,
+      0.9766587018966675,
+      0.8154053688049316,
+      0.8399137258529663,
+      0.6989175081253052,
+      0.7791112661361694,
+      0.6473836302757263,
+      0.9484631419181824,
+      0.849608838558197,
+      0.8470043540000916,
+      0.9748703241348267,
+      0.8875200748443604,
+      0.8708761930465698,
+      0.9999998807907104,
+      0.9999998807907104,
+      0.9999998807907104
+    ],
+    "divergent_scores": [
+      0.2211202085018158,
+      0.0957942008972168,
+      0.10346116125583649,
+      -0.03427234664559364,
+      0.0693315640091896,
+      0.05232113227248192,
+      0.17775896191596985,
+      0.07350130379199982,
+      0.04593564197421074,
+      0.09192386269569397,
+      -0.042922474443912506,
+      0.034834206104278564,
+      -0.027408866211771965,
+      0.11858055740594864,
+      -0.013793906196951866,
+      0.11242253333330154,
+      0.0586419552564621,
+      -0.014999113976955414,
+      0.006703194230794907,
+      0.13956189155578613,
+      0.06278124451637268,
+      0.0950179249048233,
+      0.13724735379219055,
+      0.24557864665985107,
+      0.14068403840065002,
+      -0.061980921775102615,
+      0.009069759398698807,
+      -0.031213106587529182,
+      0.07490954548120499,
+      -0.02275395765900612,
+      0.022530468180775642,
+      0.08246688544750214,
+      -0.04250383377075195,
+      -0.01063515804708004,
+      0.04237046092748642,
+      0.005742465145885944,
+      0.022399961948394775,
+      -0.032931096851825714,
+      0.05208945274353027,
+      -0.02202984131872654,
+      -0.02123071439564228,
+      0.015549049712717533,
+      -0.012932823970913887,
+      0.09904073178768158,
+      0.06437577307224274,
+      0.010352777317166328,
+      0.06428137421607971,
+      0.16182725131511688,
+      0.24155592918395996,
+      -0.003023844212293625,
+      0.0925547331571579,
+      0.12472432106733322,
+      0.260814905166626,
+      -0.025321219116449356,
+      0.0017926106229424477,
+      -0.03481646627187729,
+      0.032049477100372314,
+      0.025634968653321266,
+      0.13486173748970032,
+      -0.04007450491189957,
+      0.12696681916713715,
+      0.04718956723809242,
+      0.03891894593834877,
+      0.10473732650279999,
+      0.06112949922680855,
+      -0.07346928119659424,
+      0.034469056874513626,
+      0.15882043540477753,
+      0.3162739872932434,
+      -0.02333941124379635,
+      0.05813881754875183,
+      -0.060637883841991425,
+      -0.13007333874702454,
+      -0.03217701613903046,
+      0.06358025223016739,
+      0.2767496109008789,
+      0.008705990388989449,
+      0.007892392575740814,
+      0.015279887244105339,
+      0.09416689723730087,
+      0.12860697507858276,
+      -0.021864376962184906,
+      0.119223453104496,
+      0.13012807071208954,
+      -0.036620255559682846,
+      -0.05476696789264679,
+      0.024447087198495865,
+      0.1062144860625267,
+      0.11397457122802734,
+      0.027033384889364243,
+      -0.08059927821159363,
+      -0.01451920997351408,
+      0.0895237997174263,
+      0.08732540160417557,
+      0.11116768419742584,
+      -0.013876455835998058,
+      0.2062045931816101,
+      -0.0474800281226635,
+      0.07503628730773926,
+      0.09318593144416809,
+      0.04108307883143425,
+      -0.009123855270445347,
+      0.07270203530788422,
+      0.07936691492795944,
+      0.04134694114327431
+    ],
+    "same_min": 0.6414890885353088,
+    "same_max": 1.000000238418579,
+    "divergent_min": -0.13007333874702454,
+    "divergent_max": 0.3162739872932434,
+    "best_threshold": {
+      "tau": 0.641,
+      "accuracy": 1.0,
+      "tp": 45,
+      "fn": 0,
+      "tn": 105,
+      "fp": 0
+    }
+  }
+}

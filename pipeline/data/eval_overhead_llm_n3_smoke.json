@@ -1,0 +1,44 @@
+Running overhead variants for: Which group of people in West Africa with significant popula...
+Running overhead variants for: Which dialect spoken in the province of Scania calls Spettek...
+Running overhead variants for: Which of these universities, Northwestern University or John...
+{
+  "5a70eee85542994082a3e3f0": {
+    "no_verification": {
+      "elapsed_s": 26.68602541499422
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 48.8377021169872,
+      "anchor_elapsed_s": 15.977137483976549
+    },
+    "eager_verification": {
+      "elapsed_s": 64.51569978898624,
+      "anchor_elapsed_s": 28.544061049993616
+    }
+  },
+  "5a70f0a75542994082a3e403": {
+    "no_verification": {
+      "elapsed_s": 15.145700356020825
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 29.830826944991713,
+      "anchor_elapsed_s": 12.470588259020587
+    },
+    "eager_verification": {
+      "elapsed_s": 44.5124048779835,
+      "anchor_elapsed_s": 7.029941432992928
+    }
+  },
+  "5a70f0e75542994082a3e408": {
+    "no_verification": {
+      "elapsed_s": 26.310248660010984
+    },
+    "optimistic_protocol": {
+      "elapsed_s": 36.25232981800218,
+      "anchor_elapsed_s": 21.08548746802262
+    },
+    "eager_verification": {
+      "elapsed_s": 17.591240334004397,
+      "anchor_elapsed_s": 4.992265109001892
+    }
+  }
+}
