@@ -98,8 +98,52 @@ def fig_scalability_line():
     plt.close(fig)
 
 
+def fig_operating_characteristic():
+    """Detection against honest false rejection for every fixed threshold the
+    k=5 trials admit (matched_operating_point.json), with the per-execution
+    rule at k=3, 4, 5 (relative_rule.json) as points on the same axes. Reads
+    only stored numbers, so it re-embeds nothing."""
+    with open(os.path.join(DATA_DIR, "matched_operating_point.json")) as f:
+        sweep = json.load(f)["sweep"]
+    with open(os.path.join(DATA_DIR, "relative_rule.json")) as f:
+        relative = json.load(f)["k_sweep"]
+
+    panels = [("D2_same_input_fabrication", "D2 same-input fabrication"),
+              ("D4_relative_adaptive", "D4 rule-aware adaptive")]
+    markers = {3: "^", 4: "s", 5: "o"}
+    fig, axes = plt.subplots(1, 2, figsize=(3.5, 1.9), sharey=True)
+    for ax, (condition, title) in zip(axes, panels):
+        points = []
+        for row in sorted(sweep, key=lambda r: -r["tau"]):
+            false_rejection = row["honest_rejected"] / row["honest_total"]
+            detection = row[condition]["detected"] / row[condition]["total"]
+            points.append((false_rejection, detection))
+        ax.plot([p[0] for p in points], [p[1] for p in points],
+                drawstyle="steps-post", color="0.4", linewidth=1.0,
+                label=r"fixed $\tau$")
+        for k, marker in markers.items():
+            cell = relative[f"k={k}"]
+            honest = cell["honest"]
+            false_rejection = 1 - honest["correct"] / honest["total"]
+            detection = cell[condition]["correct"] / cell[condition]["total"]
+            ax.plot(false_rejection, detection, marker=marker, color="black",
+                    linestyle="none", markersize=4,
+                    label=f"per-exec. $k$={k}")
+        ax.set_title(title, fontsize=7)
+        ax.set_xlim(-0.02, 0.4)
+        ax.set_ylim(0, 1.02)
+        ax.set_xlabel("honest false rejection", fontsize=7)
+        ax.tick_params(labelsize=6)
+    axes[0].set_ylabel("detection", fontsize=7)
+    axes[0].legend(fontsize=5.5, loc="lower right")
+    fig.tight_layout()
+    fig.savefig(os.path.join(FIG_DIR, "operating_characteristic.pdf"))
+    plt.close(fig)
+
+
 if __name__ == "__main__":
     fig_similarity_histogram()
     fig_overhead_bars()
     fig_scalability_line()
+    fig_operating_characteristic()
     print("Wrote figures to", FIG_DIR)
