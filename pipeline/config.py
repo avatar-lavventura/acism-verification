@@ -26,7 +26,9 @@ def _load_env(path: str) -> dict:
     return env
 
 
-_env = _load_env(_ENV_PATH)
+# Without contracts/.env, read the environment: a local Anvil fork of Sepolia
+# needs no key, since its dev accounts are unlocked (anchor.py sends --unlocked).
+_env = _load_env(_ENV_PATH) if os.path.exists(_ENV_PATH) else os.environ
 SEPOLIA_RPC_URL = _env["SEPOLIA_RPC_URL"]
-DEPLOYER_PRIVATE_KEY = _env["DEPLOYER_PRIVATE_KEY"]
+DEPLOYER_PRIVATE_KEY = _env.get("DEPLOYER_PRIVATE_KEY", "")
 DEPLOYER_ADDRESS = _env["DEPLOYER_ADDRESS"]

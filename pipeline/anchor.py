@@ -28,6 +28,12 @@ def _env():
     return e
 
 
+def _signer() -> list:
+    if DEPLOYER_PRIVATE_KEY:
+        return ["--private-key", DEPLOYER_PRIVATE_KEY]
+    return ["--unlocked", "--from", DEPLOYER_ADDRESS]
+
+
 def _next_local_seq() -> int:
     """Persisted per-recorder counter. Seeded past 1 since seq=1 was used
     by the manual on-chain smoke test during contract verification."""
@@ -115,7 +121,7 @@ def anchor_v2(
         commitment_id, input_digest, output_digest, context_digest,
         policy_digest, exec_id, prev_commitment_hash, str(local_seq),
         "--rpc-url", SEPOLIA_RPC_URL,
-        "--private-key", DEPLOYER_PRIVATE_KEY,
+        *_signer(),
         "--json",
     ]
     result = subprocess.run(cmd, capture_output=True, text=True, env=_env(), timeout=120)
