@@ -4,6 +4,8 @@ sentence-transformers model as stage_retriever.py, kept as a separate
 module since this is used to compare LLM outputs, not to rank paragraphs.
 """
 
+import functools
+
 from sentence_transformers import SentenceTransformer
 
 _MODEL_NAME = "all-MiniLM-L6-v2"
@@ -20,6 +22,8 @@ def _get_model() -> SentenceTransformer:
 METRIC_ID = "cosine-distance-all-MiniLM-L6-v2"
 
 
+# Exact pair as key, so cached values are bit-identical to recomputed ones.
+@functools.lru_cache(maxsize=None)
 def similarity(text_a: str, text_b: str) -> float:
     model = _get_model()
     emb = model.encode([text_a, text_b], normalize_embeddings=True)
