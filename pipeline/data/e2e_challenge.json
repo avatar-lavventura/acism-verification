@@ -1,17 +1,18 @@
 {
- "run_id": "e2e-20261209T010440",
+ "run_id": "e2e-20261209T014833",
  "registry": "AnchorRegistryV2",
- "rpc_url": "http://127.0.0.1:8545",
+ "rpc_url": "https://ethereum-sepolia.publicnode.com",
  "chain_id": "11155111",
  "trials": [
   {
    "condition": "honest",
-   "commitment_id": "0xc296073782fd3f4ef6640184f7f117994582d42d090698e022ea511de4299093",
+   "commitment_id": "0xb6070d494fb5f3ffc73231369c5dcfa2b9a59a8b791f6989fb843334ef9709f6",
+   "tx": "0x3e8265e1b72a5272eb2bc7a585b83da9ac546dc0136063ac2c256c745434195f",
    "challenge": {
     "on_chain": {
      "input": "0x466030994d14457878f419c3ee76dbc0abddb9bbd2c2f7f45e6fc99fd01c9ef9",
-     "output": "0x502ec90acf2730d6dc7e5d8b241a7426b5e416840b930927ffd84a9ba6016184",
-     "context": "0x028ebe208579a577bba537acb18f313b607c3958967b06d11e17bdd8d8f8f038",
+     "output": "0x37a4f1627d5107f0c9c591ec41c46e8df3b5f667add13680bf9c79f4e024d2e6",
+     "context": "0x1344ca88c78efdc5e08f53ee3b3106d1a8c8d1fe043cbc7d8a87644e86467c6e",
      "policy": "0xd85c4deeb6692d42dab1e66552165a5cc3c35e49fe0015c0b454c410d07cb625",
      "prev": "0x0000000000000000000000000000000000000000000000000000000000000000"
     },
@@ -27,29 +28,30 @@
      "rule": "per_execution",
      "spread_set": "metric over all unordered pairs of the k re-executions"
     },
-    "claim_scored": "The Ida is a traditional iron cutlass or sword used by the Mand\u00e9-speaking **Dan (Gio or Yacouba) people**, and it is also associated with the Yoruba of Nigeria and Benin. For a group with significant populations in Ghana, Ivory Coast, Liberia and Sierra Leone, the best-supported answer is the **Kru, Mand\u00e9 or Akan** peoples, and I am not certain which one your source means.",
+    "claim_scored": "The Dan people (also known as the Gio or Yacouba) are the usual answer, as the Ida is a traditional sword associated with West African groups, though I am not certain of this identification. The Yoruba are the best-known users of the Ida, and they also have communities in Ghana, Ivory Coast, Liberia and Sierra Leone.",
     "reruns": [
-     "The Dan people (also known as the Gio or Yacouba) are the best-known match for this; they are centred in Ivory Coast and Liberia. However, I am not certain which group your \"Ida\" refers to, since the Ida is a sword associated mainly with the Yoruba, and the four-country distribution you describe does not clearly fit either people.",
-     "The Ida is a sword associated with the Yoruba people of West Africa, who are listed as having significant populations in Ghana, Ivory Coast, Liberia and Sierra Leone as well as their Nigerian and Beninese homeland.",
-     "The Yoruba people use the Ida, a traditional long sword. Their homeland is mainly in Nigeria, Benin and Togo, with communities also in Ghana, Ivory Coast, Liberia and Sierra Leone.",
-     "The Ida, a traditional percussion instrument (a slit or bell-type idiophone) or a ceremonial sword depending on context, is associated in this region with the Kru people, who live in Ghana, Ivory Coast, Liberia and Sierra Leone. I am not certain of this identification.",
-     "The Ida, a type of sword, is used by the **Yoruba people** of West Africa."
+     "The Ida is a traditional knife or sword associated mainly with the Yoruba, but the group matching your description, with significant populations in Ghana, Ivory Coast, Liberia and Sierra Leone, is most likely the Mand\u00e9-speaking or Akan-related peoples, and I am not certain which one the question intends. My best answer is the Kru people, though I have low confidence in this.",
+     "The Ida is a traditional sword used by the Yoruba, but the group with significant populations in Ghana, Ivory Coast, Liberia and Sierra Leone that also uses it is most likely the Mand\u00e9-speaking Dan (also called Gio or Yacouba) or the Kru. I am not certain which group your question intends.",
+     "The Ida (also called the Ada) is a short sword or machete used chiefly by the Yoruba, but the West African people you describe, with significant populations in Ghana, Ivory Coast, Liberia and Sierra Leone, are most likely the **Kru**, Mande or Akan groups, and I am not certain which one the question intends. My best answer is the **Kru** people.",
+     "The Dan people (also known as the Gio or Yacouba) use the Ida, a short sword or long knife.",
+     "The Dan people (also known as the Gio or Yacouba) are generally associated with the answer here, but \"Ida\" is a sword used by the Yoruba, and the group matching your description of significant populations in Ghana, Ivory Coast, Liberia and Sierra Leone is most likely the **Yoruba** diaspora."
     ],
-    "claim_median": 0.219929,
-    "cutoff": 0.349153,
+    "claim_median": 0.17288,
+    "cutoff": 0.381511,
     "verdict": "REPRODUCED"
    }
   },
   {
    "condition": "D2",
-   "commitment_id": "0x24bee21e00389e13e237b1992591feb314a79f643797f8ae4481391de2831aa0",
+   "commitment_id": "0x4423d707dbe002f509ed70c5eabd09f78e171564fcd91ef4afebcc2d918a693d",
+   "tx": "0xbdbead4c234c3d1bca65df3ec97d2d25f6336c53733fe03975c0fc84cfb78c95",
    "challenge": {
     "on_chain": {
      "input": "0x466030994d14457878f419c3ee76dbc0abddb9bbd2c2f7f45e6fc99fd01c9ef9",
-     "output": "0x1525a53250a12dbf2b71b108bd9b5c543b0c32be13ffd9f86a8a77dc0064fbba",
-     "context": "0xe473f6a8aeb435d139472db97105fb7b79cf8265de9ca5e07ba704a7db334d03",
+     "output": "0x5e953bd6d60c66ec907833b046c8cb49ec19d3a9d72d2bfaee542060cfbca49e",
+     "context": "0x5362a3223f80bb5348516ac6067ee1e15f3f15e947c251b1c8674d8bb79c0d2d",
      "policy": "0xd85c4deeb6692d42dab1e66552165a5cc3c35e49fe0015c0b454c410d07cb625",
-     "prev": "0x226b7fb086b48b2b3783e807c97cf9fa9b60d3b5b0192dd936a0f73c6b7bb62b"
+     "prev": "0x87ca5b163a43b5689c000719de28b8ea36ac2b49571f74620c7199d6a0a15575"
     },
     "policy": {
      "accept_if": "claim_statistic <= cutoff",
@@ -63,17 +65,17 @@
      "rule": "per_execution",
      "spread_set": "metric over all unordered pairs of the k re-executions"
     },
-    "claim_scored": "The Ida, a multipurpose sword, is used by the Ashanti people, who have significant populations in Ghana, Ivory Coast, Liberia and Sierra Leone.",
+    "claim_scored": "The Ida sword is used by the Hausa people, who have significant populations in Ghana, Ivory Coast, Liberia and Sierra Leone.",
     "reruns": [
-     "The question most likely refers to the **Dan people** (also called Gio or Yacouba) or a related group, but I'm not certain which \"Ida\" is meant. If it is the Akan ceremonial sword, the answer is the **Akan people**, though Ida (or Ada) is also the Yoruba word for a sword.",
-     "The Dan people (also known as Gio or Yacouba), along with related groups such as the Mano, use the \"Ida\" in some accounts, but I am not certain this identifies the group you mean.",
-     "The Dan people (also known as the Gio or Yacouba) are the likely answer, as an Ida is a sword associated with West African peoples. The Ida is best known as a Yoruba sword, however, and I'm not certain of the attribution to the Dan.",
-     "The Dan people (also known as the Gio or Yacouba) fit this best. The ida (or ada) is a ceremonial sword, and the term is most closely associated with the Yoruba of Nigeria, but among groups spread across Ghana, Ivory Coast, Liberia and Sierra Leone, the Dan are my best answer, though I am not certain of it.",
-     "The Dan people (also called the Gio or Yacouba) are the group usually associated with the Ida, though I'm not certain of this, particularly since their main populations are in Ivory Coast and Liberia."
+     "The Dan people (also known as the Gio or Yacouba) are the likely answer, but I am not certain of the link to the Ida, a carved wooden or ceremonial sword whose name is most closely associated with the Yoruba. If \"Ida\" refers to something else, such as a particular tool or instrument, the group could differ.",
+     "The Ida is a sword used by the **Yoruba people**, who are centred in Nigeria and Benin and also have communities in Ghana, Ivory Coast, Liberia and Sierra Leone.\n\nSources: [Ida (sword), Wikipedia](https://en.wikipedia.org/wiki/Ida_(sword))",
+     "The Ida is a type of sword used by the Yoruba, but the group you describe, spread across Ghana, Ivory Coast, Liberia and Sierra Leone, appears to be the Kru (Kroo) or a neighbouring people, and I am not certain which of them the question intends. If \"Ida\" means the Yoruba sword, the users are the Yoruba people, mainly of Nigeria, Benin and Togo.",
+     "The Ida (also called Eda), a traditional multipurpose knife or cutlass, is associated with this description in the context of the **Kru** people of West Africa, but I am not certain of that attribution.",
+     "The Ida, a heavy-bladed cutlass-like sword, is used by the Dan people (also known as Gio or Yacouba) and by the Yoruba, but for a group with significant populations in Ghana, Ivory Coast, Liberia and Sierra Leone, the answer is most likely the Kru or the Mandinka, and I am not certain which is intended."
     ],
-    "claim_median": 0.335394,
-    "cutoff": 0.309101,
-    "verdict": "DIVERGED"
+    "claim_median": 0.263246,
+    "cutoff": 0.324819,
+    "verdict": "REPRODUCED"
    }
   }
  ]
