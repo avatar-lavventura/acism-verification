@@ -53,18 +53,18 @@ def rule_policy(model_pin: str) -> dict:
     }
 
 
-def record(question: str, claimed_output: str, context: dict, model_pin: str, label: str) -> str:
-    """The recorder: store the retained set, anchor its digests, return the id."""
+def record(question: str, claimed_output: str, context: dict, model_pin: str, label: str) -> tuple:
+    """The recorder: store the retained set, anchor its digests, return the id and tx hash."""
     policy = rule_policy(model_pin)
     for artifact in (question, claimed_output, context, policy):
         cas.put(artifact)
     input_digest = digest.digest(question)
     local_seq = chain_state()["last_seq"] + 1
     commitment_id = digest.commitment_id(DEPLOYER_ADDRESS, local_seq)
-    anchor_v2(commitment_id, input_digest, digest.digest(claimed_output),
+    receipt = anchor_v2(commitment_id, input_digest, digest.digest(claimed_output),
               digest.digest(context), digest.digest(policy),
               digest.exec_id(f"{RUN_ID}/{label}", 0, input_digest), local_seq=local_seq)
-    return commitment_id
+    return commitment_id, receipt["transactionHash"]
 
 
 def read_commitment(commitment_id: str) -> dict:
@@ -112,9 +112,9 @@ def main() -> None:
     fabricated = stage_llm.call(FABRICATE_PROMPT.format(question=question))
     results = []
     for label, call in (("honest", honest), ("D2", fabricated)):
-        cid = record(question, call["output"], call["context"], honest["resolved_model"], label)
-        results.append({"condition": label, "commitment_id": cid, "challenge": challenge(cid)})
-        print(label, cid, results[-1]["challenge"]["verdict"])
+        cid, tx = record(question, call["output"], call["context"], honest["resolved_model"], label)
+        results.append({"condition": label, "commitment_id": cid, "tx": tx, "challenge": challenge(cid)})
+        print(label, cid, tx, results[-1]["challenge"]["verdict"])
     with open("data/e2e_challenge.json", "w") as f:
         json.dump({"run_id": RUN_ID, "registry": "AnchorRegistryV2", "rpc_url": SEPOLIA_RPC_URL,
                    "chain_id": _cast_chain_id(), "trials": results}, f, indent=1)
