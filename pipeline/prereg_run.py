@@ -10,6 +10,7 @@ rate: Section 10 forbids looking before the study stops.
     caffeinate -i ../.venv/bin/python prereg_run.py            # run everything due
     ../.venv/bin/python prereg_run.py --max-calls 30          # dry run
     ../.venv/bin/python prereg_run.py --study haiku           # Section 11, later
+    caffeinate -i ../.venv/bin/python prereg_run.py --study confirm  # PREREGISTRATION_2.md
 """
 
 import argparse
@@ -41,6 +42,7 @@ def _read_fabricate_prompt() -> str:
 FABRICATE_PROMPT = _read_fabricate_prompt()
 
 QUESTIONS_PATH = "data/prereg_questions.json"
+CONFIRM_QUESTIONS_PATH = "data/prereg2_questions.json"
 CALLS_PATH = "data/prereg_calls.jsonl"
 EVENTS_PATH = "data/prereg_events.jsonl"
 
@@ -157,6 +159,8 @@ def plan(questions: dict, study: str) -> list:
                 calibration.append((f"cal/{q['id']}/{run}", q["question"], "sonnet"))
         batches.append(("calibration", calibration))
         main_questions, model, prefix = questions["main"], "sonnet", "main"
+    elif study == "confirm":
+        main_questions, model, prefix = questions["confirm"], "sonnet", "confirm"
     else:
         calibration = []
         for q in questions["calibration"][:30]:
@@ -183,15 +187,16 @@ def plan(questions: dict, study: str) -> list:
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--study", choices=["main", "haiku"], default="main")
+    parser.add_argument("--study", choices=["main", "haiku", "confirm"], default="main")
     parser.add_argument("--max-calls", type=int, default=None,
                         help="stop after this many new calls (dry run)")
     args = parser.parse_args()
 
-    with open(QUESTIONS_PATH) as f:
+    with open(CONFIRM_QUESTIONS_PATH if args.study == "confirm" else QUESTIONS_PATH) as f:
         questions = json.load(f)
     done = done_keys()
-    pinned = first_model() if args.study == "main" else None
+    # The confirmatory study pins the model of the first one (PREREGISTRATION_2.md).
+    pinned = first_model() if args.study in ("main", "confirm") else None
     new_calls = 0
 
     for name, batch in plan(questions, args.study):
@@ -214,7 +219,7 @@ def main() -> None:
                     failed.append((key, prompt, model))
                     log(EVENTS_PATH, {"event": "call_failed", "key": key, "error": str(err)})
                     continue
-                if args.study == "main":
+                if args.study in ("main", "confirm"):
                     if pinned is None:
                         pinned = result["resolved_model"]
                     if result["resolved_model"] != pinned:
