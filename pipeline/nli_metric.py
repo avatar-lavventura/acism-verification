@@ -19,7 +19,7 @@ _cache = {}
 def _get_model() -> CrossEncoder:
     global _model
     if _model is None:
-        _model = CrossEncoder(MODEL_NAME)
+        _model = CrossEncoder(MODEL_NAME, device="cpu")  # MPS ran out of memory on this Mac
     return _model
 
 
