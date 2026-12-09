@@ -141,9 +141,50 @@ def fig_operating_characteristic():
     plt.close(fig)
 
 
+def fig_confirm_tradeoff():
+    """Confirmatory study (prereg2_curve.json): detection against honest false
+    rejection for every fixed threshold the 100 trials admit, under each
+    metric, with the per-execution rule (kappa=1, k=5) as a point."""
+    with open(os.path.join(DATA_DIR, "prereg2_curve.json")) as f:
+        curve = json.load(f)
+    panels = [("embedding", "Embedding"), ("qa_agreement", "Question-conditioned")]
+    conditions = [("D2_same_input_fabrication", "D2", "-", "o"),
+                  ("D4_rule_aware", "D4", "--", "s")]
+    fig, axes = plt.subplots(1, 2, figsize=(3.5, 1.9), sharey=True)
+    for ax, (metric, title) in zip(axes, panels):
+        honest = curve[metric]["honest"]["medians"]
+        n = len(honest)
+        for condition, label, style, marker in conditions:
+            attack = curve[metric][condition]["medians"]
+            points = []
+            for tau in sorted(set(honest + attack + [-1.0]), reverse=True):
+                false_rejection = sum(m > tau for m in honest) / n
+                detection = sum(m > tau for m in attack) / n
+                points.append((false_rejection, detection))
+            ax.plot([p[0] for p in points], [p[1] for p in points],
+                    drawstyle="steps-post", linestyle=style, color="0.4",
+                    linewidth=1.0, label=f"fixed $\\tau$, {label}")
+            rule_false_rejection = 1 - sum(curve[metric]["honest"]["rule_accepts"]) / n
+            rule_detection = 1 - sum(curve[metric][condition]["rule_accepts"]) / n
+            ax.plot(rule_false_rejection, rule_detection, marker=marker,
+                    color="black", linestyle="none", markersize=4,
+                    label=f"per-exec., {label}")
+        ax.set_title(title, fontsize=7)
+        ax.set_xlim(-0.02, 0.5)
+        ax.set_ylim(0, 1.02)
+        ax.set_xlabel("honest false rejection", fontsize=7)
+        ax.tick_params(labelsize=6)
+    axes[0].set_ylabel("detection", fontsize=7)
+    axes[1].legend(fontsize=5.5, loc="lower right")
+    fig.tight_layout()
+    fig.savefig(os.path.join(FIG_DIR, "confirm_tradeoff.pdf"))
+    plt.close(fig)
+
+
 if __name__ == "__main__":
     fig_similarity_histogram()
     fig_overhead_bars()
     fig_scalability_line()
     fig_operating_characteristic()
+    fig_confirm_tradeoff()
     print("Wrote figures to", FIG_DIR)
