@@ -5,6 +5,7 @@ context, per Section 4.1.
 """
 
 import json
+import os
 import subprocess
 import time
 
@@ -31,12 +32,19 @@ SYSTEM_PROMPT = (
 )
 
 
-def call(prompt: str, model: str = "sonnet") -> dict:
+# ACISM_MODEL pins the model for a whole run, e.g. claude-sonnet-5-5 to rerun
+# the pilot on the model of the pre-registered studies. Unset, the alias
+# "sonnet" is used as before.
+DEFAULT_MODEL = os.environ.get("ACISM_MODEL", "sonnet")
+
+
+def call(prompt: str, model: str = None) -> dict:
     """Runs one non-interactive Claude call. Returns {"output": str, "context": dict}.
 
     Retries on transient CLI/network failures (empty stderr, non-zero exit)
     rather than crashing a long batch run over a single blip.
     """
+    model = model or DEFAULT_MODEL
     last_error = None
     for attempt in range(1, MAX_RETRIES + 1):
         cmd = [
