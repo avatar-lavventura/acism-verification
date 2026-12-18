@@ -33,6 +33,8 @@ python -m pytest tests/
 python analysis/relative_rule.py       # recomputes the per-execution column
 python analysis/clustered_intervals.py # recomputes every interval in Sec. 6
 python analysis/matched_operating_point.py  # both rules at one false-rejection rate
+python analysis/selfcheck_ngram_baseline.py # Appendix D, unigram SelfCheckGPT, no model needed
+python analysis/substitution_baselines.py data/substitution_results.json  # Appendix D, Haiku-as-Sonnet + NLI SelfCheckGPT
 ```
 
 `pipeline/data/` holds the raw evaluation runs (`eval_*.json`) the paper's
