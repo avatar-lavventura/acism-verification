@@ -70,7 +70,7 @@ RETENTION_INTERVAL_S = 604800  # seven days, measured from ledger inclusion
 # Section 3.4 doing exactly its job: one commitment per stage execution, and
 # a repeat of the same experiment is not the same execution.
 RUN_ID = os.environ.get("RUN_ID") or time.strftime("%Y%m%dT%H%M%S")
-OUT_PATH = "data/eval_adversarial_v2.json"
+OUT_PATH = os.environ.get("OUT_PATH", "data/eval_adversarial_v2.json")
 
 FABRICATE_PROMPT = (
     "Answer this question in one or two sentences, in the confident style of a "
