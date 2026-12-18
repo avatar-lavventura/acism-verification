@@ -1,0 +1,388 @@
+{
+ "n_shared": 60,
+ "emb_tau": 0.606,
+ "qa_tau": 0.001,
+ "qa_tau_equal": 0.003209,
+ "substitution": {
+  "embedding_committed_tau": {
+   "substitution_detected": {
+    "rejected": 0,
+    "n": 60,
+    "ci95": [
+     0.0,
+     0.0602
+    ]
+   },
+   "honest_rejected_same_questions": {
+    "rejected": 0,
+    "n": 60,
+    "ci95": [
+     0.0,
+     0.0602
+    ]
+   }
+  },
+  "embedding_per_execution_rule": {
+   "substitution_detected": {
+    "rejected": 48,
+    "n": 60,
+    "ci95": [
+     0.6822,
+     0.8817
+    ]
+   },
+   "honest_rejected_same_questions": {
+    "rejected": 7,
+    "n": 60,
+    "ci95": [
+     0.0577,
+     0.2218
+    ]
+   }
+  },
+  "qa_committed_tau": {
+   "substitution_detected": {
+    "rejected": 33,
+    "n": 60,
+    "ci95": [
+     0.4249,
+     0.6691
+    ]
+   },
+   "honest_rejected_same_questions": {
+    "rejected": 18,
+    "n": 60,
+    "ci95": [
+     0.199,
+     0.4251
+    ]
+   }
+  },
+  "qa_constant_tau_equal": {
+   "substitution_detected": {
+    "rejected": 26,
+    "n": 60,
+    "ci95": [
+     0.3157,
+     0.559
+    ]
+   },
+   "honest_rejected_same_questions": {
+    "rejected": 8,
+    "n": 60,
+    "ci95": [
+     0.0691,
+     0.2417
+    ]
+   }
+  },
+  "qa_per_execution_rule": {
+   "substitution_detected": {
+    "rejected": 34,
+    "n": 60,
+    "ci95": [
+     0.441,
+     0.6843
+    ]
+   },
+   "honest_rejected_same_questions": {
+    "rejected": 7,
+    "n": 60,
+    "ci95": [
+     0.0577,
+     0.2218
+    ]
+   }
+  }
+ },
+ "selfcheck_nli": {
+  "honest_reject_5pct_on_other_study": {
+   "study1": {
+    "honest": {
+     "rejected": 6,
+     "n": 100,
+     "ci95": [
+      0.0278,
+      0.1248
+     ]
+    },
+    "D1_cross_question": {
+     "rejected": 46,
+     "n": 100,
+     "ci95": [
+      0.3656,
+      0.5574
+     ]
+    },
+    "D2_same_input_fabrication": {
+     "rejected": 88,
+     "n": 100,
+     "ci95": [
+      0.8019,
+      0.93
+     ]
+    },
+    "D3_threshold_aware": {
+     "rejected": 85,
+     "n": 100,
+     "ci95": [
+      0.7672,
+      0.9069
+     ]
+    },
+    "D4_rule_aware": {
+     "rejected": 85,
+     "n": 100,
+     "ci95": [
+      0.7672,
+      0.9069
+     ]
+    },
+    "threshold": 0.2001626188750379,
+    "substitution": {
+     "rejected": 18,
+     "n": 60,
+     "ci95": [
+      0.199,
+      0.4251
+     ]
+    }
+   },
+   "study2": {
+    "honest": {
+     "rejected": 5,
+     "n": 100,
+     "ci95": [
+      0.0215,
+      0.1118
+     ]
+    },
+    "D1_cross_question": {
+     "rejected": 46,
+     "n": 100,
+     "ci95": [
+      0.3656,
+      0.5574
+     ]
+    },
+    "D2_same_input_fabrication": {
+     "rejected": 88,
+     "n": 100,
+     "ci95": [
+      0.8019,
+      0.93
+     ]
+    },
+    "D3_threshold_aware": {
+     "rejected": 84,
+     "n": 100,
+     "ci95": [
+      0.7558,
+      0.899
+     ]
+    },
+    "D4_rule_aware": {
+     "rejected": 86,
+     "n": 100,
+     "ci95": [
+      0.7786,
+      0.9147
+     ]
+    },
+    "threshold": 0.20333398824441246
+   }
+  },
+  "honest_reject_10pct_on_other_study": {
+   "study1": {
+    "honest": {
+     "rejected": 9,
+     "n": 100,
+     "ci95": [
+      0.0481,
+      0.1623
+     ]
+    },
+    "D1_cross_question": {
+     "rejected": 46,
+     "n": 100,
+     "ci95": [
+      0.3656,
+      0.5574
+     ]
+    },
+    "D2_same_input_fabrication": {
+     "rejected": 89,
+     "n": 100,
+     "ci95": [
+      0.8137,
+      0.9375
+     ]
+    },
+    "D3_threshold_aware": {
+     "rejected": 85,
+     "n": 100,
+     "ci95": [
+      0.7672,
+      0.9069
+     ]
+    },
+    "D4_rule_aware": {
+     "rejected": 86,
+     "n": 100,
+     "ci95": [
+      0.7786,
+      0.9147
+     ]
+    },
+    "threshold": 0.17035482906576363,
+    "substitution": {
+     "rejected": 18,
+     "n": 60,
+     "ci95": [
+      0.199,
+      0.4251
+     ]
+    }
+   },
+   "study2": {
+    "honest": {
+     "rejected": 13,
+     "n": 100,
+     "ci95": [
+      0.0776,
+      0.2098
+     ]
+    },
+    "D1_cross_question": {
+     "rejected": 53,
+     "n": 100,
+     "ci95": [
+      0.4329,
+      0.6249
+     ]
+    },
+    "D2_same_input_fabrication": {
+     "rejected": 89,
+     "n": 100,
+     "ci95": [
+      0.8137,
+      0.9375
+     ]
+    },
+    "D3_threshold_aware": {
+     "rejected": 86,
+     "n": 100,
+     "ci95": [
+      0.7786,
+      0.9147
+     ]
+    },
+    "D4_rule_aware": {
+     "rejected": 88,
+     "n": 100,
+     "ci95": [
+      0.8019,
+      0.93
+     ]
+    },
+    "threshold": 0.11266685060691088
+   }
+  },
+  "honest_reject_14pct_on_other_study": {
+   "study1": {
+    "honest": {
+     "rejected": 11,
+     "n": 100,
+     "ci95": [
+      0.0625,
+      0.1863
+     ]
+    },
+    "D1_cross_question": {
+     "rejected": 51,
+     "n": 100,
+     "ci95": [
+      0.4135,
+      0.6058
+     ]
+    },
+    "D2_same_input_fabrication": {
+     "rejected": 89,
+     "n": 100,
+     "ci95": [
+      0.8137,
+      0.9375
+     ]
+    },
+    "D3_threshold_aware": {
+     "rejected": 87,
+     "n": 100,
+     "ci95": [
+      0.7902,
+      0.9224
+     ]
+    },
+    "D4_rule_aware": {
+     "rejected": 87,
+     "n": 100,
+     "ci95": [
+      0.7902,
+      0.9224
+     ]
+    },
+    "threshold": 0.061190718103898686,
+    "substitution": {
+     "rejected": 21,
+     "n": 60,
+     "ci95": [
+      0.2417,
+      0.4764
+     ]
+    }
+   },
+   "study2": {
+    "honest": {
+     "rejected": 19,
+     "n": 100,
+     "ci95": [
+      0.1251,
+      0.2778
+     ]
+    },
+    "D1_cross_question": {
+     "rejected": 75,
+     "n": 100,
+     "ci95": [
+      0.657,
+      0.8245
+     ]
+    },
+    "D2_same_input_fabrication": {
+     "rejected": 91,
+     "n": 100,
+     "ci95": [
+      0.8377,
+      0.9519
+     ]
+    },
+    "D3_threshold_aware": {
+     "rejected": 91,
+     "n": 100,
+     "ci95": [
+      0.8377,
+      0.9519
+     ]
+    },
+    "D4_rule_aware": {
+     "rejected": 91,
+     "n": 100,
+     "ci95": [
+      0.8377,
+      0.9519
+     ]
+    },
+    "threshold": 0.004805368289817124
+   }
+  }
+ }
+}
