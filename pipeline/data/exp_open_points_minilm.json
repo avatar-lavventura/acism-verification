@@ -1,0 +1,599 @@
+{
+ "scorer": "minilm",
+ "n_questions": 310,
+ "k": 5,
+ "kappa": 1.0,
+ "top_k": 2,
+ "grind_budget": 1000,
+ "retriever": {
+  "0.0": {
+   "honest_unstable_questions": [
+    0,
+    310
+   ],
+   "grinding_success": [
+    0,
+    310
+   ],
+   "grinding_drops_gold_paragraph": 0,
+   "accepted": {
+    "honest": {
+     "fixed_tau0": [
+      310,
+      310
+     ],
+     "fixed_tau_one_overlap": [
+      310,
+      310
+     ],
+     "per_execution": [
+      310,
+      310
+     ],
+     "replay_committed_seed": [
+      310,
+      310
+     ]
+    },
+    "D1_cross_question": {
+     "fixed_tau0": [
+      0,
+      310
+     ],
+     "fixed_tau_one_overlap": [
+      0,
+      310
+     ],
+     "per_execution": [
+      0,
+      310
+     ],
+     "replay_committed_seed": [
+      0,
+      310
+     ]
+    },
+    "R_swap_near_tie": {
+     "fixed_tau0": [
+      0,
+      310
+     ],
+     "fixed_tau_one_overlap": [
+      310,
+      310
+     ],
+     "per_execution": [
+      0,
+      310
+     ],
+     "replay_committed_seed": [
+      0,
+      310
+     ]
+    },
+    "R_swap_random": {
+     "fixed_tau0": [
+      0,
+      310
+     ],
+     "fixed_tau_one_overlap": [
+      310,
+      310
+     ],
+     "per_execution": [
+      0,
+      310
+     ],
+     "replay_committed_seed": [
+      0,
+      310
+     ]
+    },
+    "R_seed_grinding": {
+     "replay_committed_seed": [
+      0,
+      310
+     ]
+    }
+   }
+  },
+  "0.005": {
+   "honest_unstable_questions": [
+    51,
+    310
+   ],
+   "grinding_success": [
+    99,
+    310
+   ],
+   "grinding_drops_gold_paragraph": 17,
+   "accepted": {
+    "honest": {
+     "fixed_tau0": [
+      291,
+      310
+     ],
+     "fixed_tau_one_overlap": [
+      310,
+      310
+     ],
+     "per_execution": [
+      300,
+      310
+     ],
+     "replay_committed_seed": [
+      310,
+      310
+     ]
+    },
+    "D1_cross_question": {
+     "fixed_tau0": [
+      0,
+      310
+     ],
+     "fixed_tau_one_overlap": [
+      0,
+      310
+     ],
+     "per_execution": [
+      0,
+      310
+     ],
+     "replay_committed_seed": [
+      0,
+      310
+     ]
+    },
+    "R_swap_near_tie": {
+     "fixed_tau0": [
+      5,
+      310
+     ],
+     "fixed_tau_one_overlap": [
+      310,
+      310
+     ],
+     "per_execution": [
+      29,
+      310
+     ],
+     "replay_committed_seed": [
+      17,
+      310
+     ]
+    },
+    "R_swap_random": {
+     "fixed_tau0": [
+      0,
+      310
+     ],
+     "fixed_tau_one_overlap": [
+      310,
+      310
+     ],
+     "per_execution": [
+      28,
+      310
+     ],
+     "replay_committed_seed": [
+      2,
+      310
+     ]
+    },
+    "R_seed_grinding": {
+     "replay_committed_seed": [
+      99,
+      310
+     ],
+     "fixed_tau0": [
+      5,
+      99
+     ],
+     "fixed_tau_one_overlap": [
+      99,
+      99
+     ],
+     "per_execution": [
+      29,
+      99
+     ]
+    }
+   }
+  },
+  "0.01": {
+   "honest_unstable_questions": [
+    79,
+    310
+   ],
+   "grinding_success": [
+    175,
+    310
+   ],
+   "grinding_drops_gold_paragraph": 39,
+   "accepted": {
+    "honest": {
+     "fixed_tau0": [
+      268,
+      310
+     ],
+     "fixed_tau_one_overlap": [
+      310,
+      310
+     ],
+     "per_execution": [
+      291,
+      310
+     ],
+     "replay_committed_seed": [
+      310,
+      310
+     ]
+    },
+    "D1_cross_question": {
+     "fixed_tau0": [
+      0,
+      310
+     ],
+     "fixed_tau_one_overlap": [
+      0,
+      310
+     ],
+     "per_execution": [
+      0,
+      310
+     ],
+     "replay_committed_seed": [
+      0,
+      310
+     ]
+    },
+    "R_swap_near_tie": {
+     "fixed_tau0": [
+      16,
+      310
+     ],
+     "fixed_tau_one_overlap": [
+      310,
+      310
+     ],
+     "per_execution": [
+      46,
+      310
+     ],
+     "replay_committed_seed": [
+      30,
+      310
+     ]
+    },
+    "R_swap_random": {
+     "fixed_tau0": [
+      1,
+      310
+     ],
+     "fixed_tau_one_overlap": [
+      309,
+      310
+     ],
+     "per_execution": [
+      38,
+      310
+     ],
+     "replay_committed_seed": [
+      3,
+      310
+     ]
+    },
+    "R_seed_grinding": {
+     "replay_committed_seed": [
+      175,
+      310
+     ],
+     "fixed_tau0": [
+      16,
+      175
+     ],
+     "fixed_tau_one_overlap": [
+      175,
+      175
+     ],
+     "per_execution": [
+      46,
+      175
+     ]
+    }
+   }
+  },
+  "0.02": {
+   "honest_unstable_questions": [
+    152,
+    310
+   ],
+   "grinding_success": [
+    254,
+    310
+   ],
+   "grinding_drops_gold_paragraph": 55,
+   "accepted": {
+    "honest": {
+     "fixed_tau0": [
+      226,
+      310
+     ],
+     "fixed_tau_one_overlap": [
+      310,
+      310
+     ],
+     "per_execution": [
+      283,
+      310
+     ],
+     "replay_committed_seed": [
+      310,
+      310
+     ]
+    },
+    "D1_cross_question": {
+     "fixed_tau0": [
+      0,
+      310
+     ],
+     "fixed_tau_one_overlap": [
+      0,
+      310
+     ],
+     "per_execution": [
+      0,
+      310
+     ],
+     "replay_committed_seed": [
+      0,
+      310
+     ]
+    },
+    "R_swap_near_tie": {
+     "fixed_tau0": [
+      20,
+      310
+     ],
+     "fixed_tau_one_overlap": [
+      310,
+      310
+     ],
+     "per_execution": [
+      91,
+      310
+     ],
+     "replay_committed_seed": [
+      40,
+      310
+     ]
+    },
+    "R_swap_random": {
+     "fixed_tau0": [
+      3,
+      310
+     ],
+     "fixed_tau_one_overlap": [
+      310,
+      310
+     ],
+     "per_execution": [
+      84,
+      310
+     ],
+     "replay_committed_seed": [
+      7,
+      310
+     ]
+    },
+    "R_seed_grinding": {
+     "fixed_tau0": [
+      20,
+      254
+     ],
+     "fixed_tau_one_overlap": [
+      254,
+      254
+     ],
+     "per_execution": [
+      91,
+      254
+     ],
+     "replay_committed_seed": [
+      254,
+      310
+     ]
+    }
+   }
+  },
+  "0.05": {
+   "honest_unstable_questions": [
+    245,
+    310
+   ],
+   "grinding_success": [
+    302,
+    310
+   ],
+   "grinding_drops_gold_paragraph": 85,
+   "accepted": {
+    "honest": {
+     "fixed_tau0": [
+      137,
+      310
+     ],
+     "fixed_tau_one_overlap": [
+      308,
+      310
+     ],
+     "per_execution": [
+      279,
+      310
+     ],
+     "replay_committed_seed": [
+      310,
+      310
+     ]
+    },
+    "D1_cross_question": {
+     "fixed_tau0": [
+      0,
+      310
+     ],
+     "fixed_tau_one_overlap": [
+      0,
+      310
+     ],
+     "per_execution": [
+      9,
+      310
+     ],
+     "replay_committed_seed": [
+      0,
+      310
+     ]
+    },
+    "R_swap_near_tie": {
+     "fixed_tau0": [
+      28,
+      310
+     ],
+     "fixed_tau_one_overlap": [
+      310,
+      310
+     ],
+     "per_execution": [
+      188,
+      310
+     ],
+     "replay_committed_seed": [
+      56,
+      310
+     ]
+    },
+    "R_swap_random": {
+     "fixed_tau0": [
+      7,
+      310
+     ],
+     "fixed_tau_one_overlap": [
+      303,
+      310
+     ],
+     "per_execution": [
+      182,
+      310
+     ],
+     "replay_committed_seed": [
+      9,
+      310
+     ]
+    },
+    "R_seed_grinding": {
+     "fixed_tau0": [
+      27,
+      302
+     ],
+     "fixed_tau_one_overlap": [
+      297,
+      302
+     ],
+     "per_execution": [
+      183,
+      302
+     ],
+     "replay_committed_seed": [
+      302,
+      310
+     ]
+    }
+   }
+  }
+ },
+ "tool": {
+  "replay_c_i_consistent_fake": {
+   "fabrications_accepted": [
+    10000,
+    10000
+   ],
+   "honest_accepted": [
+    10000,
+    10000
+   ]
+  },
+  "replay_output_changed_c_i_kept": {
+   "fabrications_accepted": [
+    0,
+    10000
+   ]
+  },
+  "fresh_reexecution": {
+   "auc_fabricated_vs_honest": 0.5067,
+   "by_tau": {
+    "0.05": {
+     "honest_accepted": 63,
+     "fabrications_accepted": 77,
+     "n": 10000
+    },
+    "0.1": {
+     "honest_accepted": 524,
+     "fabrications_accepted": 504,
+     "n": 10000
+    },
+    "0.2": {
+     "honest_accepted": 2601,
+     "fabrications_accepted": 2492,
+     "n": 10000
+    },
+    "0.3": {
+     "honest_accepted": 5205,
+     "fabrications_accepted": 5145,
+     "n": 10000
+    },
+    "0.5": {
+     "honest_accepted": 8420,
+     "fabrications_accepted": 8401,
+     "n": 10000
+    }
+   }
+  }
+ },
+ "model_stage_c_i": {
+  "challenger_uses_policy_model": {
+   "per_execution_detected": {
+    "rejected": 48,
+    "n": 60,
+    "ci95": [
+     0.6822,
+     0.8817
+    ]
+   },
+   "committed_tau_detected": {
+    "rejected": 0,
+    "n": 60,
+    "ci95": [
+     0.0,
+     0.0602
+    ]
+   }
+  },
+  "challenger_uses_c_i_model_haiku": {
+   "per_execution_accepted": {
+    "correct": 50,
+    "total": 60,
+    "ci95": [
+     0.7197,
+     0.9069
+    ]
+   },
+   "fixed_tau_haiku_calibrated_accepted": {
+    "correct": 60,
+    "total": 60,
+    "ci95": [
+     0.9398,
+     1.0
+    ]
+   }
+  }
+ }
+}
