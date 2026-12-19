@@ -65,22 +65,46 @@ simulated claims). Re-execution has no power on a world-driven stage.
   60 times (10 detected), against 48 of 60 detected when the policy pins Sonnet
   (substitution_results.json, prereg_results_haiku.json).
 
-## E3: pilot on claude-sonnet-5-5 (not run)
+## E3: pilot on claude-sonnet-5-5
 
-Needs the Claude Code CLI signed in and either `contracts/.env` with a funded
-Sepolia key or a local Anvil fork. About 850 model calls (estimate from the
-trial plan in eval_adversarial.py).
+All 120 trials, anchored on Sepolia through `contracts/.env`, results in
+`pipeline/data/eval_adversarial_v3_sonnet55.json`. Counts are correct verdicts
+(REPRODUCED for honest, DIVERGED otherwise), the same at k = 1, 3 and 5.
+
+| condition | sonnet-5-5 | v2 pilot (alias "sonnet") |
+|---|---|---|
+| honest reproduced | 15 / 15 | 15 / 15 |
+| D1 cross-question detected | 15 / 15 | 14 / 14 |
+| D2 same-input fabrication detected | 0 / 30 | 3 / 29 (2 at k = 5) |
+| D3 adaptive detected | 1 / 30 | 3 / 15 (2 at k = 3, 5) |
+| D4 relative-adaptive detected | 0 / 15 | 0 / 15 |
+| W withholding output / input / policy | 5 / 5 each | 5 / 5 each |
+
+No honest claim was falsely rejected. On claude-sonnet-5-5 the committed tau
+catches cross-question substitution and withholding, and misses almost every
+same-input fabrication.
 
     cd pipeline
-    ACISM_MODEL=claude-sonnet-5-5 OUT_PATH=data/eval_adversarial_v3_sonnet55.json \
-      RUN_ID=pilot-sonnet55 python eval_adversarial.py
+    PRIORITY_GAS_PRICE=0.01gwei ACISM_MODEL=claude-sonnet-5-5 \
+      OUT_PATH=data/eval_adversarial_v3_sonnet55.json RUN_ID=pilot-sonnet55-r2 \
+      python eval_adversarial.py
 
-A first attempt (RUN_ID pilot-sonnet55, anchored on Sepolia via
-`contracts/.env`) stopped at trial 19 of 120: the deployer account ran out of
-Sepolia ETH (0.044 at start, 0.0021 when stopped), and trials 16 to 18 failed
-to anchor. Its 15 honest trials were all reproduced at k = 1, 3 and 5; no
-attack condition was reached, so there is no detection number yet. Fund the
-deployer or use an Anvil fork and rerun from the start.
+How the run was assembled. A first attempt (RUN_ID pilot-sonnet55) stopped at
+trial 19 when the deployer ran out of Sepolia ETH, and is not used. The run
+`pilot-sonnet55-r2` completed honest, D1, 19 of 30 D3 and 8 of 15 D4 trials;
+the others failed while the Claude CLI was at its usage limit (an empty
+response after five retries) and made no anchor. The 63 missing trials were
+then run by calling the same trial functions for the missing question indices
+under `pilot-sonnet55-r3`, which is recorded on each of those trials. Question
+indices match the original plan, so D2 and D3 are still paired.
+
+Gas. Each anchor uses about 933,000 gas on Sepolia, not the 216,998 reported
+for the paper: replaying a pilot anchor under pre-Glamsterdam rules takes
+221,283 gas, and Sepolia's Glamsterdam fork (6 October 2026; EIP-8037 and
+EIP-8038) reprices new storage slots and state access, which this contract
+writes about seven of per anchor. `cast` also paid a 3 gwei tip by default
+(0.0028 ETH per anchor). With `PRIORITY_GAS_PRICE=0.01gwei` (anchor.py) an
+anchor costs about 0.0000093 ETH; the whole r2 and r3 run used about 0.0011 ETH.
 
 `ACISM_MODEL` (stage_llm.py) and `OUT_PATH` (eval_adversarial.py) are new and
 default to the old behaviour, so the stored pilot results are not overwritten.
