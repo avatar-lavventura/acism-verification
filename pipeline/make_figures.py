@@ -111,7 +111,7 @@ def fig_operating_characteristic():
     panels = [("D2_same_input_fabrication", "D2 same-input fabrication"),
               ("D4_relative_adaptive", "D4 rule-aware adaptive")]
     markers = {3: "^", 4: "s", 5: "o"}
-    fig, axes = plt.subplots(1, 2, figsize=(3.5, 1.9), sharey=True)
+    fig, axes = plt.subplots(1, 2, figsize=(3.5, 2.15), sharey=True)
     for ax, (condition, title) in zip(axes, panels):
         points = []
         for row in sorted(sweep, key=lambda r: -r["tau"]):
@@ -135,8 +135,10 @@ def fig_operating_characteristic():
         ax.set_xlabel("honest false rejection", fontsize=7)
         ax.tick_params(labelsize=6)
     axes[0].set_ylabel("detection", fontsize=7)
-    axes[0].legend(fontsize=5.5, loc="lower right")
-    fig.tight_layout()
+    handles, labels = axes[0].get_legend_handles_labels()
+    fig.legend(handles, labels, loc="lower center", ncol=4, fontsize=5.5,
+               frameon=False, handletextpad=0.4, columnspacing=1.0)
+    fig.tight_layout(rect=(0, 0.09, 1, 1))
     fig.savefig(os.path.join(FIG_DIR, "operating_characteristic.pdf"))
     plt.close(fig)
 
