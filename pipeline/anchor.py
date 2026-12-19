@@ -122,6 +122,10 @@ def anchor_v2(
         policy_digest, exec_id, prev_commitment_hash, str(local_seq),
         "--rpc-url", SEPOLIA_RPC_URL,
         *_signer(),
+        # PRIORITY_GAS_PRICE (e.g. 0.01gwei) sets the tip. Unset, cast picks
+        # its own, 3 gwei on Sepolia, far above the base fee.
+        *(["--priority-gas-price", os.environ["PRIORITY_GAS_PRICE"]]
+          if os.environ.get("PRIORITY_GAS_PRICE") else []),
         "--json",
     ]
     result = subprocess.run(cmd, capture_output=True, text=True, env=_env(), timeout=120)
