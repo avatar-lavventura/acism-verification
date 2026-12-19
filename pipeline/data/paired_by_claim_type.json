@@ -1,0 +1,258 @@
+{
+ "study": "confirmatory (prereg-v2)",
+ "n": 100,
+ "k": 5,
+ "method": "paired difference of correct-verdict rates; Newcombe (1998) method 10 interval; exact McNemar p",
+ "results": {
+  "qa_agreement:target minus embedding:rule | honest": {
+   "diff": -0.01,
+   "ci95": [
+    -0.103,
+    0.083
+   ],
+   "only_first": 10,
+   "only_second": 11,
+   "mcnemar_p": 1.0
+  },
+  "qa_agreement:target minus embedding:rule | D1_cross_question": {
+   "diff": -0.15,
+   "ci95": [
+    -0.233,
+    -0.082
+   ],
+   "only_first": 0,
+   "only_second": 15,
+   "mcnemar_p": 0.0001
+  },
+  "qa_agreement:target minus embedding:rule | D2_same_input_fabrication": {
+   "diff": 0.13,
+   "ci95": [
+    0.033,
+    0.227
+   ],
+   "only_first": 19,
+   "only_second": 6,
+   "mcnemar_p": 0.0146
+  },
+  "qa_agreement:target minus embedding:rule | D3_threshold_aware": {
+   "diff": 0.13,
+   "ci95": [
+    0.028,
+    0.231
+   ],
+   "only_first": 20,
+   "only_second": 7,
+   "mcnemar_p": 0.0192
+  },
+  "qa_agreement:target minus embedding:rule | D4_rule_aware": {
+   "diff": 0.1,
+   "ci95": [
+    -0.005,
+    0.204
+   ],
+   "only_first": 19,
+   "only_second": 9,
+   "mcnemar_p": 0.0872
+  },
+  "qa_agreement:target minus qa_agreement:rule | honest": {
+   "diff": 0.04,
+   "ci95": [
+    -0.038,
+    0.12
+   ],
+   "only_first": 9,
+   "only_second": 5,
+   "mcnemar_p": 0.424
+  },
+  "qa_agreement:target minus qa_agreement:rule | D1_cross_question": {
+   "diff": 0.06,
+   "ci95": [
+    -0.021,
+    0.143
+   ],
+   "only_first": 11,
+   "only_second": 5,
+   "mcnemar_p": 0.2101
+  },
+  "qa_agreement:target minus qa_agreement:rule | D2_same_input_fabrication": {
+   "diff": 0.03,
+   "ci95": [
+    -0.036,
+    0.1
+   ],
+   "only_first": 6,
+   "only_second": 3,
+   "mcnemar_p": 0.5078
+  },
+  "qa_agreement:target minus qa_agreement:rule | D3_threshold_aware": {
+   "diff": 0.09,
+   "ci95": [
+    0.018,
+    0.167
+   ],
+   "only_first": 11,
+   "only_second": 2,
+   "mcnemar_p": 0.0225
+  },
+  "qa_agreement:target minus qa_agreement:rule | D4_rule_aware": {
+   "diff": 0.07,
+   "ci95": [
+    -0.003,
+    0.147
+   ],
+   "only_first": 10,
+   "only_second": 3,
+   "mcnemar_p": 0.0923
+  },
+  "embedding:rule minus embedding:target | honest": {
+   "diff": -0.03,
+   "ci95": [
+    -0.109,
+    0.047
+   ],
+   "only_first": 5,
+   "only_second": 8,
+   "mcnemar_p": 0.5811
+  },
+  "embedding:rule minus embedding:target | D1_cross_question": {
+   "diff": 0.0,
+   "ci95": [
+    -0.037,
+    0.037
+   ],
+   "only_first": 0,
+   "only_second": 0,
+   "mcnemar_p": 1.0
+  },
+  "embedding:rule minus embedding:target | D2_same_input_fabrication": {
+   "diff": 0.31,
+   "ci95": [
+    0.19,
+    0.417
+   ],
+   "only_first": 37,
+   "only_second": 6,
+   "mcnemar_p": 0.0
+  },
+  "embedding:rule minus embedding:target | D3_threshold_aware": {
+   "diff": 0.4,
+   "ci95": [
+    0.276,
+    0.505
+   ],
+   "only_first": 45,
+   "only_second": 5,
+   "mcnemar_p": 0.0
+  },
+  "embedding:rule minus embedding:target | D4_rule_aware": {
+   "diff": 0.41,
+   "ci95": [
+    0.289,
+    0.512
+   ],
+   "only_first": 45,
+   "only_second": 4,
+   "mcnemar_p": 0.0
+  },
+  "qa_agreement:target minus embedding:target | honest": {
+   "diff": -0.04,
+   "ci95": [
+    -0.121,
+    0.039
+   ],
+   "only_first": 5,
+   "only_second": 9,
+   "mcnemar_p": 0.424
+  },
+  "qa_agreement:target minus embedding:target | D1_cross_question": {
+   "diff": -0.15,
+   "ci95": [
+    -0.233,
+    -0.082
+   ],
+   "only_first": 0,
+   "only_second": 15,
+   "mcnemar_p": 0.0001
+  },
+  "qa_agreement:target minus embedding:target | D2_same_input_fabrication": {
+   "diff": 0.44,
+   "ci95": [
+    0.316,
+    0.546
+   ],
+   "only_first": 49,
+   "only_second": 5,
+   "mcnemar_p": 0.0
+  },
+  "qa_agreement:target minus embedding:target | D3_threshold_aware": {
+   "diff": 0.53,
+   "ci95": [
+    0.408,
+    0.628
+   ],
+   "only_first": 56,
+   "only_second": 3,
+   "mcnemar_p": 0.0
+  },
+  "qa_agreement:target minus embedding:target | D4_rule_aware": {
+   "diff": 0.51,
+   "ci95": [
+    0.385,
+    0.611
+   ],
+   "only_first": 55,
+   "only_second": 4,
+   "mcnemar_p": 0.0
+  },
+  "qa_agreement:tau minus qa_agreement:target | honest": {
+   "diff": -0.21,
+   "ci95": [
+    -0.294,
+    -0.128
+   ],
+   "only_first": 0,
+   "only_second": 21,
+   "mcnemar_p": 0.0
+  },
+  "qa_agreement:tau minus qa_agreement:target | D1_cross_question": {
+   "diff": 0.06,
+   "ci95": [
+    0.008,
+    0.121
+   ],
+   "only_first": 6,
+   "only_second": 0,
+   "mcnemar_p": 0.0312
+  },
+  "qa_agreement:tau minus qa_agreement:target | D2_same_input_fabrication": {
+   "diff": 0.03,
+   "ci95": [
+    -0.015,
+    0.085
+   ],
+   "only_first": 3,
+   "only_second": 0,
+   "mcnemar_p": 0.25
+  },
+  "qa_agreement:tau minus qa_agreement:target | D3_threshold_aware": {
+   "diff": 0.04,
+   "ci95": [
+    -0.007,
+    0.097
+   ],
+   "only_first": 4,
+   "only_second": 0,
+   "mcnemar_p": 0.125
+  },
+  "qa_agreement:tau minus qa_agreement:target | D4_rule_aware": {
+   "diff": 0.06,
+   "ci95": [
+    0.008,
+    0.123
+   ],
+   "only_first": 6,
+   "only_second": 0,
+   "mcnemar_p": 0.0312
+  }
+ }
+}
