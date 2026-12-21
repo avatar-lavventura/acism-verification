@@ -35,6 +35,7 @@ python analysis/clustered_intervals.py # recomputes every interval in Sec. 6
 python analysis/matched_operating_point.py  # both rules at one false-rejection rate
 python analysis/selfcheck_ngram_baseline.py # Appendix D, unigram SelfCheckGPT, no model needed
 python analysis/substitution_baselines.py data/substitution_results.json  # Appendix D, Haiku-as-Sonnet + NLI SelfCheckGPT
+python analysis/challenge_cost.py      # Sec. 8, tokens per challenge from data/prereg_calls.jsonl
 ```
 
 `pipeline/data/` holds the raw evaluation runs (`eval_*.json`) the paper's
