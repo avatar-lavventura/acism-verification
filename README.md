@@ -1,8 +1,11 @@
-# acism-verification
+# trustless-ai-verification
 
-Artifact for "Threshold Choice, Not Sample Size, Bounds Trustless
-Verification of Nondeterministic Compound AI Workflows" (ACISM 2026
-submission).
+Artifact for "More Re-Executions Do Not Fix a Topic-Level Threshold:
+Verifying Nondeterministic AI Workflows Without a Trusted Coordinator"
+(IEEE Access submission).
+
+The code and data as submitted are tagged
+[v1.0.0](https://github.com/avatar-lavventura/trustless-ai-verification/releases/tag/v1.0.0).
 
 ## Layout
 
