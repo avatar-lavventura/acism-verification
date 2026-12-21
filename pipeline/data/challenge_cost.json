@@ -4,5 +4,6 @@
   "mean_input_tokens_per_challenge": 3354.6,
   "mean_output_tokens_per_challenge": 711.62,
   "honest_runs": 100,
+  "mean_input_tokens_per_honest_run": 670.92,
   "mean_output_tokens_per_honest_run": 147.38
 }

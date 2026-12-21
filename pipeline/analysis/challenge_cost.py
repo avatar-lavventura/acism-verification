@@ -28,7 +28,7 @@ def _input_tokens(usage):
 
 def main():
     per_challenge = {}
-    honest_out = []
+    honest_in, honest_out = [], []
     with open(os.path.join(_DATA, "prereg_calls.jsonl")) as f:
         for line in f:
             rec = json.loads(line)
@@ -42,6 +42,7 @@ def main():
                 tot["input"] += _input_tokens(usage)
                 tot["output"] += usage["output_tokens"]
             elif key.endswith("/honest"):
+                honest_in.append(_input_tokens(usage))
                 honest_out.append(usage["output_tokens"])
 
     result = {
@@ -50,6 +51,7 @@ def main():
         "mean_input_tokens_per_challenge": statistics.mean(t["input"] for t in per_challenge.values()),
         "mean_output_tokens_per_challenge": statistics.mean(t["output"] for t in per_challenge.values()),
         "honest_runs": len(honest_out),
+        "mean_input_tokens_per_honest_run": statistics.mean(honest_in),
         "mean_output_tokens_per_honest_run": statistics.mean(honest_out),
     }
     with open(os.path.join(_DATA, "challenge_cost.json"), "w") as f:
