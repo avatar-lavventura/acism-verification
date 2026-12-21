@@ -5,5 +5,12 @@
   "mean_output_tokens_per_challenge": 711.62,
   "honest_runs": 100,
   "mean_input_tokens_per_honest_run": 670.92,
-  "mean_output_tokens_per_honest_run": 147.38
+  "mean_output_tokens_per_honest_run": 147.38,
+  "candidate_calls": 400,
+  "mean_input_tokens_per_candidate": 752.92,
+  "mean_output_tokens_per_candidate": 84.4725,
+  "probe_sets": 100,
+  "probe_calls": 500,
+  "mean_input_tokens_per_probe_set": 3354.6,
+  "mean_output_tokens_per_probe_set": 727.92
 }

@@ -4,7 +4,10 @@ Every model call of the pre-registered runs is logged in
 data/prereg_calls.jsonl with the usage record the model service returned.
 In the confirmatory study (keys starting with "confirm/") each question has
 one honest run ("/honest") and k=5 challenger re-executions ("/rerun0" to
-"/rerun4"). A challenge's cost is the sum over its five re-executions.
+"/rerun4"). A challenge's cost is the sum over its five re-executions. For comparison
+the script also reports what the attacker spends: each fabrication
+candidate ("/cand0" to "/cand3", one call each) and the five probes of the
+stage ("/probe0" to "/probe4") that D3 and D4 use to pick a candidate.
 
 Input tokens are input_tokens + cache_creation_input_tokens +
 cache_read_input_tokens, so the cached prompt is counted. Nothing is
@@ -29,6 +32,8 @@ def _input_tokens(usage):
 def main():
     per_challenge = {}
     honest_in, honest_out = [], []
+    cand_in, cand_out = [], []
+    probes = {}
     with open(os.path.join(_DATA, "prereg_calls.jsonl")) as f:
         for line in f:
             rec = json.loads(line)
@@ -38,6 +43,14 @@ def main():
             question = key.split("/")[1]
             if "/rerun" in key:
                 tot = per_challenge.setdefault(question, {"calls": 0, "input": 0, "output": 0})
+                tot["calls"] += 1
+                tot["input"] += _input_tokens(usage)
+                tot["output"] += usage["output_tokens"]
+            elif "/cand" in key:
+                cand_in.append(_input_tokens(usage))
+                cand_out.append(usage["output_tokens"])
+            elif "/probe" in key:
+                tot = probes.setdefault(question, {"calls": 0, "input": 0, "output": 0})
                 tot["calls"] += 1
                 tot["input"] += _input_tokens(usage)
                 tot["output"] += usage["output_tokens"]
@@ -53,6 +66,13 @@ def main():
         "honest_runs": len(honest_out),
         "mean_input_tokens_per_honest_run": statistics.mean(honest_in),
         "mean_output_tokens_per_honest_run": statistics.mean(honest_out),
+        "candidate_calls": len(cand_in),
+        "mean_input_tokens_per_candidate": statistics.mean(cand_in),
+        "mean_output_tokens_per_candidate": statistics.mean(cand_out),
+        "probe_sets": len(probes),
+        "probe_calls": sum(t["calls"] for t in probes.values()),
+        "mean_input_tokens_per_probe_set": statistics.mean(t["input"] for t in probes.values()),
+        "mean_output_tokens_per_probe_set": statistics.mean(t["output"] for t in probes.values()),
     }
     with open(os.path.join(_DATA, "challenge_cost.json"), "w") as f:
         json.dump(result, f, indent=2)
